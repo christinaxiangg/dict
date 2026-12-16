@@ -1,0 +1,96 @@
+{
+  "char": "我",
+  "level": "1",
+  "radical": "戈",
+  "strokes": 7,
+  "readings": [
+    {
+      "pinyin": "wǒ",
+      "audio": "wo3",
+      "meanings": [
+        {
+          "t": "称自己，说话人自己。",
+          "py": [
+            "chēng",
+            "zì",
+            "jǐ",
+            null,
+            "shuō",
+            "huà",
+            "rén",
+            "zì",
+            "jǐ",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "我们",
+          "py": [
+            "wǒ",
+            "men"
+          ]
+        },
+        {
+          "t": "我的",
+          "py": [
+            "wǒ",
+            "de"
+          ]
+        },
+        {
+          "t": "我家",
+          "py": [
+            "wǒ",
+            "jiā"
+          ]
+        },
+        {
+          "t": "自我",
+          "py": [
+            "zì",
+            "wǒ"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我是小学生。",
+          "py": [
+            "wǒ",
+            "shì",
+            "xiǎo",
+            "xué",
+            "shēng",
+            null
+          ]
+        },
+        {
+          "t": "我们一起去公园。",
+          "py": [
+            "wǒ",
+            "men",
+            "yì",
+            "qǐ",
+            "qù",
+            "gōng",
+            "yuán",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

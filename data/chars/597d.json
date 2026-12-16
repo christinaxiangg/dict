@@ -1,0 +1,170 @@
+{
+  "char": "好",
+  "level": "1",
+  "radical": "女",
+  "strokes": 6,
+  "readings": [
+    {
+      "pinyin": "hǎo",
+      "audio": "hao3",
+      "meanings": [
+        {
+          "t": "让人满意，优点多。",
+          "py": [
+            "ràng",
+            "rén",
+            "mǎn",
+            "yì",
+            null,
+            "yōu",
+            "diǎn",
+            "duō",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "你好",
+          "py": [
+            "nǐ",
+            "hǎo"
+          ]
+        },
+        {
+          "t": "好吃",
+          "py": [
+            "hǎo",
+            "chī"
+          ]
+        },
+        {
+          "t": "好朋友",
+          "py": [
+            "hǎo",
+            "péng",
+            "you"
+          ]
+        },
+        {
+          "t": "好看",
+          "py": [
+            "hǎo",
+            "kàn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "今天天气真好。",
+          "py": [
+            "jīn",
+            "tiān",
+            "tiān",
+            "qì",
+            "zhēn",
+            "hǎo",
+            null
+          ]
+        },
+        {
+          "t": "妈妈做的饭很好吃。",
+          "py": [
+            "mā",
+            "ma",
+            "zuò",
+            "de",
+            "fàn",
+            "hěn",
+            "hǎo",
+            "chī",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "pinyin": "hào",
+      "audio": "hao4",
+      "meanings": [
+        {
+          "t": "喜爱，有兴趣。",
+          "py": [
+            "xǐ",
+            "ài",
+            null,
+            "yǒu",
+            "xìng",
+            "qù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "爱好",
+          "py": [
+            "ài",
+            "hào"
+          ]
+        },
+        {
+          "t": "好学",
+          "py": [
+            "hào",
+            "xué"
+          ]
+        },
+        {
+          "t": "好奇",
+          "py": [
+            "hào",
+            "qí"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我的爱好是看书。",
+          "py": [
+            "wǒ",
+            "de",
+            "ài",
+            "hào",
+            "shì",
+            "kàn",
+            "shū",
+            null
+          ]
+        },
+        {
+          "t": "他很好学，每天都看书。",
+          "py": [
+            "tā",
+            "hěn",
+            "hào",
+            "xué",
+            null,
+            "měi",
+            "tiān",
+            "dōu",
+            "kàn",
+            "shū",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,126 @@
+{
+  "char": "月",
+  "level": "1",
+  "radical": "月",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "yuè",
+      "audio": "yue4",
+      "meanings": [
+        {
+          "t": "夜空中明亮的天体，绕着地球转。",
+          "py": [
+            "yè",
+            "kōng",
+            "zhōng",
+            "míng",
+            "liàng",
+            "de",
+            "tiān",
+            "tǐ",
+            null,
+            "rào",
+            "zhe",
+            "dì",
+            "qiú",
+            "zhuǎn",
+            null
+          ]
+        },
+        {
+          "t": "计算时间的单位，一年分为十二份。",
+          "py": [
+            "jì",
+            "suàn",
+            "shí",
+            "jiān",
+            "de",
+            "dān",
+            "wèi",
+            null,
+            "yì",
+            "nián",
+            "fèn",
+            "wèi",
+            "shí",
+            "èr",
+            "fèn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "月亮",
+          "py": [
+            "yuè",
+            "liang"
+          ]
+        },
+        {
+          "t": "一月",
+          "py": [
+            "yí",
+            "yuè"
+          ]
+        },
+        {
+          "t": "月光",
+          "py": [
+            "yuè",
+            "guāng"
+          ]
+        },
+        {
+          "t": "月饼",
+          "py": [
+            "yuè",
+            "bǐng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "天上的月亮又圆又亮。",
+          "py": [
+            "tiān",
+            "shàng",
+            "de",
+            "yuè",
+            "liang",
+            "yòu",
+            "yuán",
+            "yòu",
+            "liàng",
+            null
+          ]
+        },
+        {
+          "t": "一年有十二个月。",
+          "py": [
+            "yì",
+            "nián",
+            "yǒu",
+            "shí",
+            "èr",
+            "gè",
+            "yuè",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "updatedAt": "2026-12-16",
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16"
+}

@@ -1,0 +1,113 @@
+{
+  "char": "读",
+  "level": "1",
+  "radical": "讠",
+  "strokes": 10,
+  "readings": [
+    {
+      "pinyin": "dú",
+      "audio": "du2",
+      "meanings": [
+        {
+          "t": "看着文字念出声音。",
+          "py": [
+            "kàn",
+            "zhe",
+            "wén",
+            "zì",
+            "niàn",
+            "chū",
+            "shēng",
+            "yīn",
+            null
+          ]
+        },
+        {
+          "t": "看着文字理解意思。",
+          "py": [
+            "kàn",
+            "zhe",
+            "wén",
+            "zì",
+            "lǐ",
+            "jiě",
+            "yì",
+            "si",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "读书",
+          "py": [
+            "dú",
+            "shū"
+          ]
+        },
+        {
+          "t": "阅读",
+          "py": [
+            "yuè",
+            "dú"
+          ]
+        },
+        {
+          "t": "朗读",
+          "py": [
+            "lǎng",
+            "dú"
+          ]
+        },
+        {
+          "t": "读音",
+          "py": [
+            "dú",
+            "yīn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我每天早上读课文。",
+          "py": [
+            "wǒ",
+            "měi",
+            "tiān",
+            "zǎo",
+            "shang",
+            "dú",
+            "kè",
+            "wén",
+            null
+          ]
+        },
+        {
+          "t": "多读书能增长知识。",
+          "py": [
+            "duō",
+            "dú",
+            "shū",
+            "néng",
+            "zēng",
+            "zhǎng",
+            "zhī",
+            "shí",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

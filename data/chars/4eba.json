@@ -1,0 +1,101 @@
+{
+  "char": "人",
+  "level": "1",
+  "radical": "人",
+  "strokes": 2,
+  "readings": [
+    {
+      "pinyin": "rén",
+      "audio": "ren2",
+      "meanings": [
+        {
+          "t": "会说话、能劳动的高等动物。",
+          "py": [
+            "huì",
+            "shuō",
+            "huà",
+            null,
+            "néng",
+            "láo",
+            "dòng",
+            "de",
+            "gāo",
+            "děng",
+            "dòng",
+            "wù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "人们",
+          "py": [
+            "rén",
+            "men"
+          ]
+        },
+        {
+          "t": "大人",
+          "py": [
+            "dà",
+            "rén"
+          ]
+        },
+        {
+          "t": "人口",
+          "py": [
+            "rén",
+            "kǒu"
+          ]
+        },
+        {
+          "t": "工人",
+          "py": [
+            "gōng",
+            "rén"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "公园里有很多人。",
+          "py": [
+            "gōng",
+            "yuán",
+            "lǐ",
+            "yǒu",
+            "hěn",
+            "duō",
+            "rén",
+            null
+          ]
+        },
+        {
+          "t": "大人们都在工作。",
+          "py": [
+            "dà",
+            "rén",
+            "men",
+            "dōu",
+            "zài",
+            "gōng",
+            "zuò",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,91 @@
+{
+  "char": "你",
+  "level": "1",
+  "radical": "亻",
+  "strokes": 7,
+  "readings": [
+    {
+      "pinyin": "nǐ",
+      "audio": "ni3",
+      "meanings": [
+        {
+          "t": "称对方，听话的人。",
+          "py": [
+            "chēng",
+            "duì",
+            "fāng",
+            null,
+            "tīng",
+            "huà",
+            "de",
+            "rén",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "你好",
+          "py": [
+            "nǐ",
+            "hǎo"
+          ]
+        },
+        {
+          "t": "你们",
+          "py": [
+            "nǐ",
+            "men"
+          ]
+        },
+        {
+          "t": "你的",
+          "py": [
+            "nǐ",
+            "de"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "你好，我叫小明。",
+          "py": [
+            "nǐ",
+            "hǎo",
+            null,
+            "wǒ",
+            "jiào",
+            "xiǎo",
+            "míng",
+            null
+          ]
+        },
+        {
+          "t": "你们明天来我家玩。",
+          "py": [
+            "nǐ",
+            "men",
+            "míng",
+            "tiān",
+            "lái",
+            "wǒ",
+            "jiā",
+            "wán",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

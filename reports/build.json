@@ -1,0 +1,30 @@
+{
+  "buildId": "9d9d8267bf41",
+  "date": "2026-12-16",
+  "dryRun": false,
+  "index": {
+    "file": "index.0e7b6be4c8.json",
+    "sha256": "0e7b6be4c80c8ce0f4ee40ee1ca459903cbac46c88c0f76570994a7df456d494",
+    "bytes": 274233
+  },
+  "counts": {
+    "catalog": 3500,
+    "published": 93,
+    "placeholder": 3407,
+    "strokes": 93,
+    "audio": 1002,
+    "wordShards": 2622,
+    "shards": 38
+  },
+  "words": {
+    "total": 11295,
+    "vocab": 10940,
+    "dict": 355,
+    "withExamples": 562
+  },
+  "missingPinyin": [],
+  "charJsonMaxBytes": 1298,
+  "charJsonAvgBytes": 766,
+  "changed": [],
+  "removed": []
+}

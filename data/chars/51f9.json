@@ -1,0 +1,101 @@
+{
+  "char": "凹",
+  "level": "ext",
+  "radical": "凵",
+  "strokes": 5,
+  "readings": [
+    {
+      "pinyin": "āo",
+      "audio": "ao1",
+      "meanings": [
+        {
+          "t": "周围高，中间低。",
+          "py": [
+            "zhōu",
+            "wéi",
+            "gāo",
+            null,
+            "zhōng",
+            "jiān",
+            "dī",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "凹凸",
+          "py": [
+            "āo",
+            "tū"
+          ]
+        },
+        {
+          "t": "凹陷",
+          "py": [
+            "āo",
+            "xiàn"
+          ]
+        },
+        {
+          "t": "凹地",
+          "py": [
+            "āo",
+            "dì"
+          ]
+        },
+        {
+          "t": "凹下",
+          "py": [
+            "āo",
+            "xià"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "地面凹下去了一块。",
+          "py": [
+            "dì",
+            "miàn",
+            "āo",
+            "xià",
+            "qù",
+            "le",
+            "yí",
+            "kuài",
+            null
+          ]
+        },
+        {
+          "t": "这条路凹凸不平，不好走。",
+          "py": [
+            "zhè",
+            "tiáo",
+            "lù",
+            "āo",
+            "tū",
+            "bù",
+            "píng",
+            null,
+            "bù",
+            "hǎo",
+            "zǒu",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

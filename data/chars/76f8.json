@@ -1,0 +1,182 @@
+{
+  "char": "相",
+  "level": "3",
+  "radical": "目",
+  "strokes": 9,
+  "readings": [
+    {
+      "pinyin": "xiāng",
+      "audio": "xiang1",
+      "meanings": [
+        {
+          "t": "彼此，双方一样或对应。",
+          "py": [
+            "bǐ",
+            "cǐ",
+            null,
+            "shuāng",
+            "fāng",
+            "yí",
+            "yàng",
+            "huò",
+            "duì",
+            "yìng",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "相同",
+          "py": [
+            "xiāng",
+            "tóng"
+          ]
+        },
+        {
+          "t": "相似",
+          "py": [
+            "xiāng",
+            "sì"
+          ]
+        },
+        {
+          "t": "互相",
+          "py": [
+            "hù",
+            "xiāng"
+          ]
+        },
+        {
+          "t": "相信",
+          "py": [
+            "xiāng",
+            "xìn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我们的想法相同。",
+          "py": [
+            "wǒ",
+            "men",
+            "de",
+            "xiǎng",
+            "fǎ",
+            "xiāng",
+            "tóng",
+            null
+          ]
+        },
+        {
+          "t": "朋友之间要互相帮助。",
+          "py": [
+            "péng",
+            "you",
+            "zhī",
+            "jiān",
+            "yào",
+            "hù",
+            "xiāng",
+            "bāng",
+            "zhù",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "pinyin": "xiàng",
+      "audio": "xiang4",
+      "meanings": [
+        {
+          "t": "人的外表或事物的样子。",
+          "py": [
+            "rén",
+            "de",
+            "wài",
+            "biǎo",
+            "huò",
+            "shì",
+            "wù",
+            "de",
+            "yàng",
+            "zi",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "照相",
+          "py": [
+            "zhào",
+            "xiàng"
+          ]
+        },
+        {
+          "t": "相片",
+          "py": [
+            "xiàng",
+            "piàn"
+          ]
+        },
+        {
+          "t": "长相",
+          "py": [
+            "zhǎng",
+            "xiàng"
+          ]
+        },
+        {
+          "t": "相册",
+          "py": [
+            "xiàng",
+            "cè"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我们在公园里照相。",
+          "py": [
+            "wǒ",
+            "men",
+            "zài",
+            "gōng",
+            "yuán",
+            "lǐ",
+            "zhào",
+            "xiàng",
+            null
+          ]
+        },
+        {
+          "t": "这张相片很好看。",
+          "py": [
+            "zhè",
+            "zhāng",
+            "xiàng",
+            "piàn",
+            "hěn",
+            "hǎo",
+            "kàn",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "updatedAt": "2026-12-16",
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16"
+}

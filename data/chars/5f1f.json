@@ -1,0 +1,99 @@
+{
+  "char": "弟",
+  "level": "1",
+  "radical": "弓",
+  "strokes": 7,
+  "readings": [
+    {
+      "pinyin": "dì",
+      "audio": "di4",
+      "meanings": [
+        {
+          "t": "同辈中比自己年幼的男性。",
+          "py": [
+            "tóng",
+            "bèi",
+            "zhōng",
+            "bǐ",
+            "zì",
+            "jǐ",
+            "nián",
+            "yòu",
+            "de",
+            "nán",
+            "xìng",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "弟弟",
+          "py": [
+            "dì",
+            "di"
+          ]
+        },
+        {
+          "t": "兄弟",
+          "py": [
+            "xiōng",
+            "dì"
+          ]
+        },
+        {
+          "t": "小弟",
+          "py": [
+            "xiǎo",
+            "dì"
+          ]
+        },
+        {
+          "t": "表弟",
+          "py": [
+            "biǎo",
+            "dì"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "弟弟今年五岁。",
+          "py": [
+            "dì",
+            "di",
+            "jīn",
+            "nián",
+            "wǔ",
+            "suì",
+            null
+          ]
+        },
+        {
+          "t": "我和弟弟一起玩。",
+          "py": [
+            "wǒ",
+            "hé",
+            "dì",
+            "di",
+            "yì",
+            "qǐ",
+            "wán",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

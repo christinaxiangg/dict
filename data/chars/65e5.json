@@ -1,0 +1,114 @@
+{
+  "char": "日",
+  "level": "1",
+  "radical": "日",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "rì",
+      "audio": "ri4",
+      "meanings": [
+        {
+          "t": "太阳。",
+          "py": [
+            "tài",
+            "yáng",
+            null
+          ]
+        },
+        {
+          "t": "从天亮到天黑的一段时间。",
+          "py": [
+            "cóng",
+            "tiān",
+            "liàng",
+            "dào",
+            "tiān",
+            "hēi",
+            "de",
+            "yí",
+            "duàn",
+            "shí",
+            "jiān",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "生日",
+          "py": [
+            "shēng",
+            "rì"
+          ]
+        },
+        {
+          "t": "日子",
+          "py": [
+            "rì",
+            "zi"
+          ]
+        },
+        {
+          "t": "今日",
+          "py": [
+            "jīn",
+            "rì"
+          ]
+        },
+        {
+          "t": "日光",
+          "py": [
+            "rì",
+            "guāng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "今天是妈妈的生日。",
+          "py": [
+            "jīn",
+            "tiān",
+            "shì",
+            "mā",
+            "ma",
+            "de",
+            "shēng",
+            "rì",
+            null
+          ]
+        },
+        {
+          "t": "新的一年，日子会越来越好。",
+          "py": [
+            "xīn",
+            "de",
+            "yì",
+            "nián",
+            null,
+            "rì",
+            "zi",
+            "huì",
+            "yuè",
+            "lái",
+            "yuè",
+            "hǎo",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

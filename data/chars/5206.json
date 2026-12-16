@@ -1,0 +1,104 @@
+{
+  "char": "分",
+  "level": "1",
+  "radical": "刀",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "fēn",
+      "audio": "fen1",
+      "meanings": [
+        {
+          "t": "把整体划开，变成几块或几份。",
+          "py": [
+            "bǎ",
+            "zhěng",
+            "tǐ",
+            "huà",
+            "kāi",
+            null,
+            "biàn",
+            "chéng",
+            "jǐ",
+            "kuài",
+            "huò",
+            "jǐ",
+            "fèn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "分开",
+          "py": [
+            "fēn",
+            "kāi"
+          ]
+        },
+        {
+          "t": "分钟",
+          "py": [
+            "fēn",
+            "zhōng"
+          ]
+        },
+        {
+          "t": "十分",
+          "py": [
+            "shí",
+            "fēn"
+          ]
+        },
+        {
+          "t": "分数",
+          "py": [
+            "fēn",
+            "shù"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "妈妈把蛋糕分给大家。",
+          "py": [
+            "mā",
+            "ma",
+            "bǎ",
+            "dàn",
+            "gāo",
+            "fēn",
+            "gěi",
+            "dà",
+            "jiā",
+            null
+          ]
+        },
+        {
+          "t": "现在是八点十分。",
+          "py": [
+            "xiàn",
+            "zài",
+            "shì",
+            "bā",
+            "diǎn",
+            "shí",
+            "fēn",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "updatedAt": "2026-12-16",
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16"
+}

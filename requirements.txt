@@ -1,0 +1,5 @@
+pypinyin>=0.53
+jsonschema>=4.23
+PyYAML>=6.0
+edge-tts>=6.1
+pillow>=10.0

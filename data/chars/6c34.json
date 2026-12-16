@@ -1,0 +1,99 @@
+{
+  "char": "水",
+  "level": "1",
+  "radical": "水",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "shuǐ",
+      "audio": "shui3",
+      "meanings": [
+        {
+          "t": "无色无味、能喝的液体。",
+          "py": [
+            "wú",
+            "sè",
+            "wú",
+            "wèi",
+            null,
+            "néng",
+            "hē",
+            "de",
+            "yè",
+            "tǐ",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "水果",
+          "py": [
+            "shuǐ",
+            "guǒ"
+          ]
+        },
+        {
+          "t": "喝水",
+          "py": [
+            "hē",
+            "shuǐ"
+          ]
+        },
+        {
+          "t": "水平",
+          "py": [
+            "shuǐ",
+            "píng"
+          ]
+        },
+        {
+          "t": "山水",
+          "py": [
+            "shān",
+            "shuǐ"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我每天都要多喝水。",
+          "py": [
+            "wǒ",
+            "měi",
+            "tiān",
+            "dōu",
+            "yào",
+            "duō",
+            "hē",
+            "shuǐ",
+            null
+          ]
+        },
+        {
+          "t": "我喜欢吃水果。",
+          "py": [
+            "wǒ",
+            "xǐ",
+            "huan",
+            "chī",
+            "shuǐ",
+            "guǒ",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

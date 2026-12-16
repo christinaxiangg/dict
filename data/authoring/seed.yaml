@@ -1,0 +1,1418 @@
+# 首批人工撰写与审核的样稿（M2 样板）
+# 运行 python scripts/generate.py 会把这些内容生成为 draft 状态的单字 JSON，
+# 再由 scripts/review.py 审核发布。释义、词语、例句均为项目原创，未抄录任何词典。
+- char: 一
+  readings:
+    - pinyin: yī
+      meanings:
+        - 最小的正整数。
+      words:
+        - 一起
+        - 第一
+        - 一天
+        - 一个
+      sentences:
+        - 我们一起去学校。
+        - 这是我第一次来。
+- char: 不
+  readings:
+    - pinyin: bù
+      meanings:
+        - 用在动词或形容词前，表示否定。
+      words:
+        - 不是
+        - 不好
+        - 不要
+        - 不能
+      sentences:
+        - 我不是老师。
+        - 今天天气不好。
+- char: 的
+  readings:
+    - pinyin: de
+      meanings:
+        - 用在词语后面，表示所属或修饰关系。
+      words:
+        - 我的
+        - 你的
+        - 新的
+        - 有的
+      sentences:
+        - 这是我的书。
+        - 她有一个新的书包。
+    - pinyin: dì
+      meanings:
+        - 想要达到某处或某目标。
+      words:
+        - 目的
+        - 目的地
+      sentences:
+        - 我的目的地是学校。
+- char: 了
+  readings:
+    - pinyin: le
+      meanings:
+        - 放在动词后面，表示动作已经完成。
+      words:
+        - 吃了
+        - 来了
+        - 走了
+        - 买了
+      sentences:
+        - 我吃了早饭。
+        - 他昨天去了学校。
+    - pinyin: liǎo
+      meanings:
+        - 明白，知道。
+      words:
+        - 了解
+        - 了不起
+      sentences:
+        - 我很了解他。
+        - 这件事真了不起。
+- char: 是
+  readings:
+    - pinyin: shì
+      meanings:
+        - 表示判断，连接前后两部分。
+      words:
+        - 是的
+        - 但是
+        - 可是
+        - 不是
+      sentences:
+        - 这本书是我的。
+        - 他是一名学生。
+- char: 我
+  readings:
+    - pinyin: wǒ
+      meanings:
+        - 称自己，说话人自己。
+      words:
+        - 我们
+        - 我的
+        - 我家
+        - 自我
+      sentences:
+        - 我是小学生。
+        - 我们一起去公园。
+- char: 你
+  readings:
+    - pinyin: nǐ
+      meanings:
+        - 称对方，听话的人。
+      words:
+        - 你好
+        - 你们
+        - 你的
+      sentences:
+        - 你好，我叫小明。
+        - 你们明天来我家玩。
+- char: 他
+  readings:
+    - pinyin: tā
+      meanings:
+        - 称自己和对方以外的另一个人。
+      words:
+        - 他们
+        - 他人
+        - 他的
+      sentences:
+        - 他是我哥哥。
+        - 他们一起打篮球。
+- char: 在
+  readings:
+    - pinyin: zài
+      meanings:
+        - 表示位置，或表示动作目前持续。
+      words:
+        - 现在
+        - 正在
+        - 在家
+        - 不在
+      sentences:
+        - 我在家里看书。
+        - 妈妈正在做饭。
+- char: 有
+  readings:
+    - pinyin: yǒu
+      meanings:
+        - 表示存在，或表示某物属于谁。
+      words:
+        - 没有
+        - 有名
+        - 有的
+      sentences:
+        - 我有一个好朋友。
+        - 这本书很有意思。
+- char: 好
+  readings:
+    - pinyin: hǎo
+      meanings:
+        - 让人满意，优点多。
+      words:
+        - 你好
+        - 好吃
+        - 好朋友
+        - 好看
+      sentences:
+        - 今天天气真好。
+        - 妈妈做的饭很好吃。
+    - pinyin: hào
+      meanings:
+        - 喜爱，有兴趣。
+      words:
+        - 爱好
+        - 好学
+        - 好奇
+      sentences:
+        - 我的爱好是看书。
+        - 他很好学，每天都看书。
+- char: 这
+  readings:
+    - pinyin: zhè
+      meanings:
+        - 指离说话人较近的人或事物。
+      words:
+        - 这里
+        - 这个
+        - 这些
+        - 这样
+      sentences:
+        - 这是我的学校。
+        - 这里的花真好看。
+- char: 和
+  readings:
+    - pinyin: hé
+      meanings:
+        - 跟，连接并列的人或事物。
+      words:
+        - 和平
+        - 温和
+        - 和好
+      sentences:
+        - 我和他是好朋友。
+        - 今天天气温和，我们去公园。
+- char: 行
+  readings:
+    - pinyin: xíng
+      meanings:
+        - 走路。
+      words:
+        - 步行
+        - 行走
+        - 旅行
+        - 不行
+      sentences:
+        - 我们步行回家。
+        - 旅行让我很开心。
+    - pinyin: háng
+      meanings:
+        - 排成的一列。
+        - 某些营业机构。
+      words:
+        - 银行
+        - 行业
+        - 一行
+      sentences:
+        - 银行旁边有一家商店。
+        - 我们排成一行走进教室。
+- char: 长
+  readings:
+    - pinyin: cháng
+      meanings:
+        - 两点之间距离大。
+      words:
+        - 很长
+        - 长短
+        - 长跑
+      sentences:
+        - 这条小路很长。
+        - 他的头发很长。
+    - pinyin: zhǎng
+      meanings:
+        - 年纪较大。
+        - 发育，由小变大。
+      words:
+        - 长大
+        - 成长
+        - 生长
+      sentences:
+        - 弟弟长大了。
+        - 小树在阳光下生长。
+- char: 乐
+  readings:
+    - pinyin: lè
+      meanings:
+        - 高兴，心里愉快。
+      words:
+        - 快乐
+        - 可乐
+        - 乐园
+      sentences:
+        - 和家人在一起很快乐。
+        - 可乐是甜的。
+    - pinyin: yuè
+      meanings:
+        - 有节奏、好听的声音。
+      words:
+        - 音乐
+        - 乐器
+        - 乐队
+        - 乐曲
+      sentences:
+        - 我们全家去听音乐会。
+        - 姐姐在音乐会上弹钢琴。
+- char: 还
+  readings:
+    - pinyin: hái
+      meanings:
+        - 表示动作或状态继续。
+      words:
+        - 还有
+        - 还是
+        - 还好
+      sentences:
+        - 他还没来学校。
+        - 外面还在下雨。
+    - pinyin: huán
+      meanings:
+        - 把借来的东西交回原处。
+      words:
+        - 归还
+        - 还书
+        - 还钱
+      sentences:
+        - 我去图书馆还书。
+        - 他把借来的笔归还了。
+- char: 只
+  readings:
+    - pinyin: zhǐ
+      meanings:
+        - 表示限于某个范围。
+      words:
+        - 只有
+        - 只是
+        - 只要
+        - 只好
+      sentences:
+        - 我只有一个好朋友。
+        - 他只是笑了笑。
+    - pinyin: zhī
+      meanings:
+        - 用于计算某些动物的量词。
+      words:
+        - 一只
+        - 两只
+        - 三只
+      sentences:
+        - 树上有一只小鸟。
+        - 我家里有两只小猫。
+- char: 种
+  readings:
+    - pinyin: zhǒng
+      meanings:
+        - 生物传代繁殖的物质。
+        - 类别，样式。
+      words:
+        - 种子
+        - 品种
+        - 各种
+        - 种类
+      sentences:
+        - 我把种子种在花盆里。
+        - 这种花很好看。
+    - pinyin: zhòng
+      meanings:
+        - 把籽粒或幼苗放进土里，让它生长。
+      words:
+        - 种树
+        - 种花
+        - 种菜
+        - 种地
+      sentences:
+        - 我们在院子里种树。
+        - 爷爷喜欢种花。
+- char: 少
+  readings:
+    - pinyin: shǎo
+      meanings:
+        - 数量小。
+      words:
+        - 多少
+        - 很少
+        - 不少
+        - 少数
+      sentences:
+        - 今天来的人很少。
+        - 这里的书真不少。
+    - pinyin: shào
+      meanings:
+        - 年纪轻。
+      words:
+        - 少年
+        - 少女
+        - 老少
+      sentences:
+        - 那个少年跑得很快。
+        - 他年少时就喜欢读书。
+- char: 教
+  readings:
+    - pinyin: jiāo
+      meanings:
+        - 把知识或技能传给别人。
+      words:
+        - 教书
+        - 教课
+        - 教他
+      sentences:
+        - 王老师教我们语文。
+        - 姐姐教我画画。
+    - pinyin: jiào
+      meanings:
+        - 培养人的工作或从事这种工作的人。
+      words:
+        - 教师
+        - 教室
+        - 教育
+        - 请教
+      sentences:
+        - 李老师在教室里上课。
+        - 我向老师请教问题。
+- char: 为
+  readings:
+    - pinyin: wéi
+      meanings:
+        - 做，当作。
+      words:
+        - 认为
+        - 作为
+        - 成为
+        - 行为
+      sentences:
+        - 他长大后想成为医生。
+        - 我认为这个办法很好。
+    - pinyin: wèi
+      meanings:
+        - 表示目的或原因。
+      words:
+        - 因为
+        - 为了
+        - 为什么
+      sentences:
+        - 因为下雨，我们没去公园。
+        - 为了身体健康，他每天跑步。
+- char: 觉
+  readings:
+    - pinyin: jué
+      meanings:
+        - 感到，体会到。
+      words:
+        - 觉得
+        - 感觉
+        - 发觉
+      sentences:
+        - 我觉得今天有点冷。
+        - 我发觉他已经回家了。
+    - pinyin: jiào
+      meanings:
+        - 睡眠，从睡着到醒来的一段休息。
+      words:
+        - 睡觉
+        - 午觉
+        - 一觉
+      sentences:
+        - 我每天晚上九点睡觉。
+        - 中午睡个午觉很舒服。
+- char: 得
+  readings:
+    - pinyin: dé
+      meanings:
+        - 获取，拥有。
+      words:
+        - 得到
+        - 取得
+        - 得分
+        - 心得
+      sentences:
+        - 他这次考试得了满分。
+        - 我得到了老师的表扬。
+    - pinyin: de
+      meanings:
+        - 用在动词后面，连接表示程度或结果的词。
+      words:
+        - 跑得快
+        - 写得好
+        - 说得好
+        - 长得高
+      sentences:
+        - 他跑得很快。
+        - 妹妹画得很好看。
+- char: 地
+  readings:
+    - pinyin: dì
+      meanings:
+        - 脚下的大片表面。
+      words:
+        - 地方
+        - 土地
+        - 地面
+        - 地图
+      sentences:
+        - 这里是种花的好地方。
+        - 地图上有一条小河。
+    - pinyin: de
+      meanings:
+        - 放在词语后面，说明动作怎样进行。
+      words:
+        - 慢慢地
+        - 轻轻地
+        - 认真地
+        - 高兴地
+      sentences:
+        - 他慢慢地走进教室。
+        - 她认真地写作业。
+- char: 发
+  readings:
+    - pinyin: fā
+      meanings:
+        - 送出，交给别人。
+        - 产生，长出。
+      words:
+        - 发现
+        - 发生
+        - 出发
+        - 发言
+      sentences:
+        - 我发现窗外下雪了。
+        - 我们明天早上出发。
+    - pinyin: fà
+      meanings:
+        - 头上长出的毛。
+      words:
+        - 理发
+        - 白发
+        - 发型
+        - 长发
+      sentences:
+        - 姐姐剪了新发型。
+        - 爷爷的白发像雪一样。
+- char: 看
+  readings:
+    - pinyin: kàn
+      meanings:
+        - 用眼睛了解事物。
+      words:
+        - 看见
+        - 看书
+        - 观看
+        - 好看
+      sentences:
+        - 妹妹喜欢看图画书。
+        - 我看见小鸟飞走了。
+- char: 听
+  readings:
+    - pinyin: tīng
+      meanings:
+        - 用耳朵接收声音。
+      words:
+        - 听见
+        - 听说
+        - 好听
+        - 听讲
+      sentences:
+        - 我听见门外有声音。
+        - 妹妹在听老师讲故事。
+- char: 说
+  readings:
+    - pinyin: shuō
+      meanings:
+        - 用嘴把意思表达出来。
+      words:
+        - 说话
+        - 说明
+        - 听说
+        - 小说
+      sentences:
+        - 他说明天来我家。
+        - 请你说慢一点。
+- char: 重
+  readings:
+    - pinyin: zhòng
+      meanings:
+        - 分量大。
+        - 主要，要紧。
+      words:
+        - 重要
+        - 体重
+        - 沉重
+        - 重点
+      sentences:
+        - 这个书包很重。
+        - 保护环境非常重要。
+    - pinyin: chóng
+      meanings:
+        - 又一次，再。
+      words:
+        - 重复
+        - 重新
+        - 重做
+      sentences:
+        - 他把课文重新读了一遍。
+        - 这道题我重做了一次。
+- char: 中
+  readings:
+    - pinyin: zhōng
+      meanings:
+        - 和四周距离相等的位置。
+        - 在一定范围内。
+      words:
+        - 中间
+        - 中国
+        - 中午
+        - 中心
+      sentences:
+        - 我坐在教室中间。
+        - 中午我们去食堂吃饭。
+    - pinyin: zhòng
+      meanings:
+        - 正好达到目标。
+      words:
+        - 中奖
+        - 猜中
+        - 打中
+        - 看中
+      sentences:
+        - 哥哥猜中了这道题。
+        - 爸爸中奖了，非常高兴。
+- char: 空
+  readings:
+    - pinyin: kōng
+      meanings:
+        - 里面没有东西。
+      words:
+        - 天空
+        - 空气
+        - 空间
+        - 空中
+      sentences:
+        - 天空中有几朵白云。
+        - 这里的空气很新鲜。
+    - pinyin: kòng
+      meanings:
+        - 还没有使用的时间或地方。
+      words:
+        - 有空
+        - 空闲
+        - 填空
+        - 空地
+      sentences:
+        - 我明天下午有空。
+        - 他在空地上踢足球。
+- char: 相
+  readings:
+    - pinyin: xiāng
+      meanings:
+        - 彼此，双方一样或对应。
+      words:
+        - 相同
+        - 相似
+        - 互相
+        - 相信
+      sentences:
+        - 我们的想法相同。
+        - 朋友之间要互相帮助。
+    - pinyin: xiàng
+      meanings:
+        - 人的外表或事物的样子。
+      words:
+        - 照相
+        - 相片
+        - 长相
+        - 相册
+      sentences:
+        - 我们在公园里照相。
+        - 这张相片很好看。
+- char: 爱
+  readings:
+    - pinyin: ài
+      meanings:
+        - 对人或事物有很深的感情。
+      words:
+        - 爱人
+        - 可爱
+        - 爱好
+        - 热爱
+      sentences:
+        - 我爱我的家。
+        - 弟弟非常可爱。
+- char: 家
+  readings:
+    - pinyin: jiā
+      meanings:
+        - 共同生活的亲人和住的地方。
+      words:
+        - 家人
+        - 回家
+        - 国家
+        - 大家
+      sentences:
+        - 我们一家人在一起吃饭。
+        - 哥哥每天走路回家。
+- char: 爸
+  readings:
+    - pinyin: bà
+      meanings:
+        - 男性的家长，父亲的称呼。
+      words:
+        - 爸爸
+        - 爸妈
+        - 老爸
+      sentences:
+        - 爸爸和我一起去公园。
+        - 爸爸每天送我上学。
+- char: 妈
+  readings:
+    - pinyin: mā
+      meanings:
+        - 母亲，家里照顾孩子的女性长辈。
+      words:
+        - 妈妈
+        - 爸妈
+        - 姑妈
+      sentences:
+        - 妈妈在家里做饭。
+        - 我爱我的妈妈。
+- char: 哥
+  readings:
+    - pinyin: gē
+      meanings:
+        - 同辈中比自己年长的男性。
+      words:
+        - 哥哥
+        - 大哥
+        - 表哥
+      sentences:
+        - 哥哥和我一起打篮球。
+        - 大哥在外地工作。
+- char: 姐
+  readings:
+    - pinyin: jiě
+      meanings:
+        - 同辈中比自己年长的女性。
+      words:
+        - 姐姐
+        - 大姐
+        - 姐妹
+        - 表姐
+      sentences:
+        - 姐姐和我一起上学。
+        - 姐姐最喜欢画画。
+- char: 弟
+  readings:
+    - pinyin: dì
+      meanings:
+        - 同辈中比自己年幼的男性。
+      words:
+        - 弟弟
+        - 兄弟
+        - 小弟
+        - 表弟
+      sentences:
+        - 弟弟今年五岁。
+        - 我和弟弟一起玩。
+- char: 妹
+  readings:
+    - pinyin: mèi
+      meanings:
+        - 同辈中比自己年幼的女性。
+      words:
+        - 妹妹
+        - 姐妹
+        - 小妹
+        - 表妹
+      sentences:
+        - 妹妹今年上小学。
+        - 我给妹妹讲故事。
+- char: 儿
+  readings:
+    - pinyin: ér
+      meanings:
+        - 小孩子。
+      words:
+        - 儿子
+        - 女儿
+        - 儿童
+        - 儿歌
+      sentences:
+        - 儿童节我们表演节目。
+        - 儿子和女儿都上学了。
+- char: 子
+  readings:
+    - pinyin: zǐ
+      meanings:
+        - 古代指儿女，现在多指男孩。
+      words:
+        - 子女
+        - 子孙
+        - 子弟
+        - 独生子
+      sentences:
+        - 父母都希望子女健康。
+        - 他是家里的独生子。
+- char: 学
+  readings:
+    - pinyin: xué
+      meanings:
+        - 获得知识或技能。
+      words:
+        - 学习
+        - 学生
+        - 小学
+        - 同学
+      sentences:
+        - 我在学校学习汉语。
+        - 同学们在教室里学习。
+- char: 老
+  readings:
+    - pinyin: lǎo
+      meanings:
+        - 年纪大，也指存在很久的。
+      words:
+        - 老师
+        - 老人
+        - 古老
+        - 老板
+      sentences:
+        - 那位老人每天早上去公园。
+        - 老师教我们读书写字。
+- char: 师
+  readings:
+    - pinyin: shī
+      meanings:
+        - 传授知识或技能的人。
+      words:
+        - 老师
+        - 教师
+        - 师生
+        - 师傅
+      sentences:
+        - 老师耐心地回答我的问题。
+        - 我想长大后当一名教师。
+- char: 生
+  readings:
+    - pinyin: shēng
+      meanings:
+        - 从母体或种子里长出来。
+        - 正在学习的人。
+      words:
+        - 学生
+        - 先生
+        - 生活
+        - 生日
+      sentences:
+        - 今天是我的生日。
+        - 学生在教室里读书。
+- char: 书
+  readings:
+    - pinyin: shū
+      meanings:
+        - 装订成册的文字读物。
+      words:
+        - 书包
+        - 看书
+        - 图书
+        - 书店
+      sentences:
+        - 我每天放学后看书。
+        - 这本新书很有意思。
+- char: 朋
+  readings:
+    - pinyin: péng
+      meanings:
+        - 彼此有交情、常在一起的人。
+      words:
+        - 朋友
+        - 小朋友
+        - 好朋友
+      sentences:
+        - 我们班的小朋友都很友好。
+        - 他是我的好朋友。
+- char: 友
+  readings:
+    - pinyin: yǒu
+      meanings:
+        - 彼此有交情、互相帮助的人。
+      words:
+        - 友好
+        - 好友
+        - 网友
+        - 友爱
+      sentences:
+        - 我和小明是好友。
+        - 同学之间要友好相处。
+- char: 人
+  readings:
+    - pinyin: rén
+      meanings:
+        - 会说话、能劳动的高等动物。
+      words:
+        - 人们
+        - 大人
+        - 人口
+        - 工人
+      sentences:
+        - 公园里有很多人。
+        - 大人们都在工作。
+- char: 大
+  readings:
+    - pinyin: dà
+      meanings:
+        - 体积、面积或数量超过一般。
+      words:
+        - 大人
+        - 大家
+        - 长大
+        - 大学
+      sentences:
+        - 这个苹果很大。
+        - 我姐姐在北京上大学。
+- char: 小
+  readings:
+    - pinyin: xiǎo
+      meanings:
+        - 体积、面积或数量少于一般。
+      words:
+        - 小学
+        - 小时
+        - 小心
+        - 大小
+      sentences:
+        - 我家有一只小狗。
+        - 我们在小学里学习。
+- char: 上
+  readings:
+    - pinyin: shàng
+      meanings:
+        - 位置在高处。
+        - 由低处到高处。
+      words:
+        - 上学
+        - 上课
+        - 早上
+        - 上面
+      sentences:
+        - 我每天早上去上学。
+        - 桌子上有一本书。
+- char: 下
+  readings:
+    - pinyin: xià
+      meanings:
+        - 位置在低处。
+        - 由高处到低处。
+      words:
+        - 下雨
+        - 下面
+        - 下午
+        - 下课
+      sentences:
+        - 外面正在下雨。
+        - 下课了，我们去操场玩。
+- char: 天
+  readings:
+    - pinyin: tiān
+      meanings:
+        - 人头顶上方的广阔空间。
+        - 一昼夜的时间。
+      words:
+        - 今天
+        - 明天
+        - 天气
+        - 天空
+      sentences:
+        - 今天的天气非常好。
+        - 天空中飘着几朵白云。
+- char: 日
+  readings:
+    - pinyin: rì
+      meanings:
+        - 太阳。
+        - 从天亮到天黑的一段时间。
+      words:
+        - 生日
+        - 日子
+        - 今日
+        - 日光
+      sentences:
+        - 今天是妈妈的生日。
+        - 新的一年，日子会越来越好。
+- char: 月
+  readings:
+    - pinyin: yuè
+      meanings:
+        - 夜空中明亮的天体，绕着地球转。
+        - 计算时间的单位，一年分为十二份。
+      words:
+        - 月亮
+        - 一月
+        - 月光
+        - 月饼
+      sentences:
+        - 天上的月亮又圆又亮。
+        - 一年有十二个月。
+- char: 山
+  readings:
+    - pinyin: shān
+      meanings:
+        - 地面上高耸起来的部分。
+      words:
+        - 高山
+        - 上山
+        - 山水
+        - 山羊
+      sentences:
+        - 远处有一座高山。
+        - 周末我们去爬山。
+- char: 水
+  readings:
+    - pinyin: shuǐ
+      meanings:
+        - 无色无味、能喝的液体。
+      words:
+        - 水果
+        - 喝水
+        - 水平
+        - 山水
+      sentences:
+        - 我每天都要多喝水。
+        - 我喜欢吃水果。
+- char: 火
+  readings:
+    - pinyin: huǒ
+      meanings:
+        - 物体燃烧时发出的光和热。
+      words:
+        - 火车
+        - 大火
+        - 火花
+        - 着火
+      sentences:
+        - 火车慢慢地开走了。
+        - 夏天的太阳像火一样热。
+- char: 年
+  readings:
+    - pinyin: nián
+      meanings:
+        - 地球绕太阳一周的时间。
+      words:
+        - 今年
+        - 明年
+        - 去年
+        - 年级
+      sentences:
+        - 我今年八岁了。
+        - 新的一年开始了。
+- char: 时
+  readings:
+    - pinyin: shí
+      meanings:
+        - 钟表上的钟点或一段光阴。
+      words:
+        - 时间
+        - 时候
+        - 小时
+        - 同时
+      sentences:
+        - 现在是吃午饭的时间。
+        - 小时候，我常去外婆家。
+- char: 分
+  readings:
+    - pinyin: fēn
+      meanings:
+        - 把整体划开，变成几块或几份。
+      words:
+        - 分开
+        - 分钟
+        - 十分
+        - 分数
+      sentences:
+        - 妈妈把蛋糕分给大家。
+        - 现在是八点十分。
+- char: 今
+  readings:
+    - pinyin: jīn
+      meanings:
+        - 现在，目前。
+      words:
+        - 今天
+        - 今年
+        - 如今
+        - 今后
+      sentences:
+        - 今天我们一起去看电影。
+        - 今年夏天特别热。
+- char: 明
+  readings:
+    - pinyin: míng
+      meanings:
+        - 亮，光线充足。
+        - 清楚，懂得。
+      words:
+        - 明天
+        - 明白
+        - 明亮
+        - 聪明
+      sentences:
+        - 明天我们一起去公园。
+        - 教室里的灯非常明亮。
+- char: 昨
+  readings:
+    - pinyin: zuó
+      meanings:
+        - 今天以前的一天。
+      words:
+        - 昨天
+        - 昨日
+        - 昨晚
+        - 昨夜
+      sentences:
+        - 昨天我和妈妈去超市了。
+        - 昨晚的月亮特别圆。
+- char: 星
+  readings:
+    - pinyin: xīng
+      meanings:
+        - 夜空中发亮的天体。
+      words:
+        - 星星
+        - 星空
+        - 明星
+        - 星期
+      sentences:
+        - 夜空中有许多星星。
+        - 星期天我们去公园玩。
+- char: 期
+  readings:
+    - pinyin: qī
+      meanings:
+        - 规定的一段时间或约定的日子。
+      words:
+        - 星期
+        - 日期
+        - 学期
+        - 期待
+      sentences:
+        - 这个星期我们要学习新课。
+        - 开学日期已经确定了。
+- char: 花
+  readings:
+    - pinyin: huā
+      meanings:
+        - 植物开出的好看部分，常有香味。
+      words:
+        - 开花
+        - 花园
+        - 鲜花
+        - 雪花
+      sentences:
+        - 花园里的花都开了。
+        - 春天到了，桃花开了。
+- char: 雨
+  readings:
+    - pinyin: yǔ
+      meanings:
+        - 从云里落下来的水滴。
+      words:
+        - 下雨
+        - 大雨
+        - 雨伞
+        - 雨衣
+      sentences:
+        - 外面下起了大雨。
+        - 下雨了，别忘了带雨伞。
+- char: 雪
+  readings:
+    - pinyin: xuě
+      meanings:
+        - 空中落下的白色结晶，遇热会融化。
+      words:
+        - 下雪
+        - 白雪
+        - 雪人
+        - 雪花
+      sentences:
+        - 冬天到了，天上下雪了。
+        - 我们一起堆雪人。
+- char: 吃
+  readings:
+    - pinyin: chī
+      meanings:
+        - 把食物放进嘴里咽下去。
+      words:
+        - 吃饭
+        - 好吃
+        - 小吃
+        - 吃亏
+      sentences:
+        - 我们中午在学校吃饭。
+        - 这个苹果很好吃。
+- char: 喝
+  readings:
+    - pinyin: hē
+      meanings:
+        - 把水或饮料咽下去。
+      words:
+        - 喝水
+        - 喝茶
+        - 喝酒
+        - 喝汤
+      sentences:
+        - 运动后要多喝水。
+        - 爷爷喜欢喝茶。
+- char: 读
+  readings:
+    - pinyin: dú
+      meanings:
+        - 看着文字念出声音。
+        - 看着文字理解意思。
+      words:
+        - 读书
+        - 阅读
+        - 朗读
+        - 读音
+      sentences:
+        - 我每天早上读课文。
+        - 多读书能增长知识。
+- char: 写
+  readings:
+    - pinyin: xiě
+      meanings:
+        - 用笔在纸上做出文字或图画。
+      words:
+        - 写字
+        - 书写
+        - 写作
+        - 听写
+      sentences:
+        - 我在本子上写字。
+        - 他写的字非常工整。
+- char: 走
+  readings:
+    - pinyin: zǒu
+      meanings:
+        - 用脚移动身体，向前行进。
+      words:
+        - 走路
+        - 行走
+        - 走开
+      sentences:
+        - 我们走路去学校。
+        - 他吃完早饭就走了。
+- char: 来
+  readings:
+    - pinyin: lái
+      meanings:
+        - 从别处到说话人所在的地方。
+      words:
+        - 回来
+        - 出来
+        - 本来
+        - 未来
+      sentences:
+        - 爸爸明天来学校看我。
+        - 春天来了，天气暖和了。
+- char: 去
+  readings:
+    - pinyin: qù
+      meanings:
+        - 从说话人所在的地方到别处。
+      words:
+        - 出去
+        - 去年
+        - 过去
+        - 回去
+      sentences:
+        - 我们周末去公园玩。
+        - 他去年开始学习汉语。
+- char: 回
+  readings:
+    - pinyin: huí
+      meanings:
+        - 从别处到原来的地方。
+      words:
+        - 回家
+        - 回来
+        - 回去
+        - 回答
+      sentences:
+        - 放学后我走路回家。
+        - 请回答老师的问题。
+- char: 开
+  readings:
+    - pinyin: kāi
+      meanings:
+        - 使关闭的东西不再关闭。
+        - 启动，发动。
+      words:
+        - 打开
+        - 开门
+        - 开始
+        - 开车
+      sentences:
+        - 请打开窗户。
+        - 爸爸每天开车去上班。
+- char: 关
+  readings:
+    - pinyin: guān
+      meanings:
+        - 使开着的东西合上，也指停止使用。
+      words:
+        - 关门
+        - 关上
+        - 关心
+        - 开关
+      sentences:
+        - 离开教室时要关灯。
+        - 他非常关心我的学习。
+- char: 猫
+  readings:
+    - pinyin: māo
+      meanings:
+        - 一种会捉老鼠的家养动物。
+      words:
+        - 小猫
+        - 猫咪
+        - 熊猫
+        - 花猫
+      sentences:
+        - 我家的小猫非常可爱。
+        - 小猫在沙发上睡觉。
+- char: 狗
+  readings:
+    - pinyin: gǒu
+      meanings:
+        - 一种嗅觉灵敏、常帮人看家的动物。
+      words:
+        - 小狗
+        - 猎狗
+        - 狗熊
+      sentences:
+        - 小狗在院子里跑来跑去。
+        - 我最喜欢我家的小狗。
+- char: 车
+  readings:
+    - pinyin: chē
+      meanings:
+        - 陆地上有轮子的交通工具。
+      words:
+        - 火车
+        - 汽车
+        - 开车
+        - 车站
+      sentences:
+        - 爸爸开车送我去学校。
+        - 车站里人很多。
+- char: 买
+  readings:
+    - pinyin: mǎi
+      meanings:
+        - 用钱换回东西。
+      words:
+        - 买卖
+        - 购买
+        - 买菜
+        - 买东西
+      sentences:
+        - 妈妈去超市买东西。
+        - 我买了一个新书包。
+- char: 电
+  readings:
+    - pinyin: diàn
+      meanings:
+        - 能发光、发热、推动机器的能源。
+      words:
+        - 电话
+        - 电视
+        - 电脑
+        - 电影
+      sentences:
+        - 我每天晚上看电视。
+        - 妈妈用电脑工作。
+- char: 话
+  readings:
+    - pinyin: huà
+      meanings:
+        - 说出来的、能表达意思的声音。
+      words:
+        - 说话
+        - 电话
+        - 笑话
+        - 听话
+      sentences:
+        - 上课时不要随便说话。
+        - 我给妈妈打了个电话。
+- char: 低
+  readings:
+    - pinyin: dī
+      meanings:
+        - 位置或程度在一般标准之下。
+      words:
+        - 高低
+        - 降低
+        - 低头
+        - 低声
+      sentences:
+        - 他低着头走进教室。
+        - 冬天到了，气温降低了。
+- char: 窗
+  readings:
+    - pinyin: chuāng
+      meanings:
+        - 房屋墙上用来透光、通风的洞口。
+      words:
+        - 窗户
+        - 窗外
+        - 窗台
+        - 车窗
+      sentences:
+        - 我打开窗户，让新鲜空气进来。
+        - 窗外下着大雨。
+- char: 壶
+  readings:
+    - pinyin: hú
+      meanings:
+        - 有把手、有嘴，用来装水或茶的器具。
+      words:
+        - 水壶
+        - 茶壶
+        - 酒壶
+        - 壶嘴
+      sentences:
+        - 茶壶里泡着热茶。
+        - 我拿起水壶去浇花。
+- char: 凹
+  readings:
+    - pinyin: āo
+      meanings:
+        - 周围高，中间低。
+      words:
+        - 凹凸
+        - 凹陷
+        - 凹地
+        - 凹下
+      sentences:
+        - 地面凹下去了一块。
+        - 这条路凹凸不平，不好走。
+- char: 凸
+  readings:
+    - pinyin: tū
+      meanings:
+        - 周围低，中间高。
+      words:
+        - 凹凸
+        - 凸起
+        - 凸出
+        - 凸面
+      sentences:
+        - 桌面上有一块凸起的地方。
+        - 凹凸不平的地面容易积水。

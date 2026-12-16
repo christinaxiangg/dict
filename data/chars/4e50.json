@@ -1,0 +1,173 @@
+{
+  "char": "乐",
+  "level": "2",
+  "radical": "丿",
+  "strokes": 5,
+  "readings": [
+    {
+      "pinyin": "lè",
+      "audio": "le4",
+      "meanings": [
+        {
+          "t": "高兴，心里愉快。",
+          "py": [
+            "gāo",
+            "xìng",
+            null,
+            "xīn",
+            "lǐ",
+            "yú",
+            "kuài",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "快乐",
+          "py": [
+            "kuài",
+            "lè"
+          ]
+        },
+        {
+          "t": "可乐",
+          "py": [
+            "kě",
+            "lè"
+          ]
+        },
+        {
+          "t": "乐园",
+          "py": [
+            "lè",
+            "yuán"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "和家人在一起很快乐。",
+          "py": [
+            "hé",
+            "jiā",
+            "rén",
+            "zài",
+            "yì",
+            "qǐ",
+            "hěn",
+            "kuài",
+            "lè",
+            null
+          ]
+        },
+        {
+          "t": "可乐是甜的。",
+          "py": [
+            "kě",
+            "lè",
+            "shì",
+            "tián",
+            "de",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "pinyin": "yuè",
+      "audio": "yue4",
+      "meanings": [
+        {
+          "t": "有节奏、好听的声音。",
+          "py": [
+            "yǒu",
+            "jié",
+            "zòu",
+            null,
+            "hǎo",
+            "tīng",
+            "de",
+            "shēng",
+            "yīn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "音乐",
+          "py": [
+            "yīn",
+            "yuè"
+          ]
+        },
+        {
+          "t": "乐器",
+          "py": [
+            "yuè",
+            "qì"
+          ]
+        },
+        {
+          "t": "乐队",
+          "py": [
+            "yuè",
+            "duì"
+          ]
+        },
+        {
+          "t": "乐曲",
+          "py": [
+            "yuè",
+            "qǔ"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我们全家去听音乐会。",
+          "py": [
+            "wǒ",
+            "men",
+            "quán",
+            "jiā",
+            "qù",
+            "tīng",
+            "yīn",
+            "yuè",
+            "huì",
+            null
+          ]
+        },
+        {
+          "t": "姐姐在音乐会上弹钢琴。",
+          "py": [
+            "jiě",
+            "jie",
+            "zài",
+            "yīn",
+            "yuè",
+            "huì",
+            "shàng",
+            "tán",
+            "gāng",
+            "qín",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "updatedAt": "2026-12-16",
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16"
+}

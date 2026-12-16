@@ -1,0 +1,106 @@
+{
+  "char": "壶",
+  "level": "6",
+  "radical": "士",
+  "strokes": 10,
+  "readings": [
+    {
+      "pinyin": "hú",
+      "audio": "hu2",
+      "meanings": [
+        {
+          "t": "有把手、有嘴，用来装水或茶的器具。",
+          "py": [
+            "yǒu",
+            "bǎ",
+            "shǒu",
+            null,
+            "yǒu",
+            "zuǐ",
+            null,
+            "yòng",
+            "lái",
+            "zhuāng",
+            "shuǐ",
+            "huò",
+            "chá",
+            "de",
+            "qì",
+            "jù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "水壶",
+          "py": [
+            "shuǐ",
+            "hú"
+          ]
+        },
+        {
+          "t": "茶壶",
+          "py": [
+            "chá",
+            "hú"
+          ]
+        },
+        {
+          "t": "酒壶",
+          "py": [
+            "jiǔ",
+            "hú"
+          ]
+        },
+        {
+          "t": "壶嘴",
+          "py": [
+            "hú",
+            "zuǐ"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "茶壶里泡着热茶。",
+          "py": [
+            "chá",
+            "hú",
+            "lǐ",
+            "pào",
+            "zhe",
+            "rè",
+            "chá",
+            null
+          ]
+        },
+        {
+          "t": "我拿起水壶去浇花。",
+          "py": [
+            "wǒ",
+            "ná",
+            "qǐ",
+            "shuǐ",
+            "hú",
+            "qù",
+            "jiāo",
+            "huā",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

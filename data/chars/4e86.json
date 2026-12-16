@@ -1,0 +1,162 @@
+{
+  "char": "了",
+  "level": "1",
+  "radical": "乛",
+  "strokes": 2,
+  "readings": [
+    {
+      "pinyin": "le",
+      "audio": "le",
+      "meanings": [
+        {
+          "t": "放在动词后面，表示动作已经完成。",
+          "py": [
+            "fàng",
+            "zài",
+            "dòng",
+            "cí",
+            "hòu",
+            "miàn",
+            null,
+            "biǎo",
+            "shì",
+            "dòng",
+            "zuò",
+            "yǐ",
+            "jīng",
+            "wán",
+            "chéng",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "吃了",
+          "py": [
+            "chī",
+            "le"
+          ]
+        },
+        {
+          "t": "来了",
+          "py": [
+            "lái",
+            "le"
+          ]
+        },
+        {
+          "t": "走了",
+          "py": [
+            "zǒu",
+            "le"
+          ]
+        },
+        {
+          "t": "买了",
+          "py": [
+            "mǎi",
+            "le"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我吃了早饭。",
+          "py": [
+            "wǒ",
+            "chī",
+            "le",
+            "zǎo",
+            "fàn",
+            null
+          ]
+        },
+        {
+          "t": "他昨天去了学校。",
+          "py": [
+            "tā",
+            "zuó",
+            "tiān",
+            "qù",
+            "le",
+            "xué",
+            "xiào",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "pinyin": "liǎo",
+      "audio": "liao3",
+      "meanings": [
+        {
+          "t": "明白，知道。",
+          "py": [
+            "míng",
+            "bai",
+            null,
+            "zhī",
+            "dao",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "了解",
+          "py": [
+            "liǎo",
+            "jiě"
+          ]
+        },
+        {
+          "t": "了不起",
+          "py": [
+            "liǎo",
+            "bu",
+            "qǐ"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我很了解他。",
+          "py": [
+            "wǒ",
+            "hěn",
+            "liǎo",
+            "jiě",
+            "tā",
+            null
+          ]
+        },
+        {
+          "t": "这件事真了不起。",
+          "py": [
+            "zhè",
+            "jiàn",
+            "shì",
+            "zhēn",
+            "liǎo",
+            "bu",
+            "qǐ",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

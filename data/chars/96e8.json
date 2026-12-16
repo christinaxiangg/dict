@@ -1,0 +1,101 @@
+{
+  "char": "雨",
+  "level": "1",
+  "radical": "雨",
+  "strokes": 8,
+  "readings": [
+    {
+      "pinyin": "yǔ",
+      "audio": "yu3",
+      "meanings": [
+        {
+          "t": "从云里落下来的水滴。",
+          "py": [
+            "cóng",
+            "yún",
+            "lǐ",
+            "là",
+            "xià",
+            "lái",
+            "de",
+            "shuǐ",
+            "dī",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "下雨",
+          "py": [
+            "xià",
+            "yǔ"
+          ]
+        },
+        {
+          "t": "大雨",
+          "py": [
+            "dà",
+            "yǔ"
+          ]
+        },
+        {
+          "t": "雨伞",
+          "py": [
+            "yǔ",
+            "sǎn"
+          ]
+        },
+        {
+          "t": "雨衣",
+          "py": [
+            "yǔ",
+            "yī"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "外面下起了大雨。",
+          "py": [
+            "wài",
+            "miàn",
+            "xià",
+            "qǐ",
+            "le",
+            "dà",
+            "yǔ",
+            null
+          ]
+        },
+        {
+          "t": "下雨了，别忘了带雨伞。",
+          "py": [
+            "xià",
+            "yǔ",
+            "le",
+            null,
+            "bié",
+            "wàng",
+            "le",
+            "dài",
+            "yǔ",
+            "sǎn",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

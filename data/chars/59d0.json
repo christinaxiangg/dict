@@ -1,0 +1,101 @@
+{
+  "char": "姐",
+  "level": "1",
+  "radical": "女",
+  "strokes": 8,
+  "readings": [
+    {
+      "pinyin": "jiě",
+      "audio": "jie3",
+      "meanings": [
+        {
+          "t": "同辈中比自己年长的女性。",
+          "py": [
+            "tóng",
+            "bèi",
+            "zhōng",
+            "bǐ",
+            "zì",
+            "jǐ",
+            "nián",
+            "zhǎng",
+            "de",
+            "nǚ",
+            "xìng",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "姐姐",
+          "py": [
+            "jiě",
+            "jie"
+          ]
+        },
+        {
+          "t": "大姐",
+          "py": [
+            "dà",
+            "jiě"
+          ]
+        },
+        {
+          "t": "姐妹",
+          "py": [
+            "jiě",
+            "mèi"
+          ]
+        },
+        {
+          "t": "表姐",
+          "py": [
+            "biǎo",
+            "jiě"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "姐姐和我一起上学。",
+          "py": [
+            "jiě",
+            "jie",
+            "hé",
+            "wǒ",
+            "yì",
+            "qǐ",
+            "shàng",
+            "xué",
+            null
+          ]
+        },
+        {
+          "t": "姐姐最喜欢画画。",
+          "py": [
+            "jiě",
+            "jie",
+            "zuì",
+            "xǐ",
+            "huan",
+            "huà",
+            "huà",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

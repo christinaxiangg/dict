@@ -1,0 +1,104 @@
+{
+  "char": "去",
+  "level": "1",
+  "radical": "厶",
+  "strokes": 5,
+  "readings": [
+    {
+      "pinyin": "qù",
+      "audio": "qu4",
+      "meanings": [
+        {
+          "t": "从说话人所在的地方到别处。",
+          "py": [
+            "cóng",
+            "shuō",
+            "huà",
+            "rén",
+            "suǒ",
+            "zài",
+            "de",
+            "dì",
+            "fang",
+            "dào",
+            "bié",
+            "chù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "出去",
+          "py": [
+            "chū",
+            "qù"
+          ]
+        },
+        {
+          "t": "去年",
+          "py": [
+            "qù",
+            "nián"
+          ]
+        },
+        {
+          "t": "过去",
+          "py": [
+            "guò",
+            "qù"
+          ]
+        },
+        {
+          "t": "回去",
+          "py": [
+            "huí",
+            "qù"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我们周末去公园玩。",
+          "py": [
+            "wǒ",
+            "men",
+            "zhōu",
+            "mò",
+            "qù",
+            "gōng",
+            "yuán",
+            "wán",
+            null
+          ]
+        },
+        {
+          "t": "他去年开始学习汉语。",
+          "py": [
+            "tā",
+            "qù",
+            "nián",
+            "kāi",
+            "shǐ",
+            "xué",
+            "xí",
+            "hàn",
+            "yǔ",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

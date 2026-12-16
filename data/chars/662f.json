@@ -1,0 +1,99 @@
+{
+  "char": "是",
+  "level": "1",
+  "radical": "日",
+  "strokes": 9,
+  "readings": [
+    {
+      "pinyin": "shì",
+      "audio": "shi4",
+      "meanings": [
+        {
+          "t": "表示判断，连接前后两部分。",
+          "py": [
+            "biǎo",
+            "shì",
+            "pàn",
+            "duàn",
+            null,
+            "lián",
+            "jiē",
+            "qián",
+            "hòu",
+            "liǎng",
+            "bù",
+            "fèn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "是的",
+          "py": [
+            "shì",
+            "de"
+          ]
+        },
+        {
+          "t": "但是",
+          "py": [
+            "dàn",
+            "shì"
+          ]
+        },
+        {
+          "t": "可是",
+          "py": [
+            "kě",
+            "shì"
+          ]
+        },
+        {
+          "t": "不是",
+          "py": [
+            "bú",
+            "shì"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "这本书是我的。",
+          "py": [
+            "zhè",
+            "běn",
+            "shū",
+            "shì",
+            "wǒ",
+            "de",
+            null
+          ]
+        },
+        {
+          "t": "他是一名学生。",
+          "py": [
+            "tā",
+            "shì",
+            "yì",
+            "míng",
+            "xué",
+            "sheng",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,110 @@
+{
+  "char": "明",
+  "level": "1",
+  "radical": "日",
+  "strokes": 8,
+  "readings": [
+    {
+      "pinyin": "míng",
+      "audio": "ming2",
+      "meanings": [
+        {
+          "t": "亮，光线充足。",
+          "py": [
+            "liàng",
+            null,
+            "guāng",
+            "xiàn",
+            "chōng",
+            "zú",
+            null
+          ]
+        },
+        {
+          "t": "清楚，懂得。",
+          "py": [
+            "qīng",
+            "chǔ",
+            null,
+            "dǒng",
+            "de",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "明天",
+          "py": [
+            "míng",
+            "tiān"
+          ]
+        },
+        {
+          "t": "明白",
+          "py": [
+            "míng",
+            "bai"
+          ]
+        },
+        {
+          "t": "明亮",
+          "py": [
+            "míng",
+            "liàng"
+          ]
+        },
+        {
+          "t": "聪明",
+          "py": [
+            "cōng",
+            "míng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "明天我们一起去公园。",
+          "py": [
+            "míng",
+            "tiān",
+            "wǒ",
+            "men",
+            "yì",
+            "qǐ",
+            "qù",
+            "gōng",
+            "yuán",
+            null
+          ]
+        },
+        {
+          "t": "教室里的灯非常明亮。",
+          "py": [
+            "jiào",
+            "shì",
+            "lǐ",
+            "de",
+            "dēng",
+            "fēi",
+            "cháng",
+            "míng",
+            "liàng",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

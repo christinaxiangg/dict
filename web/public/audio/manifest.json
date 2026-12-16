@@ -1,0 +1,5113 @@
+{
+  "note": "单字读音演示音频清单；由 scripts/make_audio.py 生成。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "syllables": {
+    "ai1": {
+      "pinyin": "āi",
+      "representative": "哎",
+      "file": "audio/ai1.mp3"
+    },
+    "ai2": {
+      "pinyin": "ái",
+      "representative": "癌",
+      "file": "audio/ai2.mp3"
+    },
+    "ai3": {
+      "pinyin": "ǎi",
+      "representative": "矮",
+      "file": "audio/ai3.mp3"
+    },
+    "ai4": {
+      "pinyin": "ài",
+      "representative": "爱",
+      "file": "audio/ai4.mp3"
+    },
+    "an1": {
+      "pinyin": "ān",
+      "representative": "安",
+      "file": "audio/an1.mp3"
+    },
+    "an3": {
+      "pinyin": "ǎn",
+      "representative": "俺",
+      "file": "audio/an3.mp3"
+    },
+    "an4": {
+      "pinyin": "àn",
+      "representative": "岸",
+      "file": "audio/an4.mp3"
+    },
+    "ang1": {
+      "pinyin": "āng",
+      "representative": "肮",
+      "file": "audio/ang1.mp3"
+    },
+    "ang2": {
+      "pinyin": "áng",
+      "representative": "昂",
+      "file": "audio/ang2.mp3"
+    },
+    "ao1": {
+      "pinyin": "āo",
+      "representative": "凹",
+      "file": "audio/ao1.mp3"
+    },
+    "ao3": {
+      "pinyin": "ǎo",
+      "representative": "袄",
+      "file": "audio/ao3.mp3"
+    },
+    "ao4": {
+      "pinyin": "ào",
+      "representative": "傲",
+      "file": "audio/ao4.mp3"
+    },
+    "ba1": {
+      "pinyin": "bā",
+      "representative": "八",
+      "file": "audio/ba1.mp3"
+    },
+    "ba2": {
+      "pinyin": "bá",
+      "representative": "拔",
+      "file": "audio/ba2.mp3"
+    },
+    "ba3": {
+      "pinyin": "bǎ",
+      "representative": "靶",
+      "file": "audio/ba3.mp3"
+    },
+    "ba4": {
+      "pinyin": "bà",
+      "representative": "坝",
+      "file": "audio/ba4.mp3"
+    },
+    "bai1": {
+      "pinyin": "bāi",
+      "representative": "掰",
+      "file": "audio/bai1.mp3"
+    },
+    "bai2": {
+      "pinyin": "bái",
+      "representative": "白",
+      "file": "audio/bai2.mp3"
+    },
+    "bai3": {
+      "pinyin": "bǎi",
+      "representative": "百",
+      "file": "audio/bai3.mp3"
+    },
+    "bai4": {
+      "pinyin": "bài",
+      "representative": "败",
+      "file": "audio/bai4.mp3"
+    },
+    "ban1": {
+      "pinyin": "bān",
+      "representative": "扳",
+      "file": "audio/ban1.mp3"
+    },
+    "ban3": {
+      "pinyin": "bǎn",
+      "representative": "板",
+      "file": "audio/ban3.mp3"
+    },
+    "ban4": {
+      "pinyin": "bàn",
+      "representative": "办",
+      "file": "audio/ban4.mp3"
+    },
+    "bang1": {
+      "pinyin": "bāng",
+      "representative": "邦",
+      "file": "audio/bang1.mp3"
+    },
+    "bang3": {
+      "pinyin": "bǎng",
+      "representative": "绑",
+      "file": "audio/bang3.mp3"
+    },
+    "bang4": {
+      "pinyin": "bàng",
+      "representative": "棒",
+      "file": "audio/bang4.mp3"
+    },
+    "bao1": {
+      "pinyin": "bāo",
+      "representative": "包",
+      "file": "audio/bao1.mp3"
+    },
+    "bao2": {
+      "pinyin": "báo",
+      "representative": "雹",
+      "file": "audio/bao2.mp3"
+    },
+    "bao3": {
+      "pinyin": "bǎo",
+      "representative": "饱",
+      "file": "audio/bao3.mp3"
+    },
+    "bao4": {
+      "pinyin": "bào",
+      "representative": "报",
+      "file": "audio/bao4.mp3"
+    },
+    "bei1": {
+      "pinyin": "bēi",
+      "representative": "杯",
+      "file": "audio/bei1.mp3"
+    },
+    "bei4": {
+      "pinyin": "bèi",
+      "representative": "贝",
+      "file": "audio/bei4.mp3"
+    },
+    "ben3": {
+      "pinyin": "běn",
+      "representative": "本",
+      "file": "audio/ben3.mp3"
+    },
+    "ben4": {
+      "pinyin": "bèn",
+      "representative": "笨",
+      "file": "audio/ben4.mp3"
+    },
+    "beng1": {
+      "pinyin": "bēng",
+      "representative": "崩",
+      "file": "audio/beng1.mp3"
+    },
+    "beng4": {
+      "pinyin": "bèng",
+      "representative": "泵",
+      "file": "audio/beng4.mp3"
+    },
+    "bi1": {
+      "pinyin": "bī",
+      "representative": "逼",
+      "file": "audio/bi1.mp3"
+    },
+    "bi2": {
+      "pinyin": "bí",
+      "representative": "鼻",
+      "file": "audio/bi2.mp3"
+    },
+    "bi3": {
+      "pinyin": "bǐ",
+      "representative": "匕",
+      "file": "audio/bi3.mp3"
+    },
+    "bi4": {
+      "pinyin": "bì",
+      "representative": "币",
+      "file": "audio/bi4.mp3"
+    },
+    "bian1": {
+      "pinyin": "biān",
+      "representative": "边",
+      "file": "audio/bian1.mp3"
+    },
+    "bian3": {
+      "pinyin": "biǎn",
+      "representative": "贬",
+      "file": "audio/bian3.mp3"
+    },
+    "bian4": {
+      "pinyin": "biàn",
+      "representative": "变",
+      "file": "audio/bian4.mp3"
+    },
+    "biao1": {
+      "pinyin": "biāo",
+      "representative": "标",
+      "file": "audio/biao1.mp3"
+    },
+    "biao3": {
+      "pinyin": "biǎo",
+      "representative": "表",
+      "file": "audio/biao3.mp3"
+    },
+    "bie1": {
+      "pinyin": "biē",
+      "representative": "憋",
+      "file": "audio/bie1.mp3"
+    },
+    "bin1": {
+      "pinyin": "bīn",
+      "representative": "宾",
+      "file": "audio/bin1.mp3"
+    },
+    "bin4": {
+      "pinyin": "bìn",
+      "representative": "鬓",
+      "file": "audio/bin4.mp3"
+    },
+    "bing1": {
+      "pinyin": "bīng",
+      "representative": "冰",
+      "file": "audio/bing1.mp3"
+    },
+    "bing3": {
+      "pinyin": "bǐng",
+      "representative": "丙",
+      "file": "audio/bing3.mp3"
+    },
+    "bing4": {
+      "pinyin": "bìng",
+      "representative": "病",
+      "file": "audio/bing4.mp3"
+    },
+    "bo1": {
+      "pinyin": "bō",
+      "representative": "拨",
+      "file": "audio/bo1.mp3"
+    },
+    "bo2": {
+      "pinyin": "bó",
+      "representative": "驳",
+      "file": "audio/bo2.mp3"
+    },
+    "bo3": {
+      "pinyin": "bǒ",
+      "representative": "跛",
+      "file": "audio/bo3.mp3"
+    },
+    "bu3": {
+      "pinyin": "bǔ",
+      "representative": "补",
+      "file": "audio/bu3.mp3"
+    },
+    "bu4": {
+      "pinyin": "bù",
+      "representative": "布",
+      "file": "audio/bu4.mp3"
+    },
+    "ca1": {
+      "pinyin": "cā",
+      "representative": "擦",
+      "file": "audio/ca1.mp3"
+    },
+    "cai1": {
+      "pinyin": "cāi",
+      "representative": "猜",
+      "file": "audio/cai1.mp3"
+    },
+    "cai2": {
+      "pinyin": "cái",
+      "representative": "才",
+      "file": "audio/cai2.mp3"
+    },
+    "cai3": {
+      "pinyin": "cǎi",
+      "representative": "彩",
+      "file": "audio/cai3.mp3"
+    },
+    "cai4": {
+      "pinyin": "cài",
+      "representative": "菜",
+      "file": "audio/cai4.mp3"
+    },
+    "can1": {
+      "pinyin": "cān",
+      "representative": "餐",
+      "file": "audio/can1.mp3"
+    },
+    "can2": {
+      "pinyin": "cán",
+      "representative": "残",
+      "file": "audio/can2.mp3"
+    },
+    "can3": {
+      "pinyin": "cǎn",
+      "representative": "惨",
+      "file": "audio/can3.mp3"
+    },
+    "can4": {
+      "pinyin": "càn",
+      "representative": "灿",
+      "file": "audio/can4.mp3"
+    },
+    "cang1": {
+      "pinyin": "cāng",
+      "representative": "仓",
+      "file": "audio/cang1.mp3"
+    },
+    "cao1": {
+      "pinyin": "cāo",
+      "representative": "操",
+      "file": "audio/cao1.mp3"
+    },
+    "cao2": {
+      "pinyin": "cáo",
+      "representative": "曹",
+      "file": "audio/cao2.mp3"
+    },
+    "cao3": {
+      "pinyin": "cǎo",
+      "representative": "草",
+      "file": "audio/cao3.mp3"
+    },
+    "ce4": {
+      "pinyin": "cè",
+      "representative": "册",
+      "file": "audio/ce4.mp3"
+    },
+    "ceng2": {
+      "pinyin": "céng",
+      "representative": "层",
+      "file": "audio/ceng2.mp3"
+    },
+    "ceng4": {
+      "pinyin": "cèng",
+      "representative": "蹭",
+      "file": "audio/ceng4.mp3"
+    },
+    "cha1": {
+      "pinyin": "chā",
+      "representative": "插",
+      "file": "audio/cha1.mp3"
+    },
+    "cha2": {
+      "pinyin": "chá",
+      "representative": "茬",
+      "file": "audio/cha2.mp3"
+    },
+    "cha4": {
+      "pinyin": "chà",
+      "representative": "岔",
+      "file": "audio/cha4.mp3"
+    },
+    "chai2": {
+      "pinyin": "chái",
+      "representative": "柴",
+      "file": "audio/chai2.mp3"
+    },
+    "chan1": {
+      "pinyin": "chān",
+      "representative": "搀",
+      "file": "audio/chan1.mp3"
+    },
+    "chan2": {
+      "pinyin": "chán",
+      "representative": "馋",
+      "file": "audio/chan2.mp3"
+    },
+    "chan3": {
+      "pinyin": "chǎn",
+      "representative": "产",
+      "file": "audio/chan3.mp3"
+    },
+    "chang1": {
+      "pinyin": "chāng",
+      "representative": "昌",
+      "file": "audio/chang1.mp3"
+    },
+    "chang2": {
+      "pinyin": "cháng",
+      "representative": "常",
+      "file": "audio/chang2.mp3"
+    },
+    "chang3": {
+      "pinyin": "chǎng",
+      "representative": "敞",
+      "file": "audio/chang3.mp3"
+    },
+    "chang4": {
+      "pinyin": "chàng",
+      "representative": "畅",
+      "file": "audio/chang4.mp3"
+    },
+    "chao1": {
+      "pinyin": "chāo",
+      "representative": "抄",
+      "file": "audio/chao1.mp3"
+    },
+    "chao2": {
+      "pinyin": "cháo",
+      "representative": "巢",
+      "file": "audio/chao2.mp3"
+    },
+    "chao3": {
+      "pinyin": "chǎo",
+      "representative": "炒",
+      "file": "audio/chao3.mp3"
+    },
+    "che1": {
+      "pinyin": "chē",
+      "representative": "车",
+      "file": "audio/che1.mp3"
+    },
+    "che3": {
+      "pinyin": "chě",
+      "representative": "扯",
+      "file": "audio/che3.mp3"
+    },
+    "che4": {
+      "pinyin": "chè",
+      "representative": "彻",
+      "file": "audio/che4.mp3"
+    },
+    "chen2": {
+      "pinyin": "chén",
+      "representative": "臣",
+      "file": "audio/chen2.mp3"
+    },
+    "chen4": {
+      "pinyin": "chèn",
+      "representative": "衬",
+      "file": "audio/chen4.mp3"
+    },
+    "cheng1": {
+      "pinyin": "chēng",
+      "representative": "撑",
+      "file": "audio/cheng1.mp3"
+    },
+    "cheng2": {
+      "pinyin": "chéng",
+      "representative": "成",
+      "file": "audio/cheng2.mp3"
+    },
+    "cheng3": {
+      "pinyin": "chěng",
+      "representative": "逞",
+      "file": "audio/cheng3.mp3"
+    },
+    "cheng4": {
+      "pinyin": "chèng",
+      "representative": "秤",
+      "file": "audio/cheng4.mp3"
+    },
+    "chi1": {
+      "pinyin": "chī",
+      "representative": "吃",
+      "file": "audio/chi1.mp3"
+    },
+    "chi2": {
+      "pinyin": "chí",
+      "representative": "池",
+      "file": "audio/chi2.mp3"
+    },
+    "chi3": {
+      "pinyin": "chǐ",
+      "representative": "齿",
+      "file": "audio/chi3.mp3"
+    },
+    "chi4": {
+      "pinyin": "chì",
+      "representative": "斥",
+      "file": "audio/chi4.mp3"
+    },
+    "chong1": {
+      "pinyin": "chōng",
+      "representative": "充",
+      "file": "audio/chong1.mp3"
+    },
+    "chong2": {
+      "pinyin": "chóng",
+      "representative": "虫",
+      "file": "audio/chong2.mp3"
+    },
+    "chong3": {
+      "pinyin": "chǒng",
+      "representative": "宠",
+      "file": "audio/chong3.mp3"
+    },
+    "chou1": {
+      "pinyin": "chōu",
+      "representative": "抽",
+      "file": "audio/chou1.mp3"
+    },
+    "chou2": {
+      "pinyin": "chóu",
+      "representative": "绸",
+      "file": "audio/chou2.mp3"
+    },
+    "chou3": {
+      "pinyin": "chǒu",
+      "representative": "丑",
+      "file": "audio/chou3.mp3"
+    },
+    "chu1": {
+      "pinyin": "chū",
+      "representative": "出",
+      "file": "audio/chu1.mp3"
+    },
+    "chu2": {
+      "pinyin": "chú",
+      "representative": "除",
+      "file": "audio/chu2.mp3"
+    },
+    "chu3": {
+      "pinyin": "chǔ",
+      "representative": "础",
+      "file": "audio/chu3.mp3"
+    },
+    "chu4": {
+      "pinyin": "chù",
+      "representative": "触",
+      "file": "audio/chu4.mp3"
+    },
+    "chuan1": {
+      "pinyin": "chuān",
+      "representative": "川",
+      "file": "audio/chuan1.mp3"
+    },
+    "chuan2": {
+      "pinyin": "chuán",
+      "representative": "船",
+      "file": "audio/chuan2.mp3"
+    },
+    "chuan3": {
+      "pinyin": "chuǎn",
+      "representative": "喘",
+      "file": "audio/chuan3.mp3"
+    },
+    "chuan4": {
+      "pinyin": "chuàn",
+      "representative": "串",
+      "file": "audio/chuan4.mp3"
+    },
+    "chuang1": {
+      "pinyin": "chuāng",
+      "representative": "窗",
+      "file": "audio/chuang1.mp3"
+    },
+    "chuang2": {
+      "pinyin": "chuáng",
+      "representative": "床",
+      "file": "audio/chuang2.mp3"
+    },
+    "chuang3": {
+      "pinyin": "chuǎng",
+      "representative": "闯",
+      "file": "audio/chuang3.mp3"
+    },
+    "chui1": {
+      "pinyin": "chuī",
+      "representative": "吹",
+      "file": "audio/chui1.mp3"
+    },
+    "chui2": {
+      "pinyin": "chuí",
+      "representative": "垂",
+      "file": "audio/chui2.mp3"
+    },
+    "chun1": {
+      "pinyin": "chūn",
+      "representative": "春",
+      "file": "audio/chun1.mp3"
+    },
+    "chun2": {
+      "pinyin": "chún",
+      "representative": "纯",
+      "file": "audio/chun2.mp3"
+    },
+    "chun3": {
+      "pinyin": "chǔn",
+      "representative": "蠢",
+      "file": "audio/chun3.mp3"
+    },
+    "chuo1": {
+      "pinyin": "chuō",
+      "representative": "戳",
+      "file": "audio/chuo1.mp3"
+    },
+    "ci2": {
+      "pinyin": "cí",
+      "representative": "词",
+      "file": "audio/ci2.mp3"
+    },
+    "ci3": {
+      "pinyin": "cǐ",
+      "representative": "此",
+      "file": "audio/ci3.mp3"
+    },
+    "ci4": {
+      "pinyin": "cì",
+      "representative": "次",
+      "file": "audio/ci4.mp3"
+    },
+    "cong1": {
+      "pinyin": "cōng",
+      "representative": "匆",
+      "file": "audio/cong1.mp3"
+    },
+    "cong2": {
+      "pinyin": "cóng",
+      "representative": "丛",
+      "file": "audio/cong2.mp3"
+    },
+    "cou4": {
+      "pinyin": "còu",
+      "representative": "凑",
+      "file": "audio/cou4.mp3"
+    },
+    "cu1": {
+      "pinyin": "cū",
+      "representative": "粗",
+      "file": "audio/cu1.mp3"
+    },
+    "cu4": {
+      "pinyin": "cù",
+      "representative": "促",
+      "file": "audio/cu4.mp3"
+    },
+    "cuan4": {
+      "pinyin": "cuàn",
+      "representative": "窜",
+      "file": "audio/cuan4.mp3"
+    },
+    "cui1": {
+      "pinyin": "cuī",
+      "representative": "崔",
+      "file": "audio/cui1.mp3"
+    },
+    "cui4": {
+      "pinyin": "cuì",
+      "representative": "脆",
+      "file": "audio/cui4.mp3"
+    },
+    "cun1": {
+      "pinyin": "cūn",
+      "representative": "村",
+      "file": "audio/cun1.mp3"
+    },
+    "cun2": {
+      "pinyin": "cún",
+      "representative": "存",
+      "file": "audio/cun2.mp3"
+    },
+    "cun4": {
+      "pinyin": "cùn",
+      "representative": "寸",
+      "file": "audio/cun4.mp3"
+    },
+    "cuo1": {
+      "pinyin": "cuō",
+      "representative": "搓",
+      "file": "audio/cuo1.mp3"
+    },
+    "cuo4": {
+      "pinyin": "cuò",
+      "representative": "挫",
+      "file": "audio/cuo4.mp3"
+    },
+    "da1": {
+      "pinyin": "dā",
+      "representative": "搭",
+      "file": "audio/da1.mp3"
+    },
+    "da2": {
+      "pinyin": "dá",
+      "representative": "达",
+      "file": "audio/da2.mp3"
+    },
+    "da4": {
+      "pinyin": "dà",
+      "representative": "大",
+      "file": "audio/da4.mp3"
+    },
+    "dai1": {
+      "pinyin": "dāi",
+      "representative": "呆",
+      "file": "audio/dai1.mp3"
+    },
+    "dai3": {
+      "pinyin": "dǎi",
+      "representative": "歹",
+      "file": "audio/dai3.mp3"
+    },
+    "dai4": {
+      "pinyin": "dài",
+      "representative": "代",
+      "file": "audio/dai4.mp3"
+    },
+    "dan1": {
+      "pinyin": "dān",
+      "representative": "丹",
+      "file": "audio/dan1.mp3"
+    },
+    "dan3": {
+      "pinyin": "dǎn",
+      "representative": "胆",
+      "file": "audio/dan3.mp3"
+    },
+    "dan4": {
+      "pinyin": "dàn",
+      "representative": "旦",
+      "file": "audio/dan4.mp3"
+    },
+    "dang3": {
+      "pinyin": "dǎng",
+      "representative": "党",
+      "file": "audio/dang3.mp3"
+    },
+    "dang4": {
+      "pinyin": "dàng",
+      "representative": "荡",
+      "file": "audio/dang4.mp3"
+    },
+    "dao1": {
+      "pinyin": "dāo",
+      "representative": "刀",
+      "file": "audio/dao1.mp3"
+    },
+    "dao3": {
+      "pinyin": "dǎo",
+      "representative": "导",
+      "file": "audio/dao3.mp3"
+    },
+    "dao4": {
+      "pinyin": "dào",
+      "representative": "到",
+      "file": "audio/dao4.mp3"
+    },
+    "de": {
+      "pinyin": "de",
+      "representative": "的",
+      "file": "audio/de.mp3"
+    },
+    "de2": {
+      "pinyin": "dé",
+      "representative": "德",
+      "file": "audio/de2.mp3"
+    },
+    "deng1": {
+      "pinyin": "dēng",
+      "representative": "灯",
+      "file": "audio/deng1.mp3"
+    },
+    "deng3": {
+      "pinyin": "děng",
+      "representative": "等",
+      "file": "audio/deng3.mp3"
+    },
+    "deng4": {
+      "pinyin": "dèng",
+      "representative": "邓",
+      "file": "audio/deng4.mp3"
+    },
+    "di1": {
+      "pinyin": "dī",
+      "representative": "低",
+      "file": "audio/di1.mp3"
+    },
+    "di2": {
+      "pinyin": "dí",
+      "representative": "迪",
+      "file": "audio/di2.mp3"
+    },
+    "di3": {
+      "pinyin": "dǐ",
+      "representative": "抵",
+      "file": "audio/di3.mp3"
+    },
+    "di4": {
+      "pinyin": "dì",
+      "representative": "地",
+      "file": "audio/di4.mp3"
+    },
+    "dian1": {
+      "pinyin": "diān",
+      "representative": "掂",
+      "file": "audio/dian1.mp3"
+    },
+    "dian3": {
+      "pinyin": "diǎn",
+      "representative": "典",
+      "file": "audio/dian3.mp3"
+    },
+    "dian4": {
+      "pinyin": "diàn",
+      "representative": "电",
+      "file": "audio/dian4.mp3"
+    },
+    "diao1": {
+      "pinyin": "diāo",
+      "representative": "刁",
+      "file": "audio/diao1.mp3"
+    },
+    "diao4": {
+      "pinyin": "diào",
+      "representative": "吊",
+      "file": "audio/diao4.mp3"
+    },
+    "die1": {
+      "pinyin": "diē",
+      "representative": "爹",
+      "file": "audio/die1.mp3"
+    },
+    "die2": {
+      "pinyin": "dié",
+      "representative": "迭",
+      "file": "audio/die2.mp3"
+    },
+    "ding1": {
+      "pinyin": "dīng",
+      "representative": "叮",
+      "file": "audio/ding1.mp3"
+    },
+    "ding3": {
+      "pinyin": "dǐng",
+      "representative": "顶",
+      "file": "audio/ding3.mp3"
+    },
+    "ding4": {
+      "pinyin": "dìng",
+      "representative": "订",
+      "file": "audio/ding4.mp3"
+    },
+    "diu1": {
+      "pinyin": "diu1",
+      "representative": "丢",
+      "file": "audio/diu1.mp3"
+    },
+    "dong1": {
+      "pinyin": "dōng",
+      "representative": "东",
+      "file": "audio/dong1.mp3"
+    },
+    "dong3": {
+      "pinyin": "dǒng",
+      "representative": "董",
+      "file": "audio/dong3.mp3"
+    },
+    "dong4": {
+      "pinyin": "dòng",
+      "representative": "动",
+      "file": "audio/dong4.mp3"
+    },
+    "dou1": {
+      "pinyin": "dōu",
+      "representative": "兜",
+      "file": "audio/dou1.mp3"
+    },
+    "dou3": {
+      "pinyin": "dǒu",
+      "representative": "抖",
+      "file": "audio/dou3.mp3"
+    },
+    "dou4": {
+      "pinyin": "dòu",
+      "representative": "豆",
+      "file": "audio/dou4.mp3"
+    },
+    "du1": {
+      "pinyin": "dū",
+      "representative": "督",
+      "file": "audio/du1.mp3"
+    },
+    "du2": {
+      "pinyin": "dú",
+      "representative": "独",
+      "file": "audio/du2.mp3"
+    },
+    "du3": {
+      "pinyin": "dǔ",
+      "representative": "堵",
+      "file": "audio/du3.mp3"
+    },
+    "du4": {
+      "pinyin": "dù",
+      "representative": "杜",
+      "file": "audio/du4.mp3"
+    },
+    "duan1": {
+      "pinyin": "duān",
+      "representative": "端",
+      "file": "audio/duan1.mp3"
+    },
+    "duan3": {
+      "pinyin": "duǎn",
+      "representative": "短",
+      "file": "audio/duan3.mp3"
+    },
+    "duan4": {
+      "pinyin": "duàn",
+      "representative": "段",
+      "file": "audio/duan4.mp3"
+    },
+    "dui1": {
+      "pinyin": "duī",
+      "representative": "堆",
+      "file": "audio/dui1.mp3"
+    },
+    "dui4": {
+      "pinyin": "duì",
+      "representative": "队",
+      "file": "audio/dui4.mp3"
+    },
+    "dun1": {
+      "pinyin": "dūn",
+      "representative": "吨",
+      "file": "audio/dun1.mp3"
+    },
+    "dun3": {
+      "pinyin": "dǔn",
+      "representative": "盹",
+      "file": "audio/dun3.mp3"
+    },
+    "dun4": {
+      "pinyin": "dùn",
+      "representative": "钝",
+      "file": "audio/dun4.mp3"
+    },
+    "duo1": {
+      "pinyin": "duō",
+      "representative": "多",
+      "file": "audio/duo1.mp3"
+    },
+    "duo2": {
+      "pinyin": "duó",
+      "representative": "夺",
+      "file": "audio/duo2.mp3"
+    },
+    "duo3": {
+      "pinyin": "duǒ",
+      "representative": "朵",
+      "file": "audio/duo3.mp3"
+    },
+    "duo4": {
+      "pinyin": "duò",
+      "representative": "舵",
+      "file": "audio/duo4.mp3"
+    },
+    "e2": {
+      "pinyin": "é",
+      "representative": "讹",
+      "file": "audio/e2.mp3"
+    },
+    "e4": {
+      "pinyin": "è",
+      "representative": "扼",
+      "file": "audio/e4.mp3"
+    },
+    "en1": {
+      "pinyin": "ēn",
+      "representative": "恩",
+      "file": "audio/en1.mp3"
+    },
+    "er2": {
+      "pinyin": "ér",
+      "representative": "而",
+      "file": "audio/er2.mp3"
+    },
+    "er3": {
+      "pinyin": "ěr",
+      "representative": "尔",
+      "file": "audio/er3.mp3"
+    },
+    "er4": {
+      "pinyin": "èr",
+      "representative": "二",
+      "file": "audio/er4.mp3"
+    },
+    "fa1": {
+      "pinyin": "fā",
+      "representative": "发",
+      "file": "audio/fa1.mp3"
+    },
+    "fa2": {
+      "pinyin": "fá",
+      "representative": "乏",
+      "file": "audio/fa2.mp3"
+    },
+    "fa3": {
+      "pinyin": "fǎ",
+      "representative": "法",
+      "file": "audio/fa3.mp3"
+    },
+    "fa4": {
+      "pinyin": "fà",
+      "representative": "珐",
+      "file": "audio/fa4.mp3"
+    },
+    "fan1": {
+      "pinyin": "fān",
+      "representative": "帆",
+      "file": "audio/fan1.mp3"
+    },
+    "fan2": {
+      "pinyin": "fán",
+      "representative": "凡",
+      "file": "audio/fan2.mp3"
+    },
+    "fan3": {
+      "pinyin": "fǎn",
+      "representative": "反",
+      "file": "audio/fan3.mp3"
+    },
+    "fan4": {
+      "pinyin": "fàn",
+      "representative": "犯",
+      "file": "audio/fan4.mp3"
+    },
+    "fang1": {
+      "pinyin": "fāng",
+      "representative": "方",
+      "file": "audio/fang1.mp3"
+    },
+    "fang2": {
+      "pinyin": "fáng",
+      "representative": "防",
+      "file": "audio/fang2.mp3"
+    },
+    "fang3": {
+      "pinyin": "fǎng",
+      "representative": "仿",
+      "file": "audio/fang3.mp3"
+    },
+    "fang4": {
+      "pinyin": "fàng",
+      "representative": "放",
+      "file": "audio/fang4.mp3"
+    },
+    "fei1": {
+      "pinyin": "fēi",
+      "representative": "飞",
+      "file": "audio/fei1.mp3"
+    },
+    "fei2": {
+      "pinyin": "féi",
+      "representative": "肥",
+      "file": "audio/fei2.mp3"
+    },
+    "fei3": {
+      "pinyin": "fěi",
+      "representative": "匪",
+      "file": "audio/fei3.mp3"
+    },
+    "fei4": {
+      "pinyin": "fèi",
+      "representative": "吠",
+      "file": "audio/fei4.mp3"
+    },
+    "fen1": {
+      "pinyin": "fēn",
+      "representative": "芬",
+      "file": "audio/fen1.mp3"
+    },
+    "fen2": {
+      "pinyin": "fén",
+      "representative": "坟",
+      "file": "audio/fen2.mp3"
+    },
+    "fen3": {
+      "pinyin": "fěn",
+      "representative": "粉",
+      "file": "audio/fen3.mp3"
+    },
+    "fen4": {
+      "pinyin": "fèn",
+      "representative": "奋",
+      "file": "audio/fen4.mp3"
+    },
+    "feng1": {
+      "pinyin": "fēng",
+      "representative": "丰",
+      "file": "audio/feng1.mp3"
+    },
+    "feng2": {
+      "pinyin": "féng",
+      "representative": "逢",
+      "file": "audio/feng2.mp3"
+    },
+    "feng3": {
+      "pinyin": "fěng",
+      "representative": "讽",
+      "file": "audio/feng3.mp3"
+    },
+    "feng4": {
+      "pinyin": "fèng",
+      "representative": "凤",
+      "file": "audio/feng4.mp3"
+    },
+    "fu1": {
+      "pinyin": "fū",
+      "representative": "肤",
+      "file": "audio/fu1.mp3"
+    },
+    "fu2": {
+      "pinyin": "fú",
+      "representative": "弗",
+      "file": "audio/fu2.mp3"
+    },
+    "fu3": {
+      "pinyin": "fǔ",
+      "representative": "抚",
+      "file": "audio/fu3.mp3"
+    },
+    "fu4": {
+      "pinyin": "fù",
+      "representative": "付",
+      "file": "audio/fu4.mp3"
+    },
+    "ga4": {
+      "pinyin": "gà",
+      "representative": "尬",
+      "file": "audio/ga4.mp3"
+    },
+    "gai1": {
+      "pinyin": "gāi",
+      "representative": "该",
+      "file": "audio/gai1.mp3"
+    },
+    "gai3": {
+      "pinyin": "gǎi",
+      "representative": "改",
+      "file": "audio/gai3.mp3"
+    },
+    "gai4": {
+      "pinyin": "gài",
+      "representative": "丐",
+      "file": "audio/gai4.mp3"
+    },
+    "gan1": {
+      "pinyin": "gān",
+      "representative": "甘",
+      "file": "audio/gan1.mp3"
+    },
+    "gan3": {
+      "pinyin": "gǎn",
+      "representative": "秆",
+      "file": "audio/gan3.mp3"
+    },
+    "gan4": {
+      "pinyin": "gàn",
+      "representative": "赣",
+      "file": "audio/gan4.mp3"
+    },
+    "gang1": {
+      "pinyin": "gāng",
+      "representative": "冈",
+      "file": "audio/gang1.mp3"
+    },
+    "gang3": {
+      "pinyin": "gǎng",
+      "representative": "岗",
+      "file": "audio/gang3.mp3"
+    },
+    "gao1": {
+      "pinyin": "gāo",
+      "representative": "高",
+      "file": "audio/gao1.mp3"
+    },
+    "gao3": {
+      "pinyin": "gǎo",
+      "representative": "搞",
+      "file": "audio/gao3.mp3"
+    },
+    "gao4": {
+      "pinyin": "gào",
+      "representative": "告",
+      "file": "audio/gao4.mp3"
+    },
+    "ge1": {
+      "pinyin": "gē",
+      "representative": "戈",
+      "file": "audio/ge1.mp3"
+    },
+    "ge2": {
+      "pinyin": "gé",
+      "representative": "阁",
+      "file": "audio/ge2.mp3"
+    },
+    "gen1": {
+      "pinyin": "gēn",
+      "representative": "根",
+      "file": "audio/gen1.mp3"
+    },
+    "geng1": {
+      "pinyin": "gēng",
+      "representative": "庚",
+      "file": "audio/geng1.mp3"
+    },
+    "geng3": {
+      "pinyin": "gěng",
+      "representative": "埂",
+      "file": "audio/geng3.mp3"
+    },
+    "gong1": {
+      "pinyin": "gōng",
+      "representative": "工",
+      "file": "audio/gong1.mp3"
+    },
+    "gong3": {
+      "pinyin": "gǒng",
+      "representative": "巩",
+      "file": "audio/gong3.mp3"
+    },
+    "gong4": {
+      "pinyin": "gòng",
+      "representative": "贡",
+      "file": "audio/gong4.mp3"
+    },
+    "gou1": {
+      "pinyin": "gōu",
+      "representative": "沟",
+      "file": "audio/gou1.mp3"
+    },
+    "gou3": {
+      "pinyin": "gǒu",
+      "representative": "苟",
+      "file": "audio/gou3.mp3"
+    },
+    "gou4": {
+      "pinyin": "gòu",
+      "representative": "构",
+      "file": "audio/gou4.mp3"
+    },
+    "gu1": {
+      "pinyin": "gū",
+      "representative": "咕",
+      "file": "audio/gu1.mp3"
+    },
+    "gu3": {
+      "pinyin": "gǔ",
+      "representative": "古",
+      "file": "audio/gu3.mp3"
+    },
+    "gu4": {
+      "pinyin": "gù",
+      "representative": "固",
+      "file": "audio/gu4.mp3"
+    },
+    "gua1": {
+      "pinyin": "guā",
+      "representative": "瓜",
+      "file": "audio/gua1.mp3"
+    },
+    "gua3": {
+      "pinyin": "guǎ",
+      "representative": "寡",
+      "file": "audio/gua3.mp3"
+    },
+    "gua4": {
+      "pinyin": "guà",
+      "representative": "卦",
+      "file": "audio/gua4.mp3"
+    },
+    "guai1": {
+      "pinyin": "guāi",
+      "representative": "乖",
+      "file": "audio/guai1.mp3"
+    },
+    "guai3": {
+      "pinyin": "guǎi",
+      "representative": "拐",
+      "file": "audio/guai3.mp3"
+    },
+    "guai4": {
+      "pinyin": "guài",
+      "representative": "怪",
+      "file": "audio/guai4.mp3"
+    },
+    "guan1": {
+      "pinyin": "guān",
+      "representative": "关",
+      "file": "audio/guan1.mp3"
+    },
+    "guan3": {
+      "pinyin": "guǎn",
+      "representative": "馆",
+      "file": "audio/guan3.mp3"
+    },
+    "guan4": {
+      "pinyin": "guàn",
+      "representative": "贯",
+      "file": "audio/guan4.mp3"
+    },
+    "guang1": {
+      "pinyin": "guāng",
+      "representative": "光",
+      "file": "audio/guang1.mp3"
+    },
+    "guang4": {
+      "pinyin": "guàng",
+      "representative": "逛",
+      "file": "audio/guang4.mp3"
+    },
+    "gui1": {
+      "pinyin": "guī",
+      "representative": "归",
+      "file": "audio/gui1.mp3"
+    },
+    "gui3": {
+      "pinyin": "guǐ",
+      "representative": "轨",
+      "file": "audio/gui3.mp3"
+    },
+    "gui4": {
+      "pinyin": "guì",
+      "representative": "贵",
+      "file": "audio/gui4.mp3"
+    },
+    "gun3": {
+      "pinyin": "gǔn",
+      "representative": "滚",
+      "file": "audio/gun3.mp3"
+    },
+    "guo1": {
+      "pinyin": "guō",
+      "representative": "郭",
+      "file": "audio/guo1.mp3"
+    },
+    "guo2": {
+      "pinyin": "guó",
+      "representative": "国",
+      "file": "audio/guo2.mp3"
+    },
+    "guo3": {
+      "pinyin": "guǒ",
+      "representative": "果",
+      "file": "audio/guo3.mp3"
+    },
+    "hai2": {
+      "pinyin": "hái",
+      "representative": "孩",
+      "file": "audio/hai2.mp3"
+    },
+    "hai3": {
+      "pinyin": "hǎi",
+      "representative": "海",
+      "file": "audio/hai3.mp3"
+    },
+    "hai4": {
+      "pinyin": "hài",
+      "representative": "亥",
+      "file": "audio/hai4.mp3"
+    },
+    "han1": {
+      "pinyin": "hān",
+      "representative": "酣",
+      "file": "audio/han1.mp3"
+    },
+    "han2": {
+      "pinyin": "hán",
+      "representative": "含",
+      "file": "audio/han2.mp3"
+    },
+    "han3": {
+      "pinyin": "hǎn",
+      "representative": "罕",
+      "file": "audio/han3.mp3"
+    },
+    "han4": {
+      "pinyin": "hàn",
+      "representative": "汉",
+      "file": "audio/han4.mp3"
+    },
+    "hang2": {
+      "pinyin": "háng",
+      "representative": "航",
+      "file": "audio/hang2.mp3"
+    },
+    "hao2": {
+      "pinyin": "háo",
+      "representative": "毫",
+      "file": "audio/hao2.mp3"
+    },
+    "hao3": {
+      "pinyin": "hǎo",
+      "representative": "好",
+      "file": "audio/hao3.mp3"
+    },
+    "hao4": {
+      "pinyin": "hào",
+      "representative": "号",
+      "file": "audio/hao4.mp3"
+    },
+    "he1": {
+      "pinyin": "hē",
+      "representative": "喝",
+      "file": "audio/he1.mp3"
+    },
+    "he2": {
+      "pinyin": "hé",
+      "representative": "禾",
+      "file": "audio/he2.mp3"
+    },
+    "he4": {
+      "pinyin": "hè",
+      "representative": "贺",
+      "file": "audio/he4.mp3"
+    },
+    "hei1": {
+      "pinyin": "hēi",
+      "representative": "黑",
+      "file": "audio/hei1.mp3"
+    },
+    "hen2": {
+      "pinyin": "hén",
+      "representative": "痕",
+      "file": "audio/hen2.mp3"
+    },
+    "hen3": {
+      "pinyin": "hěn",
+      "representative": "很",
+      "file": "audio/hen3.mp3"
+    },
+    "hen4": {
+      "pinyin": "hèn",
+      "representative": "恨",
+      "file": "audio/hen4.mp3"
+    },
+    "heng2": {
+      "pinyin": "héng",
+      "representative": "恒",
+      "file": "audio/heng2.mp3"
+    },
+    "hong1": {
+      "pinyin": "hōng",
+      "representative": "轰",
+      "file": "audio/hong1.mp3"
+    },
+    "hong2": {
+      "pinyin": "hóng",
+      "representative": "弘",
+      "file": "audio/hong2.mp3"
+    },
+    "hou2": {
+      "pinyin": "hóu",
+      "representative": "喉",
+      "file": "audio/hou2.mp3"
+    },
+    "hou3": {
+      "pinyin": "hǒu",
+      "representative": "吼",
+      "file": "audio/hou3.mp3"
+    },
+    "hou4": {
+      "pinyin": "hòu",
+      "representative": "后",
+      "file": "audio/hou4.mp3"
+    },
+    "hu1": {
+      "pinyin": "hū",
+      "representative": "乎",
+      "file": "audio/hu1.mp3"
+    },
+    "hu2": {
+      "pinyin": "hú",
+      "representative": "壶",
+      "file": "audio/hu2.mp3"
+    },
+    "hu3": {
+      "pinyin": "hǔ",
+      "representative": "虎",
+      "file": "audio/hu3.mp3"
+    },
+    "hu4": {
+      "pinyin": "hù",
+      "representative": "互",
+      "file": "audio/hu4.mp3"
+    },
+    "hua1": {
+      "pinyin": "huā",
+      "representative": "花",
+      "file": "audio/hua1.mp3"
+    },
+    "hua2": {
+      "pinyin": "huá",
+      "representative": "猾",
+      "file": "audio/hua2.mp3"
+    },
+    "hua4": {
+      "pinyin": "huà",
+      "representative": "画",
+      "file": "audio/hua4.mp3"
+    },
+    "huai2": {
+      "pinyin": "huái",
+      "representative": "怀",
+      "file": "audio/huai2.mp3"
+    },
+    "huan1": {
+      "pinyin": "huān",
+      "representative": "欢",
+      "file": "audio/huan1.mp3"
+    },
+    "huan2": {
+      "pinyin": "huán",
+      "representative": "环",
+      "file": "audio/huan2.mp3"
+    },
+    "huan3": {
+      "pinyin": "huǎn",
+      "representative": "缓",
+      "file": "audio/huan3.mp3"
+    },
+    "huan4": {
+      "pinyin": "huàn",
+      "representative": "幻",
+      "file": "audio/huan4.mp3"
+    },
+    "huang1": {
+      "pinyin": "huāng",
+      "representative": "荒",
+      "file": "audio/huang1.mp3"
+    },
+    "huang2": {
+      "pinyin": "huáng",
+      "representative": "皇",
+      "file": "audio/huang2.mp3"
+    },
+    "huang3": {
+      "pinyin": "huǎng",
+      "representative": "恍",
+      "file": "audio/huang3.mp3"
+    },
+    "hui1": {
+      "pinyin": "huī",
+      "representative": "灰",
+      "file": "audio/hui1.mp3"
+    },
+    "hui2": {
+      "pinyin": "huí",
+      "representative": "回",
+      "file": "audio/hui2.mp3"
+    },
+    "hui3": {
+      "pinyin": "huǐ",
+      "representative": "悔",
+      "file": "audio/hui3.mp3"
+    },
+    "hui4": {
+      "pinyin": "huì",
+      "representative": "卉",
+      "file": "audio/hui4.mp3"
+    },
+    "hun1": {
+      "pinyin": "hūn",
+      "representative": "昏",
+      "file": "audio/hun1.mp3"
+    },
+    "hun2": {
+      "pinyin": "hún",
+      "representative": "浑",
+      "file": "audio/hun2.mp3"
+    },
+    "huo2": {
+      "pinyin": "huó",
+      "representative": "活",
+      "file": "audio/huo2.mp3"
+    },
+    "huo3": {
+      "pinyin": "huǒ",
+      "representative": "火",
+      "file": "audio/huo3.mp3"
+    },
+    "huo4": {
+      "pinyin": "huò",
+      "representative": "或",
+      "file": "audio/huo4.mp3"
+    },
+    "ji1": {
+      "pinyin": "jī",
+      "representative": "讥",
+      "file": "audio/ji1.mp3"
+    },
+    "ji2": {
+      "pinyin": "jí",
+      "representative": "及",
+      "file": "audio/ji2.mp3"
+    },
+    "ji3": {
+      "pinyin": "jǐ",
+      "representative": "己",
+      "file": "audio/ji3.mp3"
+    },
+    "ji4": {
+      "pinyin": "jì",
+      "representative": "计",
+      "file": "audio/ji4.mp3"
+    },
+    "jia1": {
+      "pinyin": "jiā",
+      "representative": "加",
+      "file": "audio/jia1.mp3"
+    },
+    "jia2": {
+      "pinyin": "jiá",
+      "representative": "颊",
+      "file": "audio/jia2.mp3"
+    },
+    "jia3": {
+      "pinyin": "jiǎ",
+      "representative": "甲",
+      "file": "audio/jia3.mp3"
+    },
+    "jia4": {
+      "pinyin": "jià",
+      "representative": "驾",
+      "file": "audio/jia4.mp3"
+    },
+    "jian1": {
+      "pinyin": "jiān",
+      "representative": "尖",
+      "file": "audio/jian1.mp3"
+    },
+    "jian3": {
+      "pinyin": "jiǎn",
+      "representative": "拣",
+      "file": "audio/jian3.mp3"
+    },
+    "jian4": {
+      "pinyin": "jiàn",
+      "representative": "件",
+      "file": "audio/jian4.mp3"
+    },
+    "jiang1": {
+      "pinyin": "jiāng",
+      "representative": "江",
+      "file": "audio/jiang1.mp3"
+    },
+    "jiang3": {
+      "pinyin": "jiǎng",
+      "representative": "讲",
+      "file": "audio/jiang3.mp3"
+    },
+    "jiang4": {
+      "pinyin": "jiàng",
+      "representative": "匠",
+      "file": "audio/jiang4.mp3"
+    },
+    "jiao1": {
+      "pinyin": "jiāo",
+      "representative": "交",
+      "file": "audio/jiao1.mp3"
+    },
+    "jiao3": {
+      "pinyin": "jiǎo",
+      "representative": "狡",
+      "file": "audio/jiao3.mp3"
+    },
+    "jiao4": {
+      "pinyin": "jiào",
+      "representative": "叫",
+      "file": "audio/jiao4.mp3"
+    },
+    "jie1": {
+      "pinyin": "jiē",
+      "representative": "阶",
+      "file": "audio/jie1.mp3"
+    },
+    "jie2": {
+      "pinyin": "jié",
+      "representative": "劫",
+      "file": "audio/jie2.mp3"
+    },
+    "jie3": {
+      "pinyin": "jiě",
+      "representative": "姐",
+      "file": "audio/jie3.mp3"
+    },
+    "jie4": {
+      "pinyin": "jiè",
+      "representative": "介",
+      "file": "audio/jie4.mp3"
+    },
+    "jin1": {
+      "pinyin": "jīn",
+      "representative": "巾",
+      "file": "audio/jin1.mp3"
+    },
+    "jin3": {
+      "pinyin": "jǐn",
+      "representative": "紧",
+      "file": "audio/jin3.mp3"
+    },
+    "jin4": {
+      "pinyin": "jìn",
+      "representative": "进",
+      "file": "audio/jin4.mp3"
+    },
+    "jing1": {
+      "pinyin": "jīng",
+      "representative": "茎",
+      "file": "audio/jing1.mp3"
+    },
+    "jing3": {
+      "pinyin": "jǐng",
+      "representative": "井",
+      "file": "audio/jing3.mp3"
+    },
+    "jing4": {
+      "pinyin": "jìng",
+      "representative": "径",
+      "file": "audio/jing4.mp3"
+    },
+    "jiong3": {
+      "pinyin": "jiǒng",
+      "representative": "窘",
+      "file": "audio/jiong3.mp3"
+    },
+    "jiu1": {
+      "pinyin": "jiū",
+      "representative": "纠",
+      "file": "audio/jiu1.mp3"
+    },
+    "jiu3": {
+      "pinyin": "jiǔ",
+      "representative": "九",
+      "file": "audio/jiu3.mp3"
+    },
+    "jiu4": {
+      "pinyin": "jiù",
+      "representative": "旧",
+      "file": "audio/jiu4.mp3"
+    },
+    "ju1": {
+      "pinyin": "jū",
+      "representative": "居",
+      "file": "audio/ju1.mp3"
+    },
+    "ju2": {
+      "pinyin": "jú",
+      "representative": "局",
+      "file": "audio/ju2.mp3"
+    },
+    "ju3": {
+      "pinyin": "jǔ",
+      "representative": "矩",
+      "file": "audio/ju3.mp3"
+    },
+    "ju4": {
+      "pinyin": "jù",
+      "representative": "巨",
+      "file": "audio/ju4.mp3"
+    },
+    "juan1": {
+      "pinyin": "juān",
+      "representative": "捐",
+      "file": "audio/juan1.mp3"
+    },
+    "juan4": {
+      "pinyin": "juàn",
+      "representative": "倦",
+      "file": "audio/juan4.mp3"
+    },
+    "jue2": {
+      "pinyin": "jué",
+      "representative": "决",
+      "file": "audio/jue2.mp3"
+    },
+    "jun1": {
+      "pinyin": "jūn",
+      "representative": "军",
+      "file": "audio/jun1.mp3"
+    },
+    "jun4": {
+      "pinyin": "jùn",
+      "representative": "俊",
+      "file": "audio/jun4.mp3"
+    },
+    "kai1": {
+      "pinyin": "kāi",
+      "representative": "开",
+      "file": "audio/kai1.mp3"
+    },
+    "kai3": {
+      "pinyin": "kǎi",
+      "representative": "凯",
+      "file": "audio/kai3.mp3"
+    },
+    "kan1": {
+      "pinyin": "kān",
+      "representative": "刊",
+      "file": "audio/kan1.mp3"
+    },
+    "kan3": {
+      "pinyin": "kǎn",
+      "representative": "坎",
+      "file": "audio/kan3.mp3"
+    },
+    "kan4": {
+      "pinyin": "kàn",
+      "representative": "看",
+      "file": "audio/kan4.mp3"
+    },
+    "kang1": {
+      "pinyin": "kāng",
+      "representative": "康",
+      "file": "audio/kang1.mp3"
+    },
+    "kang4": {
+      "pinyin": "kàng",
+      "representative": "亢",
+      "file": "audio/kang4.mp3"
+    },
+    "kao3": {
+      "pinyin": "kǎo",
+      "representative": "考",
+      "file": "audio/kao3.mp3"
+    },
+    "kao4": {
+      "pinyin": "kào",
+      "representative": "铐",
+      "file": "audio/kao4.mp3"
+    },
+    "ke1": {
+      "pinyin": "kē",
+      "representative": "科",
+      "file": "audio/ke1.mp3"
+    },
+    "ke3": {
+      "pinyin": "kě",
+      "representative": "渴",
+      "file": "audio/ke3.mp3"
+    },
+    "ke4": {
+      "pinyin": "kè",
+      "representative": "克",
+      "file": "audio/ke4.mp3"
+    },
+    "ken3": {
+      "pinyin": "kěn",
+      "representative": "肯",
+      "file": "audio/ken3.mp3"
+    },
+    "keng1": {
+      "pinyin": "kēng",
+      "representative": "坑",
+      "file": "audio/keng1.mp3"
+    },
+    "kong1": {
+      "pinyin": "kōng",
+      "representative": "空",
+      "file": "audio/kong1.mp3"
+    },
+    "kong3": {
+      "pinyin": "kǒng",
+      "representative": "孔",
+      "file": "audio/kong3.mp3"
+    },
+    "kong4": {
+      "pinyin": "kòng",
+      "representative": "控",
+      "file": "audio/kong4.mp3"
+    },
+    "kou1": {
+      "pinyin": "kōu",
+      "representative": "抠",
+      "file": "audio/kou1.mp3"
+    },
+    "kou3": {
+      "pinyin": "kǒu",
+      "representative": "口",
+      "file": "audio/kou3.mp3"
+    },
+    "kou4": {
+      "pinyin": "kòu",
+      "representative": "叩",
+      "file": "audio/kou4.mp3"
+    },
+    "ku1": {
+      "pinyin": "kū",
+      "representative": "枯",
+      "file": "audio/ku1.mp3"
+    },
+    "ku3": {
+      "pinyin": "kǔ",
+      "representative": "苦",
+      "file": "audio/ku3.mp3"
+    },
+    "ku4": {
+      "pinyin": "kù",
+      "representative": "库",
+      "file": "audio/ku4.mp3"
+    },
+    "kua3": {
+      "pinyin": "kuǎ",
+      "representative": "垮",
+      "file": "audio/kua3.mp3"
+    },
+    "kua4": {
+      "pinyin": "kuà",
+      "representative": "跨",
+      "file": "audio/kua4.mp3"
+    },
+    "kuai4": {
+      "pinyin": "kuài",
+      "representative": "块",
+      "file": "audio/kuai4.mp3"
+    },
+    "kuan1": {
+      "pinyin": "kuān",
+      "representative": "宽",
+      "file": "audio/kuan1.mp3"
+    },
+    "kuan3": {
+      "pinyin": "kuǎn",
+      "representative": "款",
+      "file": "audio/kuan3.mp3"
+    },
+    "kuang1": {
+      "pinyin": "kuāng",
+      "representative": "筐",
+      "file": "audio/kuang1.mp3"
+    },
+    "kuang2": {
+      "pinyin": "kuáng",
+      "representative": "狂",
+      "file": "audio/kuang2.mp3"
+    },
+    "kuang4": {
+      "pinyin": "kuàng",
+      "representative": "旷",
+      "file": "audio/kuang4.mp3"
+    },
+    "kui1": {
+      "pinyin": "kuī",
+      "representative": "亏",
+      "file": "audio/kui1.mp3"
+    },
+    "kui2": {
+      "pinyin": "kuí",
+      "representative": "葵",
+      "file": "audio/kui2.mp3"
+    },
+    "kui4": {
+      "pinyin": "kuì",
+      "representative": "馈",
+      "file": "audio/kui4.mp3"
+    },
+    "kun1": {
+      "pinyin": "kūn",
+      "representative": "坤",
+      "file": "audio/kun1.mp3"
+    },
+    "kun3": {
+      "pinyin": "kǔn",
+      "representative": "捆",
+      "file": "audio/kun3.mp3"
+    },
+    "kun4": {
+      "pinyin": "kùn",
+      "representative": "困",
+      "file": "audio/kun4.mp3"
+    },
+    "kuo4": {
+      "pinyin": "kuò",
+      "representative": "扩",
+      "file": "audio/kuo4.mp3"
+    },
+    "la1": {
+      "pinyin": "lā",
+      "representative": "垃",
+      "file": "audio/la1.mp3"
+    },
+    "la3": {
+      "pinyin": "lǎ",
+      "representative": "喇",
+      "file": "audio/la3.mp3"
+    },
+    "la4": {
+      "pinyin": "là",
+      "representative": "腊",
+      "file": "audio/la4.mp3"
+    },
+    "lai2": {
+      "pinyin": "lái",
+      "representative": "来",
+      "file": "audio/lai2.mp3"
+    },
+    "lai4": {
+      "pinyin": "lài",
+      "representative": "睐",
+      "file": "audio/lai4.mp3"
+    },
+    "lan2": {
+      "pinyin": "lán",
+      "representative": "兰",
+      "file": "audio/lan2.mp3"
+    },
+    "lan3": {
+      "pinyin": "lǎn",
+      "representative": "览",
+      "file": "audio/lan3.mp3"
+    },
+    "lan4": {
+      "pinyin": "làn",
+      "representative": "烂",
+      "file": "audio/lan4.mp3"
+    },
+    "lang2": {
+      "pinyin": "láng",
+      "representative": "狼",
+      "file": "audio/lang2.mp3"
+    },
+    "lang3": {
+      "pinyin": "lǎng",
+      "representative": "朗",
+      "file": "audio/lang3.mp3"
+    },
+    "lang4": {
+      "pinyin": "làng",
+      "representative": "浪",
+      "file": "audio/lang4.mp3"
+    },
+    "lao1": {
+      "pinyin": "lāo",
+      "representative": "捞",
+      "file": "audio/lao1.mp3"
+    },
+    "lao2": {
+      "pinyin": "láo",
+      "representative": "劳",
+      "file": "audio/lao2.mp3"
+    },
+    "lao3": {
+      "pinyin": "lǎo",
+      "representative": "老",
+      "file": "audio/lao3.mp3"
+    },
+    "lao4": {
+      "pinyin": "lào",
+      "representative": "涝",
+      "file": "audio/lao4.mp3"
+    },
+    "le": {
+      "pinyin": "le",
+      "representative": "了",
+      "file": "audio/le.mp3"
+    },
+    "le4": {
+      "pinyin": "lè",
+      "representative": "乐",
+      "file": "audio/le4.mp3"
+    },
+    "lei2": {
+      "pinyin": "léi",
+      "representative": "雷",
+      "file": "audio/lei2.mp3"
+    },
+    "lei3": {
+      "pinyin": "lěi",
+      "representative": "垒",
+      "file": "audio/lei3.mp3"
+    },
+    "lei4": {
+      "pinyin": "lèi",
+      "representative": "泪",
+      "file": "audio/lei4.mp3"
+    },
+    "leng3": {
+      "pinyin": "lěng",
+      "representative": "冷",
+      "file": "audio/leng3.mp3"
+    },
+    "leng4": {
+      "pinyin": "lèng",
+      "representative": "愣",
+      "file": "audio/leng4.mp3"
+    },
+    "li": {
+      "pinyin": "li",
+      "representative": "里",
+      "file": "audio/li.mp3"
+    },
+    "li2": {
+      "pinyin": "lí",
+      "representative": "厘",
+      "file": "audio/li2.mp3"
+    },
+    "li3": {
+      "pinyin": "lǐ",
+      "representative": "礼",
+      "file": "audio/li3.mp3"
+    },
+    "li4": {
+      "pinyin": "lì",
+      "representative": "力",
+      "file": "audio/li4.mp3"
+    },
+    "lian2": {
+      "pinyin": "lián",
+      "representative": "连",
+      "file": "audio/lian2.mp3"
+    },
+    "lian3": {
+      "pinyin": "liǎn",
+      "representative": "敛",
+      "file": "audio/lian3.mp3"
+    },
+    "lian4": {
+      "pinyin": "liàn",
+      "representative": "练",
+      "file": "audio/lian4.mp3"
+    },
+    "liang2": {
+      "pinyin": "liáng",
+      "representative": "良",
+      "file": "audio/liang2.mp3"
+    },
+    "liang3": {
+      "pinyin": "liǎng",
+      "representative": "两",
+      "file": "audio/liang3.mp3"
+    },
+    "liang4": {
+      "pinyin": "liàng",
+      "representative": "亮",
+      "file": "audio/liang4.mp3"
+    },
+    "liao2": {
+      "pinyin": "liáo",
+      "representative": "辽",
+      "file": "audio/liao2.mp3"
+    },
+    "liao3": {
+      "pinyin": "liǎo",
+      "representative": "蓼",
+      "file": "audio/liao3.mp3"
+    },
+    "liao4": {
+      "pinyin": "liào",
+      "representative": "料",
+      "file": "audio/liao4.mp3"
+    },
+    "lie4": {
+      "pinyin": "liè",
+      "representative": "列",
+      "file": "audio/lie4.mp3"
+    },
+    "lin1": {
+      "pinyin": "līn",
+      "representative": "拎",
+      "file": "audio/lin1.mp3"
+    },
+    "lin2": {
+      "pinyin": "lín",
+      "representative": "邻",
+      "file": "audio/lin2.mp3"
+    },
+    "lin3": {
+      "pinyin": "lǐn",
+      "representative": "凛",
+      "file": "audio/lin3.mp3"
+    },
+    "lin4": {
+      "pinyin": "lìn",
+      "representative": "吝",
+      "file": "audio/lin4.mp3"
+    },
+    "ling2": {
+      "pinyin": "líng",
+      "representative": "伶",
+      "file": "audio/ling2.mp3"
+    },
+    "ling3": {
+      "pinyin": "lǐng",
+      "representative": "领",
+      "file": "audio/ling3.mp3"
+    },
+    "ling4": {
+      "pinyin": "lìng",
+      "representative": "另",
+      "file": "audio/ling4.mp3"
+    },
+    "liu2": {
+      "pinyin": "liú",
+      "representative": "刘",
+      "file": "audio/liu2.mp3"
+    },
+    "liu3": {
+      "pinyin": "liǔ",
+      "representative": "柳",
+      "file": "audio/liu3.mp3"
+    },
+    "long2": {
+      "pinyin": "lóng",
+      "representative": "龙",
+      "file": "audio/long2.mp3"
+    },
+    "long3": {
+      "pinyin": "lǒng",
+      "representative": "拢",
+      "file": "audio/long3.mp3"
+    },
+    "lou2": {
+      "pinyin": "lóu",
+      "representative": "娄",
+      "file": "audio/lou2.mp3"
+    },
+    "lou3": {
+      "pinyin": "lǒu",
+      "representative": "篓",
+      "file": "audio/lou3.mp3"
+    },
+    "lou4": {
+      "pinyin": "lòu",
+      "representative": "陋",
+      "file": "audio/lou4.mp3"
+    },
+    "lu2": {
+      "pinyin": "lú",
+      "representative": "卢",
+      "file": "audio/lu2.mp3"
+    },
+    "lu3": {
+      "pinyin": "lǔ",
+      "representative": "卤",
+      "file": "audio/lu3.mp3"
+    },
+    "lu4": {
+      "pinyin": "lù",
+      "representative": "陆",
+      "file": "audio/lu4.mp3"
+    },
+    "luan2": {
+      "pinyin": "luán",
+      "representative": "峦",
+      "file": "audio/luan2.mp3"
+    },
+    "luan3": {
+      "pinyin": "luǎn",
+      "representative": "卵",
+      "file": "audio/luan3.mp3"
+    },
+    "luan4": {
+      "pinyin": "luàn",
+      "representative": "乱",
+      "file": "audio/luan4.mp3"
+    },
+    "lun2": {
+      "pinyin": "lún",
+      "representative": "仑",
+      "file": "audio/lun2.mp3"
+    },
+    "luo2": {
+      "pinyin": "luó",
+      "representative": "罗",
+      "file": "audio/luo2.mp3"
+    },
+    "luo3": {
+      "pinyin": "luǒ",
+      "representative": "裸",
+      "file": "audio/luo3.mp3"
+    },
+    "luo4": {
+      "pinyin": "luò",
+      "representative": "洛",
+      "file": "audio/luo4.mp3"
+    },
+    "lv2": {
+      "pinyin": "lǘ",
+      "representative": "驴",
+      "file": "audio/lv2.mp3"
+    },
+    "lv3": {
+      "pinyin": "lǚ",
+      "representative": "吕",
+      "file": "audio/lv3.mp3"
+    },
+    "lv4": {
+      "pinyin": "lǜ",
+      "representative": "律",
+      "file": "audio/lv4.mp3"
+    },
+    "lve3": {
+      "pinyin": "lüě",
+      "representative": "掠",
+      "file": "audio/lve3.mp3"
+    },
+    "lve4": {
+      "pinyin": "lüè",
+      "representative": "略",
+      "file": "audio/lve4.mp3"
+    },
+    "ma1": {
+      "pinyin": "mā",
+      "representative": "妈",
+      "file": "audio/ma1.mp3"
+    },
+    "ma2": {
+      "pinyin": "má",
+      "representative": "麻",
+      "file": "audio/ma2.mp3"
+    },
+    "ma3": {
+      "pinyin": "mǎ",
+      "representative": "马",
+      "file": "audio/ma3.mp3"
+    },
+    "ma4": {
+      "pinyin": "mà",
+      "representative": "骂",
+      "file": "audio/ma4.mp3"
+    },
+    "mai3": {
+      "pinyin": "mǎi",
+      "representative": "买",
+      "file": "audio/mai3.mp3"
+    },
+    "mai4": {
+      "pinyin": "mài",
+      "representative": "迈",
+      "file": "audio/mai4.mp3"
+    },
+    "man2": {
+      "pinyin": "mán",
+      "representative": "蛮",
+      "file": "audio/man2.mp3"
+    },
+    "man3": {
+      "pinyin": "mǎn",
+      "representative": "满",
+      "file": "audio/man3.mp3"
+    },
+    "man4": {
+      "pinyin": "màn",
+      "representative": "曼",
+      "file": "audio/man4.mp3"
+    },
+    "mang2": {
+      "pinyin": "máng",
+      "representative": "芒",
+      "file": "audio/mang2.mp3"
+    },
+    "mang3": {
+      "pinyin": "mǎng",
+      "representative": "莽",
+      "file": "audio/mang3.mp3"
+    },
+    "mao1": {
+      "pinyin": "māo",
+      "representative": "猫",
+      "file": "audio/mao1.mp3"
+    },
+    "mao2": {
+      "pinyin": "máo",
+      "representative": "毛",
+      "file": "audio/mao2.mp3"
+    },
+    "mao3": {
+      "pinyin": "mǎo",
+      "representative": "卯",
+      "file": "audio/mao3.mp3"
+    },
+    "mao4": {
+      "pinyin": "mào",
+      "representative": "茂",
+      "file": "audio/mao4.mp3"
+    },
+    "mei2": {
+      "pinyin": "méi",
+      "representative": "玫",
+      "file": "audio/mei2.mp3"
+    },
+    "mei3": {
+      "pinyin": "měi",
+      "representative": "每",
+      "file": "audio/mei3.mp3"
+    },
+    "mei4": {
+      "pinyin": "mèi",
+      "representative": "妹",
+      "file": "audio/mei4.mp3"
+    },
+    "men2": {
+      "pinyin": "mén",
+      "representative": "门",
+      "file": "audio/men2.mp3"
+    },
+    "meng2": {
+      "pinyin": "méng",
+      "representative": "萌",
+      "file": "audio/meng2.mp3"
+    },
+    "meng3": {
+      "pinyin": "měng",
+      "representative": "猛",
+      "file": "audio/meng3.mp3"
+    },
+    "meng4": {
+      "pinyin": "mèng",
+      "representative": "孟",
+      "file": "audio/meng4.mp3"
+    },
+    "mi1": {
+      "pinyin": "mī",
+      "representative": "咪",
+      "file": "audio/mi1.mp3"
+    },
+    "mi2": {
+      "pinyin": "mí",
+      "representative": "迷",
+      "file": "audio/mi2.mp3"
+    },
+    "mi3": {
+      "pinyin": "mǐ",
+      "representative": "米",
+      "file": "audio/mi3.mp3"
+    },
+    "mi4": {
+      "pinyin": "mì",
+      "representative": "觅",
+      "file": "audio/mi4.mp3"
+    },
+    "mian2": {
+      "pinyin": "mián",
+      "representative": "眠",
+      "file": "audio/mian2.mp3"
+    },
+    "mian3": {
+      "pinyin": "miǎn",
+      "representative": "免",
+      "file": "audio/mian3.mp3"
+    },
+    "mian4": {
+      "pinyin": "miàn",
+      "representative": "面",
+      "file": "audio/mian4.mp3"
+    },
+    "miao2": {
+      "pinyin": "miáo",
+      "representative": "苗",
+      "file": "audio/miao2.mp3"
+    },
+    "miao3": {
+      "pinyin": "miǎo",
+      "representative": "秒",
+      "file": "audio/miao3.mp3"
+    },
+    "miao4": {
+      "pinyin": "miào",
+      "representative": "妙",
+      "file": "audio/miao4.mp3"
+    },
+    "mie4": {
+      "pinyin": "miè",
+      "representative": "灭",
+      "file": "audio/mie4.mp3"
+    },
+    "min2": {
+      "pinyin": "mín",
+      "representative": "民",
+      "file": "audio/min2.mp3"
+    },
+    "min3": {
+      "pinyin": "mǐn",
+      "representative": "皿",
+      "file": "audio/min3.mp3"
+    },
+    "ming2": {
+      "pinyin": "míng",
+      "representative": "名",
+      "file": "audio/ming2.mp3"
+    },
+    "ming4": {
+      "pinyin": "mìng",
+      "representative": "命",
+      "file": "audio/ming4.mp3"
+    },
+    "miu4": {
+      "pinyin": "miù",
+      "representative": "谬",
+      "file": "audio/miu4.mp3"
+    },
+    "mo1": {
+      "pinyin": "mō",
+      "representative": "摸",
+      "file": "audio/mo1.mp3"
+    },
+    "mo2": {
+      "pinyin": "mó",
+      "representative": "馍",
+      "file": "audio/mo2.mp3"
+    },
+    "mo4": {
+      "pinyin": "mò",
+      "representative": "末",
+      "file": "audio/mo4.mp3"
+    },
+    "mou2": {
+      "pinyin": "móu",
+      "representative": "谋",
+      "file": "audio/mou2.mp3"
+    },
+    "mou3": {
+      "pinyin": "mǒu",
+      "representative": "某",
+      "file": "audio/mou3.mp3"
+    },
+    "mu3": {
+      "pinyin": "mǔ",
+      "representative": "母",
+      "file": "audio/mu3.mp3"
+    },
+    "mu4": {
+      "pinyin": "mù",
+      "representative": "木",
+      "file": "audio/mu4.mp3"
+    },
+    "na2": {
+      "pinyin": "ná",
+      "representative": "拿",
+      "file": "audio/na2.mp3"
+    },
+    "na4": {
+      "pinyin": "nà",
+      "representative": "纳",
+      "file": "audio/na4.mp3"
+    },
+    "nai": {
+      "pinyin": "nai",
+      "representative": "奈",
+      "file": "audio/nai.mp3"
+    },
+    "nai3": {
+      "pinyin": "nǎi",
+      "representative": "乃",
+      "file": "audio/nai3.mp3"
+    },
+    "nan2": {
+      "pinyin": "nán",
+      "representative": "男",
+      "file": "audio/nan2.mp3"
+    },
+    "nang2": {
+      "pinyin": "náng",
+      "representative": "囊",
+      "file": "audio/nang2.mp3"
+    },
+    "nao2": {
+      "pinyin": "náo",
+      "representative": "挠",
+      "file": "audio/nao2.mp3"
+    },
+    "nao3": {
+      "pinyin": "nǎo",
+      "representative": "恼",
+      "file": "audio/nao3.mp3"
+    },
+    "nao4": {
+      "pinyin": "nào",
+      "representative": "闹",
+      "file": "audio/nao4.mp3"
+    },
+    "nei3": {
+      "pinyin": "něi",
+      "representative": "馁",
+      "file": "audio/nei3.mp3"
+    },
+    "nen4": {
+      "pinyin": "nèn",
+      "representative": "嫩",
+      "file": "audio/nen4.mp3"
+    },
+    "ni1": {
+      "pinyin": "nī",
+      "representative": "妮",
+      "file": "audio/ni1.mp3"
+    },
+    "ni2": {
+      "pinyin": "ní",
+      "representative": "尼",
+      "file": "audio/ni2.mp3"
+    },
+    "ni3": {
+      "pinyin": "nǐ",
+      "representative": "拟",
+      "file": "audio/ni3.mp3"
+    },
+    "ni4": {
+      "pinyin": "nì",
+      "representative": "逆",
+      "file": "audio/ni4.mp3"
+    },
+    "nian2": {
+      "pinyin": "nián",
+      "representative": "年",
+      "file": "audio/nian2.mp3"
+    },
+    "nian3": {
+      "pinyin": "niǎn",
+      "representative": "撵",
+      "file": "audio/nian3.mp3"
+    },
+    "nian4": {
+      "pinyin": "niàn",
+      "representative": "念",
+      "file": "audio/nian4.mp3"
+    },
+    "niang2": {
+      "pinyin": "niáng",
+      "representative": "娘",
+      "file": "audio/niang2.mp3"
+    },
+    "niang4": {
+      "pinyin": "niàng",
+      "representative": "酿",
+      "file": "audio/niang4.mp3"
+    },
+    "niao3": {
+      "pinyin": "niǎo",
+      "representative": "鸟",
+      "file": "audio/niao3.mp3"
+    },
+    "nie1": {
+      "pinyin": "niē",
+      "representative": "捏",
+      "file": "audio/nie1.mp3"
+    },
+    "nie4": {
+      "pinyin": "niè",
+      "representative": "聂",
+      "file": "audio/nie4.mp3"
+    },
+    "ning2": {
+      "pinyin": "níng",
+      "representative": "狞",
+      "file": "audio/ning2.mp3"
+    },
+    "ning4": {
+      "pinyin": "nìng",
+      "representative": "泞",
+      "file": "audio/ning4.mp3"
+    },
+    "niu2": {
+      "pinyin": "niú",
+      "representative": "牛",
+      "file": "audio/niu2.mp3"
+    },
+    "niu3": {
+      "pinyin": "niǔ",
+      "representative": "扭",
+      "file": "audio/niu3.mp3"
+    },
+    "nong2": {
+      "pinyin": "nóng",
+      "representative": "农",
+      "file": "audio/nong2.mp3"
+    },
+    "nu2": {
+      "pinyin": "nú",
+      "representative": "奴",
+      "file": "audio/nu2.mp3"
+    },
+    "nu3": {
+      "pinyin": "nǔ",
+      "representative": "努",
+      "file": "audio/nu3.mp3"
+    },
+    "nu4": {
+      "pinyin": "nù",
+      "representative": "怒",
+      "file": "audio/nu4.mp3"
+    },
+    "nuan3": {
+      "pinyin": "nuǎn",
+      "representative": "暖",
+      "file": "audio/nuan3.mp3"
+    },
+    "nuo2": {
+      "pinyin": "nuó",
+      "representative": "挪",
+      "file": "audio/nuo2.mp3"
+    },
+    "nuo4": {
+      "pinyin": "nuò",
+      "representative": "诺",
+      "file": "audio/nuo4.mp3"
+    },
+    "nve4": {
+      "pinyin": "nüè",
+      "representative": "虐",
+      "file": "audio/nve4.mp3"
+    },
+    "ou1": {
+      "pinyin": "ōu",
+      "representative": "欧",
+      "file": "audio/ou1.mp3"
+    },
+    "ou3": {
+      "pinyin": "ǒu",
+      "representative": "偶",
+      "file": "audio/ou3.mp3"
+    },
+    "pa1": {
+      "pinyin": "pā",
+      "representative": "趴",
+      "file": "audio/pa1.mp3"
+    },
+    "pa2": {
+      "pinyin": "pá",
+      "representative": "爬",
+      "file": "audio/pa2.mp3"
+    },
+    "pa4": {
+      "pinyin": "pà",
+      "representative": "帕",
+      "file": "audio/pa4.mp3"
+    },
+    "pai": {
+      "pinyin": "pai",
+      "representative": "派",
+      "file": "audio/pai.mp3"
+    },
+    "pai1": {
+      "pinyin": "pāi",
+      "representative": "拍",
+      "file": "audio/pai1.mp3"
+    },
+    "pai2": {
+      "pinyin": "pái",
+      "representative": "徘",
+      "file": "audio/pai2.mp3"
+    },
+    "pan1": {
+      "pinyin": "pān",
+      "representative": "潘",
+      "file": "audio/pan1.mp3"
+    },
+    "pan2": {
+      "pinyin": "pán",
+      "representative": "盘",
+      "file": "audio/pan2.mp3"
+    },
+    "pan4": {
+      "pinyin": "pàn",
+      "representative": "判",
+      "file": "audio/pan4.mp3"
+    },
+    "pang1": {
+      "pinyin": "pāng",
+      "representative": "乓",
+      "file": "audio/pang1.mp3"
+    },
+    "pang2": {
+      "pinyin": "páng",
+      "representative": "庞",
+      "file": "audio/pang2.mp3"
+    },
+    "pao1": {
+      "pinyin": "pāo",
+      "representative": "抛",
+      "file": "audio/pao1.mp3"
+    },
+    "pao2": {
+      "pinyin": "páo",
+      "representative": "袍",
+      "file": "audio/pao2.mp3"
+    },
+    "pei1": {
+      "pinyin": "pēi",
+      "representative": "胚",
+      "file": "audio/pei1.mp3"
+    },
+    "pei2": {
+      "pinyin": "péi",
+      "representative": "陪",
+      "file": "audio/pei2.mp3"
+    },
+    "pei4": {
+      "pinyin": "pèi",
+      "representative": "沛",
+      "file": "audio/pei4.mp3"
+    },
+    "pen2": {
+      "pinyin": "pén",
+      "representative": "盆",
+      "file": "audio/pen2.mp3"
+    },
+    "peng1": {
+      "pinyin": "pēng",
+      "representative": "砰",
+      "file": "audio/peng1.mp3"
+    },
+    "peng2": {
+      "pinyin": "péng",
+      "representative": "朋",
+      "file": "audio/peng2.mp3"
+    },
+    "peng3": {
+      "pinyin": "pěng",
+      "representative": "捧",
+      "file": "audio/peng3.mp3"
+    },
+    "peng4": {
+      "pinyin": "pèng",
+      "representative": "碰",
+      "file": "audio/peng4.mp3"
+    },
+    "pi1": {
+      "pinyin": "pī",
+      "representative": "批",
+      "file": "audio/pi1.mp3"
+    },
+    "pi2": {
+      "pinyin": "pí",
+      "representative": "皮",
+      "file": "audio/pi2.mp3"
+    },
+    "pi3": {
+      "pinyin": "pǐ",
+      "representative": "匹",
+      "file": "audio/pi3.mp3"
+    },
+    "pi4": {
+      "pinyin": "pì",
+      "representative": "屁",
+      "file": "audio/pi4.mp3"
+    },
+    "pian1": {
+      "pinyin": "piān",
+      "representative": "偏",
+      "file": "audio/pian1.mp3"
+    },
+    "pian4": {
+      "pinyin": "piàn",
+      "representative": "骗",
+      "file": "audio/pian4.mp3"
+    },
+    "piao1": {
+      "pinyin": "piāo",
+      "representative": "飘",
+      "file": "audio/piao1.mp3"
+    },
+    "piao2": {
+      "pinyin": "piáo",
+      "representative": "瓢",
+      "file": "audio/piao2.mp3"
+    },
+    "piao4": {
+      "pinyin": "piào",
+      "representative": "票",
+      "file": "audio/piao4.mp3"
+    },
+    "pin1": {
+      "pinyin": "pīn",
+      "representative": "拼",
+      "file": "audio/pin1.mp3"
+    },
+    "pin2": {
+      "pinyin": "pín",
+      "representative": "贫",
+      "file": "audio/pin2.mp3"
+    },
+    "pin3": {
+      "pinyin": "pǐn",
+      "representative": "品",
+      "file": "audio/pin3.mp3"
+    },
+    "pin4": {
+      "pinyin": "pìn",
+      "representative": "聘",
+      "file": "audio/pin4.mp3"
+    },
+    "ping1": {
+      "pinyin": "pīng",
+      "representative": "乒",
+      "file": "audio/ping1.mp3"
+    },
+    "ping2": {
+      "pinyin": "píng",
+      "representative": "平",
+      "file": "audio/ping2.mp3"
+    },
+    "po1": {
+      "pinyin": "pō",
+      "representative": "坡",
+      "file": "audio/po1.mp3"
+    },
+    "po2": {
+      "pinyin": "pó",
+      "representative": "婆",
+      "file": "audio/po2.mp3"
+    },
+    "po4": {
+      "pinyin": "pò",
+      "representative": "破",
+      "file": "audio/po4.mp3"
+    },
+    "pou1": {
+      "pinyin": "pōu",
+      "representative": "剖",
+      "file": "audio/pou1.mp3"
+    },
+    "pu1": {
+      "pinyin": "pū",
+      "representative": "扑",
+      "file": "audio/pu1.mp3"
+    },
+    "pu2": {
+      "pinyin": "pú",
+      "representative": "菩",
+      "file": "audio/pu2.mp3"
+    },
+    "pu3": {
+      "pinyin": "pǔ",
+      "representative": "圃",
+      "file": "audio/pu3.mp3"
+    },
+    "qi1": {
+      "pinyin": "qī",
+      "representative": "七",
+      "file": "audio/qi1.mp3"
+    },
+    "qi2": {
+      "pinyin": "qí",
+      "representative": "歧",
+      "file": "audio/qi2.mp3"
+    },
+    "qi3": {
+      "pinyin": "qǐ",
+      "representative": "乞",
+      "file": "audio/qi3.mp3"
+    },
+    "qi4": {
+      "pinyin": "qì",
+      "representative": "气",
+      "file": "audio/qi4.mp3"
+    },
+    "qia1": {
+      "pinyin": "qiā",
+      "representative": "掐",
+      "file": "audio/qia1.mp3"
+    },
+    "qia4": {
+      "pinyin": "qià",
+      "representative": "洽",
+      "file": "audio/qia4.mp3"
+    },
+    "qian1": {
+      "pinyin": "qiān",
+      "representative": "千",
+      "file": "audio/qian1.mp3"
+    },
+    "qian2": {
+      "pinyin": "qián",
+      "representative": "前",
+      "file": "audio/qian2.mp3"
+    },
+    "qian3": {
+      "pinyin": "qiǎn",
+      "representative": "遣",
+      "file": "audio/qian3.mp3"
+    },
+    "qian4": {
+      "pinyin": "qiàn",
+      "representative": "欠",
+      "file": "audio/qian4.mp3"
+    },
+    "qiang1": {
+      "pinyin": "qiāng",
+      "representative": "枪",
+      "file": "audio/qiang1.mp3"
+    },
+    "qiang2": {
+      "pinyin": "qiáng",
+      "representative": "墙",
+      "file": "audio/qiang2.mp3"
+    },
+    "qiao1": {
+      "pinyin": "qiāo",
+      "representative": "跷",
+      "file": "audio/qiao1.mp3"
+    },
+    "qiao2": {
+      "pinyin": "qiáo",
+      "representative": "乔",
+      "file": "audio/qiao2.mp3"
+    },
+    "qiao3": {
+      "pinyin": "qiǎo",
+      "representative": "巧",
+      "file": "audio/qiao3.mp3"
+    },
+    "qiao4": {
+      "pinyin": "qiào",
+      "representative": "峭",
+      "file": "audio/qiao4.mp3"
+    },
+    "qie4": {
+      "pinyin": "qiè",
+      "representative": "怯",
+      "file": "audio/qie4.mp3"
+    },
+    "qin1": {
+      "pinyin": "qīn",
+      "representative": "钦",
+      "file": "audio/qin1.mp3"
+    },
+    "qin2": {
+      "pinyin": "qín",
+      "representative": "芹",
+      "file": "audio/qin2.mp3"
+    },
+    "qin3": {
+      "pinyin": "qǐn",
+      "representative": "寝",
+      "file": "audio/qin3.mp3"
+    },
+    "qin4": {
+      "pinyin": "qìn",
+      "representative": "沁",
+      "file": "audio/qin4.mp3"
+    },
+    "qing1": {
+      "pinyin": "qīng",
+      "representative": "青",
+      "file": "audio/qing1.mp3"
+    },
+    "qing2": {
+      "pinyin": "qíng",
+      "representative": "情",
+      "file": "audio/qing2.mp3"
+    },
+    "qing3": {
+      "pinyin": "qǐng",
+      "representative": "顷",
+      "file": "audio/qing3.mp3"
+    },
+    "qing4": {
+      "pinyin": "qìng",
+      "representative": "庆",
+      "file": "audio/qing4.mp3"
+    },
+    "qiong2": {
+      "pinyin": "qióng",
+      "representative": "穷",
+      "file": "audio/qiong2.mp3"
+    },
+    "qiu1": {
+      "pinyin": "qiū",
+      "representative": "丘",
+      "file": "audio/qiu1.mp3"
+    },
+    "qiu2": {
+      "pinyin": "qiú",
+      "representative": "囚",
+      "file": "audio/qiu2.mp3"
+    },
+    "qu1": {
+      "pinyin": "qū",
+      "representative": "岖",
+      "file": "audio/qu1.mp3"
+    },
+    "qu3": {
+      "pinyin": "qǔ",
+      "representative": "取",
+      "file": "audio/qu3.mp3"
+    },
+    "qu4": {
+      "pinyin": "qù",
+      "representative": "去",
+      "file": "audio/qu4.mp3"
+    },
+    "quan2": {
+      "pinyin": "quán",
+      "representative": "权",
+      "file": "audio/quan2.mp3"
+    },
+    "quan3": {
+      "pinyin": "quǎn",
+      "representative": "犬",
+      "file": "audio/quan3.mp3"
+    },
+    "quan4": {
+      "pinyin": "quàn",
+      "representative": "劝",
+      "file": "audio/quan4.mp3"
+    },
+    "que1": {
+      "pinyin": "quē",
+      "representative": "缺",
+      "file": "audio/que1.mp3"
+    },
+    "que2": {
+      "pinyin": "qué",
+      "representative": "瘸",
+      "file": "audio/que2.mp3"
+    },
+    "que4": {
+      "pinyin": "què",
+      "representative": "却",
+      "file": "audio/que4.mp3"
+    },
+    "qun2": {
+      "pinyin": "qún",
+      "representative": "裙",
+      "file": "audio/qun2.mp3"
+    },
+    "ran2": {
+      "pinyin": "rán",
+      "representative": "然",
+      "file": "audio/ran2.mp3"
+    },
+    "ran3": {
+      "pinyin": "rǎn",
+      "representative": "冉",
+      "file": "audio/ran3.mp3"
+    },
+    "rang2": {
+      "pinyin": "ráng",
+      "representative": "瓤",
+      "file": "audio/rang2.mp3"
+    },
+    "rang3": {
+      "pinyin": "rǎng",
+      "representative": "壤",
+      "file": "audio/rang3.mp3"
+    },
+    "rang4": {
+      "pinyin": "ràng",
+      "representative": "让",
+      "file": "audio/rang4.mp3"
+    },
+    "rao2": {
+      "pinyin": "ráo",
+      "representative": "饶",
+      "file": "audio/rao2.mp3"
+    },
+    "rao3": {
+      "pinyin": "rǎo",
+      "representative": "扰",
+      "file": "audio/rao3.mp3"
+    },
+    "rao4": {
+      "pinyin": "rào",
+      "representative": "绕",
+      "file": "audio/rao4.mp3"
+    },
+    "re3": {
+      "pinyin": "rě",
+      "representative": "惹",
+      "file": "audio/re3.mp3"
+    },
+    "re4": {
+      "pinyin": "rè",
+      "representative": "热",
+      "file": "audio/re4.mp3"
+    },
+    "ren2": {
+      "pinyin": "rén",
+      "representative": "人",
+      "file": "audio/ren2.mp3"
+    },
+    "ren3": {
+      "pinyin": "rěn",
+      "representative": "忍",
+      "file": "audio/ren3.mp3"
+    },
+    "ren4": {
+      "pinyin": "rèn",
+      "representative": "刃",
+      "file": "audio/ren4.mp3"
+    },
+    "reng1": {
+      "pinyin": "rēng",
+      "representative": "扔",
+      "file": "audio/reng1.mp3"
+    },
+    "reng2": {
+      "pinyin": "réng",
+      "representative": "仍",
+      "file": "audio/reng2.mp3"
+    },
+    "ri4": {
+      "pinyin": "rì",
+      "representative": "日",
+      "file": "audio/ri4.mp3"
+    },
+    "rong2": {
+      "pinyin": "róng",
+      "representative": "戎",
+      "file": "audio/rong2.mp3"
+    },
+    "rong3": {
+      "pinyin": "rǒng",
+      "representative": "冗",
+      "file": "audio/rong3.mp3"
+    },
+    "rou2": {
+      "pinyin": "róu",
+      "representative": "柔",
+      "file": "audio/rou2.mp3"
+    },
+    "rou4": {
+      "pinyin": "ròu",
+      "representative": "肉",
+      "file": "audio/rou4.mp3"
+    },
+    "ru2": {
+      "pinyin": "rú",
+      "representative": "如",
+      "file": "audio/ru2.mp3"
+    },
+    "ru3": {
+      "pinyin": "rǔ",
+      "representative": "汝",
+      "file": "audio/ru3.mp3"
+    },
+    "ru4": {
+      "pinyin": "rù",
+      "representative": "入",
+      "file": "audio/ru4.mp3"
+    },
+    "ruan3": {
+      "pinyin": "ruǎn",
+      "representative": "软",
+      "file": "audio/ruan3.mp3"
+    },
+    "rui3": {
+      "pinyin": "ruǐ",
+      "representative": "蕊",
+      "file": "audio/rui3.mp3"
+    },
+    "rui4": {
+      "pinyin": "ruì",
+      "representative": "锐",
+      "file": "audio/rui4.mp3"
+    },
+    "run4": {
+      "pinyin": "rùn",
+      "representative": "闰",
+      "file": "audio/run4.mp3"
+    },
+    "ruo4": {
+      "pinyin": "ruò",
+      "representative": "弱",
+      "file": "audio/ruo4.mp3"
+    },
+    "sa4": {
+      "pinyin": "sà",
+      "representative": "萨",
+      "file": "audio/sa4.mp3"
+    },
+    "sai1": {
+      "pinyin": "sāi",
+      "representative": "腮",
+      "file": "audio/sai1.mp3"
+    },
+    "sai4": {
+      "pinyin": "sài",
+      "representative": "赛",
+      "file": "audio/sai4.mp3"
+    },
+    "san1": {
+      "pinyin": "sān",
+      "representative": "三",
+      "file": "audio/san1.mp3"
+    },
+    "san3": {
+      "pinyin": "sǎn",
+      "representative": "伞",
+      "file": "audio/san3.mp3"
+    },
+    "sang1": {
+      "pinyin": "sāng",
+      "representative": "桑",
+      "file": "audio/sang1.mp3"
+    },
+    "sang3": {
+      "pinyin": "sǎng",
+      "representative": "嗓",
+      "file": "audio/sang3.mp3"
+    },
+    "sao1": {
+      "pinyin": "sāo",
+      "representative": "搔",
+      "file": "audio/sao1.mp3"
+    },
+    "sao3": {
+      "pinyin": "sǎo",
+      "representative": "嫂",
+      "file": "audio/sao3.mp3"
+    },
+    "sao4": {
+      "pinyin": "sào",
+      "representative": "臊",
+      "file": "audio/sao4.mp3"
+    },
+    "se4": {
+      "pinyin": "sè",
+      "representative": "涩",
+      "file": "audio/se4.mp3"
+    },
+    "sen1": {
+      "pinyin": "sēn",
+      "representative": "森",
+      "file": "audio/sen1.mp3"
+    },
+    "seng1": {
+      "pinyin": "sēng",
+      "representative": "僧",
+      "file": "audio/seng1.mp3"
+    },
+    "sha1": {
+      "pinyin": "shā",
+      "representative": "杀",
+      "file": "audio/sha1.mp3"
+    },
+    "sha2": {
+      "pinyin": "shá",
+      "representative": "啥",
+      "file": "audio/sha2.mp3"
+    },
+    "sha3": {
+      "pinyin": "shǎ",
+      "representative": "傻",
+      "file": "audio/sha3.mp3"
+    },
+    "sha4": {
+      "pinyin": "shà",
+      "representative": "霎",
+      "file": "audio/sha4.mp3"
+    },
+    "shai": {
+      "pinyin": "shai",
+      "representative": "晒",
+      "file": "audio/shai.mp3"
+    },
+    "shai1": {
+      "pinyin": "shāi",
+      "representative": "筛",
+      "file": "audio/shai1.mp3"
+    },
+    "shan1": {
+      "pinyin": "shān",
+      "representative": "山",
+      "file": "audio/shan1.mp3"
+    },
+    "shan3": {
+      "pinyin": "shǎn",
+      "representative": "闪",
+      "file": "audio/shan3.mp3"
+    },
+    "shan4": {
+      "pinyin": "shàn",
+      "representative": "善",
+      "file": "audio/shan4.mp3"
+    },
+    "shang1": {
+      "pinyin": "shāng",
+      "representative": "伤",
+      "file": "audio/shang1.mp3"
+    },
+    "shang3": {
+      "pinyin": "shǎng",
+      "representative": "晌",
+      "file": "audio/shang3.mp3"
+    },
+    "shang4": {
+      "pinyin": "shàng",
+      "representative": "尚",
+      "file": "audio/shang4.mp3"
+    },
+    "shao1": {
+      "pinyin": "shāo",
+      "representative": "烧",
+      "file": "audio/shao1.mp3"
+    },
+    "shao2": {
+      "pinyin": "sháo",
+      "representative": "勺",
+      "file": "audio/shao2.mp3"
+    },
+    "shao3": {
+      "pinyin": "shǎo",
+      "representative": "少",
+      "file": "audio/shao3.mp3"
+    },
+    "shao4": {
+      "pinyin": "shào",
+      "representative": "哨",
+      "file": "audio/shao4.mp3"
+    },
+    "she1": {
+      "pinyin": "shē",
+      "representative": "奢",
+      "file": "audio/she1.mp3"
+    },
+    "she2": {
+      "pinyin": "shé",
+      "representative": "舌",
+      "file": "audio/she2.mp3"
+    },
+    "she4": {
+      "pinyin": "shè",
+      "representative": "设",
+      "file": "audio/she4.mp3"
+    },
+    "shen1": {
+      "pinyin": "shēn",
+      "representative": "申",
+      "file": "audio/shen1.mp3"
+    },
+    "shen2": {
+      "pinyin": "shén",
+      "representative": "神",
+      "file": "audio/shen2.mp3"
+    },
+    "shen3": {
+      "pinyin": "shěn",
+      "representative": "审",
+      "file": "audio/shen3.mp3"
+    },
+    "shen4": {
+      "pinyin": "shèn",
+      "representative": "肾",
+      "file": "audio/shen4.mp3"
+    },
+    "sheng1": {
+      "pinyin": "shēng",
+      "representative": "升",
+      "file": "audio/sheng1.mp3"
+    },
+    "sheng2": {
+      "pinyin": "shéng",
+      "representative": "绳",
+      "file": "audio/sheng2.mp3"
+    },
+    "sheng4": {
+      "pinyin": "shèng",
+      "representative": "圣",
+      "file": "audio/sheng4.mp3"
+    },
+    "shi1": {
+      "pinyin": "shī",
+      "representative": "尸",
+      "file": "audio/shi1.mp3"
+    },
+    "shi2": {
+      "pinyin": "shí",
+      "representative": "十",
+      "file": "audio/shi2.mp3"
+    },
+    "shi3": {
+      "pinyin": "shǐ",
+      "representative": "史",
+      "file": "audio/shi3.mp3"
+    },
+    "shi4": {
+      "pinyin": "shì",
+      "representative": "士",
+      "file": "audio/shi4.mp3"
+    },
+    "shou1": {
+      "pinyin": "shōu",
+      "representative": "收",
+      "file": "audio/shou1.mp3"
+    },
+    "shou3": {
+      "pinyin": "shǒu",
+      "representative": "手",
+      "file": "audio/shou3.mp3"
+    },
+    "shou4": {
+      "pinyin": "shòu",
+      "representative": "寿",
+      "file": "audio/shou4.mp3"
+    },
+    "shu1": {
+      "pinyin": "shū",
+      "representative": "书",
+      "file": "audio/shu1.mp3"
+    },
+    "shu2": {
+      "pinyin": "shú",
+      "representative": "赎",
+      "file": "audio/shu2.mp3"
+    },
+    "shu3": {
+      "pinyin": "shǔ",
+      "representative": "暑",
+      "file": "audio/shu3.mp3"
+    },
+    "shu4": {
+      "pinyin": "shù",
+      "representative": "束",
+      "file": "audio/shu4.mp3"
+    },
+    "shua3": {
+      "pinyin": "shuǎ",
+      "representative": "耍",
+      "file": "audio/shua3.mp3"
+    },
+    "shuai1": {
+      "pinyin": "shuāi",
+      "representative": "衰",
+      "file": "audio/shuai1.mp3"
+    },
+    "shuai3": {
+      "pinyin": "shuǎi",
+      "representative": "甩",
+      "file": "audio/shuai3.mp3"
+    },
+    "shuai4": {
+      "pinyin": "shuài",
+      "representative": "帅",
+      "file": "audio/shuai4.mp3"
+    },
+    "shuan1": {
+      "pinyin": "shuān",
+      "representative": "拴",
+      "file": "audio/shuan1.mp3"
+    },
+    "shuan4": {
+      "pinyin": "shuàn",
+      "representative": "涮",
+      "file": "audio/shuan4.mp3"
+    },
+    "shuang1": {
+      "pinyin": "shuāng",
+      "representative": "双",
+      "file": "audio/shuang1.mp3"
+    },
+    "shuang3": {
+      "pinyin": "shuǎng",
+      "representative": "爽",
+      "file": "audio/shuang3.mp3"
+    },
+    "shui2": {
+      "pinyin": "shuí",
+      "representative": "谁",
+      "file": "audio/shui2.mp3"
+    },
+    "shui3": {
+      "pinyin": "shuǐ",
+      "representative": "水",
+      "file": "audio/shui3.mp3"
+    },
+    "shui4": {
+      "pinyin": "shuì",
+      "representative": "税",
+      "file": "audio/shui4.mp3"
+    },
+    "shun3": {
+      "pinyin": "shǔn",
+      "representative": "吮",
+      "file": "audio/shun3.mp3"
+    },
+    "shun4": {
+      "pinyin": "shùn",
+      "representative": "顺",
+      "file": "audio/shun4.mp3"
+    },
+    "shuo1": {
+      "pinyin": "shuō",
+      "representative": "说",
+      "file": "audio/shuo1.mp3"
+    },
+    "shuo4": {
+      "pinyin": "shuò",
+      "representative": "烁",
+      "file": "audio/shuo4.mp3"
+    },
+    "si1": {
+      "pinyin": "sī",
+      "representative": "司",
+      "file": "audio/si1.mp3"
+    },
+    "si3": {
+      "pinyin": "sǐ",
+      "representative": "死",
+      "file": "audio/si3.mp3"
+    },
+    "si4": {
+      "pinyin": "sì",
+      "representative": "巳",
+      "file": "audio/si4.mp3"
+    },
+    "song1": {
+      "pinyin": "sōng",
+      "representative": "松",
+      "file": "audio/song1.mp3"
+    },
+    "song3": {
+      "pinyin": "sǒng",
+      "representative": "耸",
+      "file": "audio/song3.mp3"
+    },
+    "song4": {
+      "pinyin": "sòng",
+      "representative": "讼",
+      "file": "audio/song4.mp3"
+    },
+    "sou1": {
+      "pinyin": "sōu",
+      "representative": "搜",
+      "file": "audio/sou1.mp3"
+    },
+    "sou4": {
+      "pinyin": "sòu",
+      "representative": "嗽",
+      "file": "audio/sou4.mp3"
+    },
+    "su1": {
+      "pinyin": "sū",
+      "representative": "酥",
+      "file": "audio/su1.mp3"
+    },
+    "su2": {
+      "pinyin": "sú",
+      "representative": "俗",
+      "file": "audio/su2.mp3"
+    },
+    "su4": {
+      "pinyin": "sù",
+      "representative": "诉",
+      "file": "audio/su4.mp3"
+    },
+    "suan1": {
+      "pinyin": "suān",
+      "representative": "酸",
+      "file": "audio/suan1.mp3"
+    },
+    "suan4": {
+      "pinyin": "suàn",
+      "representative": "蒜",
+      "file": "audio/suan4.mp3"
+    },
+    "sui1": {
+      "pinyin": "suī",
+      "representative": "虽",
+      "file": "audio/sui1.mp3"
+    },
+    "sui2": {
+      "pinyin": "suí",
+      "representative": "随",
+      "file": "audio/sui2.mp3"
+    },
+    "sui3": {
+      "pinyin": "suǐ",
+      "representative": "髓",
+      "file": "audio/sui3.mp3"
+    },
+    "sui4": {
+      "pinyin": "suì",
+      "representative": "岁",
+      "file": "audio/sui4.mp3"
+    },
+    "sun3": {
+      "pinyin": "sǔn",
+      "representative": "损",
+      "file": "audio/sun3.mp3"
+    },
+    "suo1": {
+      "pinyin": "suō",
+      "representative": "唆",
+      "file": "audio/suo1.mp3"
+    },
+    "suo3": {
+      "pinyin": "suǒ",
+      "representative": "所",
+      "file": "audio/suo3.mp3"
+    },
+    "ta1": {
+      "pinyin": "tā",
+      "representative": "他",
+      "file": "audio/ta1.mp3"
+    },
+    "ta3": {
+      "pinyin": "tǎ",
+      "representative": "塔",
+      "file": "audio/ta3.mp3"
+    },
+    "ta4": {
+      "pinyin": "tà",
+      "representative": "蹋",
+      "file": "audio/ta4.mp3"
+    },
+    "tai1": {
+      "pinyin": "tāi",
+      "representative": "胎",
+      "file": "audio/tai1.mp3"
+    },
+    "tai2": {
+      "pinyin": "tái",
+      "representative": "抬",
+      "file": "audio/tai2.mp3"
+    },
+    "tai4": {
+      "pinyin": "tài",
+      "representative": "太",
+      "file": "audio/tai4.mp3"
+    },
+    "tan1": {
+      "pinyin": "tān",
+      "representative": "贪",
+      "file": "audio/tan1.mp3"
+    },
+    "tan2": {
+      "pinyin": "tán",
+      "representative": "坛",
+      "file": "audio/tan2.mp3"
+    },
+    "tan3": {
+      "pinyin": "tǎn",
+      "representative": "坦",
+      "file": "audio/tan3.mp3"
+    },
+    "tan4": {
+      "pinyin": "tàn",
+      "representative": "叹",
+      "file": "audio/tan4.mp3"
+    },
+    "tang2": {
+      "pinyin": "táng",
+      "representative": "唐",
+      "file": "audio/tang2.mp3"
+    },
+    "tang3": {
+      "pinyin": "tǎng",
+      "representative": "躺",
+      "file": "audio/tang3.mp3"
+    },
+    "tang4": {
+      "pinyin": "tàng",
+      "representative": "烫",
+      "file": "audio/tang4.mp3"
+    },
+    "tao1": {
+      "pinyin": "tāo",
+      "representative": "涛",
+      "file": "audio/tao1.mp3"
+    },
+    "tao2": {
+      "pinyin": "táo",
+      "representative": "逃",
+      "file": "audio/tao2.mp3"
+    },
+    "tao3": {
+      "pinyin": "tǎo",
+      "representative": "讨",
+      "file": "audio/tao3.mp3"
+    },
+    "tao4": {
+      "pinyin": "tào",
+      "representative": "套",
+      "file": "audio/tao4.mp3"
+    },
+    "te4": {
+      "pinyin": "tè",
+      "representative": "特",
+      "file": "audio/te4.mp3"
+    },
+    "teng2": {
+      "pinyin": "téng",
+      "representative": "疼",
+      "file": "audio/teng2.mp3"
+    },
+    "ti1": {
+      "pinyin": "tī",
+      "representative": "剔",
+      "file": "audio/ti1.mp3"
+    },
+    "ti2": {
+      "pinyin": "tí",
+      "representative": "啼",
+      "file": "audio/ti2.mp3"
+    },
+    "ti4": {
+      "pinyin": "tì",
+      "representative": "屉",
+      "file": "audio/ti4.mp3"
+    },
+    "tian1": {
+      "pinyin": "tiān",
+      "representative": "天",
+      "file": "audio/tian1.mp3"
+    },
+    "tian2": {
+      "pinyin": "tián",
+      "representative": "田",
+      "file": "audio/tian2.mp3"
+    },
+    "tian3": {
+      "pinyin": "tiǎn",
+      "representative": "舔",
+      "file": "audio/tian3.mp3"
+    },
+    "tiao2": {
+      "pinyin": "tiáo",
+      "representative": "迢",
+      "file": "audio/tiao2.mp3"
+    },
+    "tie1": {
+      "pinyin": "tiē",
+      "representative": "贴",
+      "file": "audio/tie1.mp3"
+    },
+    "tie3": {
+      "pinyin": "tiě",
+      "representative": "铁",
+      "file": "audio/tie3.mp3"
+    },
+    "ting1": {
+      "pinyin": "tīng",
+      "representative": "厅",
+      "file": "audio/ting1.mp3"
+    },
+    "ting2": {
+      "pinyin": "tíng",
+      "representative": "廷",
+      "file": "audio/ting2.mp3"
+    },
+    "ting3": {
+      "pinyin": "tǐng",
+      "representative": "挺",
+      "file": "audio/ting3.mp3"
+    },
+    "tong2": {
+      "pinyin": "tóng",
+      "representative": "彤",
+      "file": "audio/tong2.mp3"
+    },
+    "tong3": {
+      "pinyin": "tǒng",
+      "representative": "统",
+      "file": "audio/tong3.mp3"
+    },
+    "tong4": {
+      "pinyin": "tòng",
+      "representative": "痛",
+      "file": "audio/tong4.mp3"
+    },
+    "tou1": {
+      "pinyin": "tōu",
+      "representative": "偷",
+      "file": "audio/tou1.mp3"
+    },
+    "tou2": {
+      "pinyin": "tóu",
+      "representative": "投",
+      "file": "audio/tou2.mp3"
+    },
+    "tou4": {
+      "pinyin": "tòu",
+      "representative": "透",
+      "file": "audio/tou4.mp3"
+    },
+    "tu1": {
+      "pinyin": "tū",
+      "representative": "凸",
+      "file": "audio/tu1.mp3"
+    },
+    "tu2": {
+      "pinyin": "tú",
+      "representative": "图",
+      "file": "audio/tu2.mp3"
+    },
+    "tu3": {
+      "pinyin": "tǔ",
+      "representative": "土",
+      "file": "audio/tu3.mp3"
+    },
+    "tu4": {
+      "pinyin": "tù",
+      "representative": "兔",
+      "file": "audio/tu4.mp3"
+    },
+    "tuan2": {
+      "pinyin": "tuán",
+      "representative": "团",
+      "file": "audio/tuan2.mp3"
+    },
+    "tui1": {
+      "pinyin": "tuī",
+      "representative": "推",
+      "file": "audio/tui1.mp3"
+    },
+    "tui2": {
+      "pinyin": "tuí",
+      "representative": "颓",
+      "file": "audio/tui2.mp3"
+    },
+    "tui3": {
+      "pinyin": "tuǐ",
+      "representative": "腿",
+      "file": "audio/tui3.mp3"
+    },
+    "tui4": {
+      "pinyin": "tuì",
+      "representative": "退",
+      "file": "audio/tui4.mp3"
+    },
+    "tun1": {
+      "pinyin": "tūn",
+      "representative": "吞",
+      "file": "audio/tun1.mp3"
+    },
+    "tun2": {
+      "pinyin": "tún",
+      "representative": "豚",
+      "file": "audio/tun2.mp3"
+    },
+    "tuo1": {
+      "pinyin": "tuō",
+      "representative": "托",
+      "file": "audio/tuo1.mp3"
+    },
+    "tuo2": {
+      "pinyin": "tuó",
+      "representative": "驮",
+      "file": "audio/tuo2.mp3"
+    },
+    "tuo3": {
+      "pinyin": "tuǒ",
+      "representative": "妥",
+      "file": "audio/tuo3.mp3"
+    },
+    "tuo4": {
+      "pinyin": "tuò",
+      "representative": "唾",
+      "file": "audio/tuo4.mp3"
+    },
+    "wa1": {
+      "pinyin": "wā",
+      "representative": "挖",
+      "file": "audio/wa1.mp3"
+    },
+    "wa2": {
+      "pinyin": "wá",
+      "representative": "娃",
+      "file": "audio/wa2.mp3"
+    },
+    "wa4": {
+      "pinyin": "wà",
+      "representative": "袜",
+      "file": "audio/wa4.mp3"
+    },
+    "wai1": {
+      "pinyin": "wāi",
+      "representative": "歪",
+      "file": "audio/wai1.mp3"
+    },
+    "wai4": {
+      "pinyin": "wài",
+      "representative": "外",
+      "file": "audio/wai4.mp3"
+    },
+    "wan1": {
+      "pinyin": "wān",
+      "representative": "弯",
+      "file": "audio/wan1.mp3"
+    },
+    "wan2": {
+      "pinyin": "wán",
+      "representative": "丸",
+      "file": "audio/wan2.mp3"
+    },
+    "wan3": {
+      "pinyin": "wǎn",
+      "representative": "挽",
+      "file": "audio/wan3.mp3"
+    },
+    "wan4": {
+      "pinyin": "wàn",
+      "representative": "腕",
+      "file": "audio/wan4.mp3"
+    },
+    "wang1": {
+      "pinyin": "wāng",
+      "representative": "汪",
+      "file": "audio/wang1.mp3"
+    },
+    "wang3": {
+      "pinyin": "wǎng",
+      "representative": "网",
+      "file": "audio/wang3.mp3"
+    },
+    "wang4": {
+      "pinyin": "wàng",
+      "representative": "妄",
+      "file": "audio/wang4.mp3"
+    },
+    "wei1": {
+      "pinyin": "wēi",
+      "representative": "危",
+      "file": "audio/wei1.mp3"
+    },
+    "wei2": {
+      "pinyin": "wéi",
+      "representative": "围",
+      "file": "audio/wei2.mp3"
+    },
+    "wei3": {
+      "pinyin": "wěi",
+      "representative": "伟",
+      "file": "audio/wei3.mp3"
+    },
+    "wei4": {
+      "pinyin": "wèi",
+      "representative": "位",
+      "file": "audio/wei4.mp3"
+    },
+    "wen1": {
+      "pinyin": "wēn",
+      "representative": "温",
+      "file": "audio/wen1.mp3"
+    },
+    "wen2": {
+      "pinyin": "wén",
+      "representative": "文",
+      "file": "audio/wen2.mp3"
+    },
+    "wen3": {
+      "pinyin": "wěn",
+      "representative": "吻",
+      "file": "audio/wen3.mp3"
+    },
+    "wen4": {
+      "pinyin": "wèn",
+      "representative": "问",
+      "file": "audio/wen4.mp3"
+    },
+    "weng1": {
+      "pinyin": "wēng",
+      "representative": "翁",
+      "file": "audio/weng1.mp3"
+    },
+    "wo1": {
+      "pinyin": "wō",
+      "representative": "窝",
+      "file": "audio/wo1.mp3"
+    },
+    "wo3": {
+      "pinyin": "wǒ",
+      "representative": "我",
+      "file": "audio/wo3.mp3"
+    },
+    "wo4": {
+      "pinyin": "wò",
+      "representative": "沃",
+      "file": "audio/wo4.mp3"
+    },
+    "wu1": {
+      "pinyin": "wū",
+      "representative": "污",
+      "file": "audio/wu1.mp3"
+    },
+    "wu2": {
+      "pinyin": "wú",
+      "representative": "无",
+      "file": "audio/wu2.mp3"
+    },
+    "wu3": {
+      "pinyin": "wǔ",
+      "representative": "五",
+      "file": "audio/wu3.mp3"
+    },
+    "wu4": {
+      "pinyin": "wù",
+      "representative": "勿",
+      "file": "audio/wu4.mp3"
+    },
+    "xi1": {
+      "pinyin": "xī",
+      "representative": "夕",
+      "file": "audio/xi1.mp3"
+    },
+    "xi2": {
+      "pinyin": "xí",
+      "representative": "习",
+      "file": "audio/xi2.mp3"
+    },
+    "xi3": {
+      "pinyin": "xǐ",
+      "representative": "徙",
+      "file": "audio/xi3.mp3"
+    },
+    "xi4": {
+      "pinyin": "xì",
+      "representative": "细",
+      "file": "audio/xi4.mp3"
+    },
+    "xia1": {
+      "pinyin": "xiā",
+      "representative": "瞎",
+      "file": "audio/xia1.mp3"
+    },
+    "xia2": {
+      "pinyin": "xiá",
+      "representative": "匣",
+      "file": "audio/xia2.mp3"
+    },
+    "xia4": {
+      "pinyin": "xià",
+      "representative": "下",
+      "file": "audio/xia4.mp3"
+    },
+    "xian1": {
+      "pinyin": "xiān",
+      "representative": "仙",
+      "file": "audio/xian1.mp3"
+    },
+    "xian2": {
+      "pinyin": "xián",
+      "representative": "闲",
+      "file": "audio/xian2.mp3"
+    },
+    "xian3": {
+      "pinyin": "xiǎn",
+      "representative": "显",
+      "file": "audio/xian3.mp3"
+    },
+    "xian4": {
+      "pinyin": "xiàn",
+      "representative": "现",
+      "file": "audio/xian4.mp3"
+    },
+    "xiang1": {
+      "pinyin": "xiāng",
+      "representative": "香",
+      "file": "audio/xiang1.mp3"
+    },
+    "xiang2": {
+      "pinyin": "xiáng",
+      "representative": "祥",
+      "file": "audio/xiang2.mp3"
+    },
+    "xiang3": {
+      "pinyin": "xiǎng",
+      "representative": "享",
+      "file": "audio/xiang3.mp3"
+    },
+    "xiang4": {
+      "pinyin": "xiàng",
+      "representative": "像",
+      "file": "audio/xiang4.mp3"
+    },
+    "xiao1": {
+      "pinyin": "xiāo",
+      "representative": "哮",
+      "file": "audio/xiao1.mp3"
+    },
+    "xiao2": {
+      "pinyin": "xiáo",
+      "representative": "淆",
+      "file": "audio/xiao2.mp3"
+    },
+    "xiao3": {
+      "pinyin": "xiǎo",
+      "representative": "小",
+      "file": "audio/xiao3.mp3"
+    },
+    "xiao4": {
+      "pinyin": "xiào",
+      "representative": "孝",
+      "file": "audio/xiao4.mp3"
+    },
+    "xie1": {
+      "pinyin": "xiē",
+      "representative": "歇",
+      "file": "audio/xie1.mp3"
+    },
+    "xie2": {
+      "pinyin": "xié",
+      "representative": "协",
+      "file": "audio/xie2.mp3"
+    },
+    "xie3": {
+      "pinyin": "xiě",
+      "representative": "写",
+      "file": "audio/xie3.mp3"
+    },
+    "xie4": {
+      "pinyin": "xiè",
+      "representative": "泻",
+      "file": "audio/xie4.mp3"
+    },
+    "xin1": {
+      "pinyin": "xīn",
+      "representative": "心",
+      "file": "audio/xin1.mp3"
+    },
+    "xin4": {
+      "pinyin": "xìn",
+      "representative": "衅",
+      "file": "audio/xin4.mp3"
+    },
+    "xing1": {
+      "pinyin": "xīng",
+      "representative": "星",
+      "file": "audio/xing1.mp3"
+    },
+    "xing2": {
+      "pinyin": "xíng",
+      "representative": "形",
+      "file": "audio/xing2.mp3"
+    },
+    "xing3": {
+      "pinyin": "xǐng",
+      "representative": "醒",
+      "file": "audio/xing3.mp3"
+    },
+    "xing4": {
+      "pinyin": "xìng",
+      "representative": "杏",
+      "file": "audio/xing4.mp3"
+    },
+    "xiong1": {
+      "pinyin": "xiōng",
+      "representative": "凶",
+      "file": "audio/xiong1.mp3"
+    },
+    "xiong2": {
+      "pinyin": "xióng",
+      "representative": "雄",
+      "file": "audio/xiong2.mp3"
+    },
+    "xiu1": {
+      "pinyin": "xiū",
+      "representative": "修",
+      "file": "audio/xiu1.mp3"
+    },
+    "xiu3": {
+      "pinyin": "xiǔ",
+      "representative": "朽",
+      "file": "audio/xiu3.mp3"
+    },
+    "xiu4": {
+      "pinyin": "xiù",
+      "representative": "秀",
+      "file": "audio/xiu4.mp3"
+    },
+    "xu1": {
+      "pinyin": "xū",
+      "representative": "戌",
+      "file": "audio/xu1.mp3"
+    },
+    "xu2": {
+      "pinyin": "xú",
+      "representative": "徐",
+      "file": "audio/xu2.mp3"
+    },
+    "xu4": {
+      "pinyin": "xù",
+      "representative": "旭",
+      "file": "audio/xu4.mp3"
+    },
+    "xuan1": {
+      "pinyin": "xuān",
+      "representative": "轩",
+      "file": "audio/xuan1.mp3"
+    },
+    "xuan2": {
+      "pinyin": "xuán",
+      "representative": "玄",
+      "file": "audio/xuan2.mp3"
+    },
+    "xuan3": {
+      "pinyin": "xuǎn",
+      "representative": "选",
+      "file": "audio/xuan3.mp3"
+    },
+    "xuan4": {
+      "pinyin": "xuàn",
+      "representative": "炫",
+      "file": "audio/xuan4.mp3"
+    },
+    "xue1": {
+      "pinyin": "xuē",
+      "representative": "靴",
+      "file": "audio/xue1.mp3"
+    },
+    "xue2": {
+      "pinyin": "xué",
+      "representative": "穴",
+      "file": "audio/xue2.mp3"
+    },
+    "xue3": {
+      "pinyin": "xuě",
+      "representative": "雪",
+      "file": "audio/xue3.mp3"
+    },
+    "xun1": {
+      "pinyin": "xūn",
+      "representative": "勋",
+      "file": "audio/xun1.mp3"
+    },
+    "xun2": {
+      "pinyin": "xún",
+      "representative": "旬",
+      "file": "audio/xun2.mp3"
+    },
+    "xun4": {
+      "pinyin": "xùn",
+      "representative": "训",
+      "file": "audio/xun4.mp3"
+    },
+    "ya1": {
+      "pinyin": "yā",
+      "representative": "丫",
+      "file": "audio/ya1.mp3"
+    },
+    "ya2": {
+      "pinyin": "yá",
+      "representative": "牙",
+      "file": "audio/ya2.mp3"
+    },
+    "ya3": {
+      "pinyin": "yǎ",
+      "representative": "雅",
+      "file": "audio/ya3.mp3"
+    },
+    "ya4": {
+      "pinyin": "yà",
+      "representative": "亚",
+      "file": "audio/ya4.mp3"
+    },
+    "yan1": {
+      "pinyin": "yān",
+      "representative": "烟",
+      "file": "audio/yan1.mp3"
+    },
+    "yan2": {
+      "pinyin": "yán",
+      "representative": "延",
+      "file": "audio/yan2.mp3"
+    },
+    "yan3": {
+      "pinyin": "yǎn",
+      "representative": "衍",
+      "file": "audio/yan3.mp3"
+    },
+    "yan4": {
+      "pinyin": "yàn",
+      "representative": "厌",
+      "file": "audio/yan4.mp3"
+    },
+    "yang1": {
+      "pinyin": "yāng",
+      "representative": "央",
+      "file": "audio/yang1.mp3"
+    },
+    "yang2": {
+      "pinyin": "yáng",
+      "representative": "扬",
+      "file": "audio/yang2.mp3"
+    },
+    "yang3": {
+      "pinyin": "yǎng",
+      "representative": "养",
+      "file": "audio/yang3.mp3"
+    },
+    "yang4": {
+      "pinyin": "yàng",
+      "representative": "样",
+      "file": "audio/yang4.mp3"
+    },
+    "yao1": {
+      "pinyin": "yāo",
+      "representative": "夭",
+      "file": "audio/yao1.mp3"
+    },
+    "yao2": {
+      "pinyin": "yáo",
+      "representative": "尧",
+      "file": "audio/yao2.mp3"
+    },
+    "yao3": {
+      "pinyin": "yǎo",
+      "representative": "咬",
+      "file": "audio/yao3.mp3"
+    },
+    "yao4": {
+      "pinyin": "yào",
+      "representative": "药",
+      "file": "audio/yao4.mp3"
+    },
+    "ye1": {
+      "pinyin": "yē",
+      "representative": "椰",
+      "file": "audio/ye1.mp3"
+    },
+    "ye2": {
+      "pinyin": "yé",
+      "representative": "爷",
+      "file": "audio/ye2.mp3"
+    },
+    "ye3": {
+      "pinyin": "yě",
+      "representative": "也",
+      "file": "audio/ye3.mp3"
+    },
+    "ye4": {
+      "pinyin": "yè",
+      "representative": "业",
+      "file": "audio/ye4.mp3"
+    },
+    "yi1": {
+      "pinyin": "yī",
+      "representative": "衣",
+      "file": "audio/yi1.mp3"
+    },
+    "yi2": {
+      "pinyin": "yí",
+      "representative": "姨",
+      "file": "audio/yi2.mp3"
+    },
+    "yi3": {
+      "pinyin": "yǐ",
+      "representative": "乙",
+      "file": "audio/yi3.mp3"
+    },
+    "yi4": {
+      "pinyin": "yì",
+      "representative": "意",
+      "file": "audio/yi4.mp3"
+    },
+    "yin1": {
+      "pinyin": "yīn",
+      "representative": "因",
+      "file": "audio/yin1.mp3"
+    },
+    "yin2": {
+      "pinyin": "yín",
+      "representative": "吟",
+      "file": "audio/yin2.mp3"
+    },
+    "yin3": {
+      "pinyin": "yǐn",
+      "representative": "引",
+      "file": "audio/yin3.mp3"
+    },
+    "yin4": {
+      "pinyin": "yìn",
+      "representative": "印",
+      "file": "audio/yin4.mp3"
+    },
+    "ying1": {
+      "pinyin": "yīng",
+      "representative": "英",
+      "file": "audio/ying1.mp3"
+    },
+    "ying2": {
+      "pinyin": "yíng",
+      "representative": "迎",
+      "file": "audio/ying2.mp3"
+    },
+    "ying3": {
+      "pinyin": "yǐng",
+      "representative": "颖",
+      "file": "audio/ying3.mp3"
+    },
+    "ying4": {
+      "pinyin": "yìng",
+      "representative": "映",
+      "file": "audio/ying4.mp3"
+    },
+    "yong1": {
+      "pinyin": "yōng",
+      "representative": "拥",
+      "file": "audio/yong1.mp3"
+    },
+    "yong3": {
+      "pinyin": "yǒng",
+      "representative": "永",
+      "file": "audio/yong3.mp3"
+    },
+    "yong4": {
+      "pinyin": "yòng",
+      "representative": "用",
+      "file": "audio/yong4.mp3"
+    },
+    "you1": {
+      "pinyin": "yōu",
+      "representative": "优",
+      "file": "audio/you1.mp3"
+    },
+    "you2": {
+      "pinyin": "yóu",
+      "representative": "尤",
+      "file": "audio/you2.mp3"
+    },
+    "you3": {
+      "pinyin": "yǒu",
+      "representative": "友",
+      "file": "audio/you3.mp3"
+    },
+    "you4": {
+      "pinyin": "yòu",
+      "representative": "又",
+      "file": "audio/you4.mp3"
+    },
+    "yu1": {
+      "pinyin": "yū",
+      "representative": "迂",
+      "file": "audio/yu1.mp3"
+    },
+    "yu2": {
+      "pinyin": "yú",
+      "representative": "于",
+      "file": "audio/yu2.mp3"
+    },
+    "yu3": {
+      "pinyin": "yǔ",
+      "representative": "屿",
+      "file": "audio/yu3.mp3"
+    },
+    "yu4": {
+      "pinyin": "yù",
+      "representative": "玉",
+      "file": "audio/yu4.mp3"
+    },
+    "yuan1": {
+      "pinyin": "yuān",
+      "representative": "鸳",
+      "file": "audio/yuan1.mp3"
+    },
+    "yuan2": {
+      "pinyin": "yuán",
+      "representative": "元",
+      "file": "audio/yuan2.mp3"
+    },
+    "yuan4": {
+      "pinyin": "yuàn",
+      "representative": "苑",
+      "file": "audio/yuan4.mp3"
+    },
+    "yue1": {
+      "pinyin": "yuē",
+      "representative": "曰",
+      "file": "audio/yue1.mp3"
+    },
+    "yue4": {
+      "pinyin": "yuè",
+      "representative": "月",
+      "file": "audio/yue4.mp3"
+    },
+    "yun2": {
+      "pinyin": "yún",
+      "representative": "云",
+      "file": "audio/yun2.mp3"
+    },
+    "yun3": {
+      "pinyin": "yǔn",
+      "representative": "允",
+      "file": "audio/yun3.mp3"
+    },
+    "yun4": {
+      "pinyin": "yùn",
+      "representative": "孕",
+      "file": "audio/yun4.mp3"
+    },
+    "za2": {
+      "pinyin": "zá",
+      "representative": "杂",
+      "file": "audio/za2.mp3"
+    },
+    "zai1": {
+      "pinyin": "zāi",
+      "representative": "灾",
+      "file": "audio/zai1.mp3"
+    },
+    "zai3": {
+      "pinyin": "zǎi",
+      "representative": "宰",
+      "file": "audio/zai3.mp3"
+    },
+    "zai4": {
+      "pinyin": "zài",
+      "representative": "再",
+      "file": "audio/zai4.mp3"
+    },
+    "zan4": {
+      "pinyin": "zàn",
+      "representative": "暂",
+      "file": "audio/zan4.mp3"
+    },
+    "zang1": {
+      "pinyin": "zāng",
+      "representative": "赃",
+      "file": "audio/zang1.mp3"
+    },
+    "zang4": {
+      "pinyin": "zàng",
+      "representative": "葬",
+      "file": "audio/zang4.mp3"
+    },
+    "zao1": {
+      "pinyin": "zāo",
+      "representative": "遭",
+      "file": "audio/zao1.mp3"
+    },
+    "zao2": {
+      "pinyin": "záo",
+      "representative": "凿",
+      "file": "audio/zao2.mp3"
+    },
+    "zao3": {
+      "pinyin": "zǎo",
+      "representative": "早",
+      "file": "audio/zao3.mp3"
+    },
+    "zao4": {
+      "pinyin": "zào",
+      "representative": "皂",
+      "file": "audio/zao4.mp3"
+    },
+    "ze2": {
+      "pinyin": "zé",
+      "representative": "则",
+      "file": "audio/ze2.mp3"
+    },
+    "zei2": {
+      "pinyin": "zéi",
+      "representative": "贼",
+      "file": "audio/zei2.mp3"
+    },
+    "zen3": {
+      "pinyin": "zěn",
+      "representative": "怎",
+      "file": "audio/zen3.mp3"
+    },
+    "zeng1": {
+      "pinyin": "zēng",
+      "representative": "增",
+      "file": "audio/zeng1.mp3"
+    },
+    "zeng4": {
+      "pinyin": "zèng",
+      "representative": "赠",
+      "file": "audio/zeng4.mp3"
+    },
+    "zha1": {
+      "pinyin": "zhā",
+      "representative": "渣",
+      "file": "audio/zha1.mp3"
+    },
+    "zha2": {
+      "pinyin": "zhá",
+      "representative": "闸",
+      "file": "audio/zha2.mp3"
+    },
+    "zha3": {
+      "pinyin": "zhǎ",
+      "representative": "眨",
+      "file": "audio/zha3.mp3"
+    },
+    "zha4": {
+      "pinyin": "zhà",
+      "representative": "乍",
+      "file": "audio/zha4.mp3"
+    },
+    "zhai": {
+      "pinyin": "zhai",
+      "representative": "债",
+      "file": "audio/zhai.mp3"
+    },
+    "zhai1": {
+      "pinyin": "zhāi",
+      "representative": "斋",
+      "file": "audio/zhai1.mp3"
+    },
+    "zhai2": {
+      "pinyin": "zhái",
+      "representative": "宅",
+      "file": "audio/zhai2.mp3"
+    },
+    "zhai3": {
+      "pinyin": "zhǎi",
+      "representative": "窄",
+      "file": "audio/zhai3.mp3"
+    },
+    "zhan1": {
+      "pinyin": "zhān",
+      "representative": "沾",
+      "file": "audio/zhan1.mp3"
+    },
+    "zhan3": {
+      "pinyin": "zhǎn",
+      "representative": "斩",
+      "file": "audio/zhan3.mp3"
+    },
+    "zhan4": {
+      "pinyin": "zhàn",
+      "representative": "栈",
+      "file": "audio/zhan4.mp3"
+    },
+    "zhang1": {
+      "pinyin": "zhāng",
+      "representative": "张",
+      "file": "audio/zhang1.mp3"
+    },
+    "zhang3": {
+      "pinyin": "zhǎng",
+      "representative": "掌",
+      "file": "audio/zhang3.mp3"
+    },
+    "zhang4": {
+      "pinyin": "zhàng",
+      "representative": "丈",
+      "file": "audio/zhang4.mp3"
+    },
+    "zhao1": {
+      "pinyin": "zhāo",
+      "representative": "招",
+      "file": "audio/zhao1.mp3"
+    },
+    "zhao3": {
+      "pinyin": "zhǎo",
+      "representative": "找",
+      "file": "audio/zhao3.mp3"
+    },
+    "zhao4": {
+      "pinyin": "zhào",
+      "representative": "兆",
+      "file": "audio/zhao4.mp3"
+    },
+    "zhe1": {
+      "pinyin": "zhē",
+      "representative": "遮",
+      "file": "audio/zhe1.mp3"
+    },
+    "zhe2": {
+      "pinyin": "zhé",
+      "representative": "哲",
+      "file": "audio/zhe2.mp3"
+    },
+    "zhe3": {
+      "pinyin": "zhě",
+      "representative": "者",
+      "file": "audio/zhe3.mp3"
+    },
+    "zhe4": {
+      "pinyin": "zhè",
+      "representative": "浙",
+      "file": "audio/zhe4.mp3"
+    },
+    "zhen1": {
+      "pinyin": "zhēn",
+      "representative": "贞",
+      "file": "audio/zhen1.mp3"
+    },
+    "zhen3": {
+      "pinyin": "zhěn",
+      "representative": "诊",
+      "file": "audio/zhen3.mp3"
+    },
+    "zhen4": {
+      "pinyin": "zhèn",
+      "representative": "阵",
+      "file": "audio/zhen4.mp3"
+    },
+    "zheng1": {
+      "pinyin": "zhēng",
+      "representative": "争",
+      "file": "audio/zheng1.mp3"
+    },
+    "zheng3": {
+      "pinyin": "zhěng",
+      "representative": "拯",
+      "file": "audio/zheng3.mp3"
+    },
+    "zheng4": {
+      "pinyin": "zhèng",
+      "representative": "证",
+      "file": "audio/zheng4.mp3"
+    },
+    "zhi1": {
+      "pinyin": "zhī",
+      "representative": "知",
+      "file": "audio/zhi1.mp3"
+    },
+    "zhi2": {
+      "pinyin": "zhí",
+      "representative": "执",
+      "file": "audio/zhi2.mp3"
+    },
+    "zhi3": {
+      "pinyin": "zhǐ",
+      "representative": "指",
+      "file": "audio/zhi3.mp3"
+    },
+    "zhi4": {
+      "pinyin": "zhì",
+      "representative": "至",
+      "file": "audio/zhi4.mp3"
+    },
+    "zhong1": {
+      "pinyin": "zhōng",
+      "representative": "钟",
+      "file": "audio/zhong1.mp3"
+    },
+    "zhong3": {
+      "pinyin": "zhǒng",
+      "representative": "肿",
+      "file": "audio/zhong3.mp3"
+    },
+    "zhong4": {
+      "pinyin": "zhòng",
+      "representative": "众",
+      "file": "audio/zhong4.mp3"
+    },
+    "zhou1": {
+      "pinyin": "zhōu",
+      "representative": "舟",
+      "file": "audio/zhou1.mp3"
+    },
+    "zhou3": {
+      "pinyin": "zhǒu",
+      "representative": "肘",
+      "file": "audio/zhou3.mp3"
+    },
+    "zhou4": {
+      "pinyin": "zhòu",
+      "representative": "咒",
+      "file": "audio/zhou4.mp3"
+    },
+    "zhu1": {
+      "pinyin": "zhū",
+      "representative": "珠",
+      "file": "audio/zhu1.mp3"
+    },
+    "zhu2": {
+      "pinyin": "zhú",
+      "representative": "竹",
+      "file": "audio/zhu2.mp3"
+    },
+    "zhu3": {
+      "pinyin": "zhǔ",
+      "representative": "主",
+      "file": "audio/zhu3.mp3"
+    },
+    "zhu4": {
+      "pinyin": "zhù",
+      "representative": "住",
+      "file": "audio/zhu4.mp3"
+    },
+    "zhua1": {
+      "pinyin": "zhuā",
+      "representative": "抓",
+      "file": "audio/zhua1.mp3"
+    },
+    "zhuan1": {
+      "pinyin": "zhuān",
+      "representative": "专",
+      "file": "audio/zhuan1.mp3"
+    },
+    "zhuan4": {
+      "pinyin": "zhuàn",
+      "representative": "撰",
+      "file": "audio/zhuan4.mp3"
+    },
+    "zhuang1": {
+      "pinyin": "zhuāng",
+      "representative": "妆",
+      "file": "audio/zhuang1.mp3"
+    },
+    "zhuang4": {
+      "pinyin": "zhuàng",
+      "representative": "壮",
+      "file": "audio/zhuang4.mp3"
+    },
+    "zhui1": {
+      "pinyin": "zhuī",
+      "representative": "锥",
+      "file": "audio/zhui1.mp3"
+    },
+    "zhui4": {
+      "pinyin": "zhuì",
+      "representative": "坠",
+      "file": "audio/zhui4.mp3"
+    },
+    "zhun1": {
+      "pinyin": "zhūn",
+      "representative": "谆",
+      "file": "audio/zhun1.mp3"
+    },
+    "zhun3": {
+      "pinyin": "zhǔn",
+      "representative": "准",
+      "file": "audio/zhun3.mp3"
+    },
+    "zhuo1": {
+      "pinyin": "zhuō",
+      "representative": "拙",
+      "file": "audio/zhuo1.mp3"
+    },
+    "zhuo2": {
+      "pinyin": "zhuó",
+      "representative": "灼",
+      "file": "audio/zhuo2.mp3"
+    },
+    "zi1": {
+      "pinyin": "zī",
+      "representative": "咨",
+      "file": "audio/zi1.mp3"
+    },
+    "zi3": {
+      "pinyin": "zǐ",
+      "representative": "子",
+      "file": "audio/zi3.mp3"
+    },
+    "zi4": {
+      "pinyin": "zì",
+      "representative": "自",
+      "file": "audio/zi4.mp3"
+    },
+    "zong1": {
+      "pinyin": "zōng",
+      "representative": "宗",
+      "file": "audio/zong1.mp3"
+    },
+    "zong3": {
+      "pinyin": "zǒng",
+      "representative": "总",
+      "file": "audio/zong3.mp3"
+    },
+    "zou3": {
+      "pinyin": "zǒu",
+      "representative": "走",
+      "file": "audio/zou3.mp3"
+    },
+    "zou4": {
+      "pinyin": "zòu",
+      "representative": "奏",
+      "file": "audio/zou4.mp3"
+    },
+    "zu1": {
+      "pinyin": "zū",
+      "representative": "租",
+      "file": "audio/zu1.mp3"
+    },
+    "zu2": {
+      "pinyin": "zú",
+      "representative": "足",
+      "file": "audio/zu2.mp3"
+    },
+    "zu3": {
+      "pinyin": "zǔ",
+      "representative": "阻",
+      "file": "audio/zu3.mp3"
+    },
+    "zuan4": {
+      "pinyin": "zuàn",
+      "representative": "赚",
+      "file": "audio/zuan4.mp3"
+    },
+    "zui3": {
+      "pinyin": "zuǐ",
+      "representative": "嘴",
+      "file": "audio/zui3.mp3"
+    },
+    "zui4": {
+      "pinyin": "zuì",
+      "representative": "最",
+      "file": "audio/zui4.mp3"
+    },
+    "zun1": {
+      "pinyin": "zūn",
+      "representative": "尊",
+      "file": "audio/zun1.mp3"
+    },
+    "zuo2": {
+      "pinyin": "zuó",
+      "representative": "昨",
+      "file": "audio/zuo2.mp3"
+    },
+    "zuo3": {
+      "pinyin": "zuǒ",
+      "representative": "左",
+      "file": "audio/zuo3.mp3"
+    },
+    "zuo4": {
+      "pinyin": "zuò",
+      "representative": "坐",
+      "file": "audio/zuo4.mp3"
+    }
+  },
+  "skippedRareSyllables": [
+    "a1",
+    "bei3",
+    "ben1",
+    "bie2",
+    "bo4",
+    "cang2",
+    "chai1",
+    "chan4",
+    "chou4",
+    "chuai3",
+    "chuang4",
+    "chuo4",
+    "da3",
+    "dang1",
+    "fo2",
+    "fou3",
+    "ga2",
+    "gang4",
+    "ge4",
+    "gei3",
+    "guang3",
+    "gun4",
+    "guo4",
+    "ha1",
+    "ha2",
+    "hang1",
+    "heng1",
+    "huai4",
+    "hun4",
+    "huo1",
+    "jiao2",
+    "ka1",
+    "kang2",
+    "ke2",
+    "kua1",
+    "leng2",
+    "liao1",
+    "lie3",
+    "liu1",
+    "liu4",
+    "lun1",
+    "lun4",
+    "luo1",
+    "mai2",
+    "men4",
+    "meng1",
+    "mo3",
+    "na3",
+    "nei4",
+    "neng2",
+    "niao4",
+    "nong4",
+    "nv3",
+    "o2",
+    "pang4",
+    "pao3",
+    "pao4",
+    "pen1",
+    "pie1",
+    "pu4",
+    "qia3",
+    "qiang3",
+    "qie1",
+    "qie3",
+    "qu2",
+    "quan1",
+    "sa1",
+    "sa3",
+    "san4",
+    "she3",
+    "sheng3",
+    "shou2",
+    "shua1",
+    "sun1",
+    "tang1",
+    "ti3",
+    "tiao1",
+    "tiao4",
+    "tie4",
+    "tong1",
+    "wa3",
+    "wang2",
+    "xu3",
+    "xue4",
+    "yo1",
+    "yuan3",
+    "za1",
+    "zan2",
+    "zhao2",
+    "zhou2",
+    "zhuai4",
+    "zhuan3",
+    "zong4",
+    "zuan1",
+    "zuo1"
+  ]
+}

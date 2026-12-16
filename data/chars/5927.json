@@ -1,0 +1,102 @@
+{
+  "char": "大",
+  "level": "1",
+  "radical": "大",
+  "strokes": 3,
+  "readings": [
+    {
+      "pinyin": "dà",
+      "audio": "da4",
+      "meanings": [
+        {
+          "t": "体积、面积或数量超过一般。",
+          "py": [
+            "tǐ",
+            "jī",
+            null,
+            "miàn",
+            "jī",
+            "huò",
+            "shù",
+            "liàng",
+            "chāo",
+            "guò",
+            "yì",
+            "bān",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "大人",
+          "py": [
+            "dà",
+            "rén"
+          ]
+        },
+        {
+          "t": "大家",
+          "py": [
+            "dà",
+            "jiā"
+          ]
+        },
+        {
+          "t": "长大",
+          "py": [
+            "zhǎng",
+            "dà"
+          ]
+        },
+        {
+          "t": "大学",
+          "py": [
+            "dà",
+            "xué"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "这个苹果很大。",
+          "py": [
+            "zhè",
+            "ge",
+            "píng",
+            "guǒ",
+            "hěn",
+            "dà",
+            null
+          ]
+        },
+        {
+          "t": "我姐姐在北京上大学。",
+          "py": [
+            "wǒ",
+            "jiě",
+            "jie",
+            "zài",
+            "běi",
+            "jīng",
+            "shàng",
+            "dà",
+            "xué",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

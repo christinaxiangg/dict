@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="汉字小字典">
+  <rect width="64" height="64" rx="14" fill="#0f6b66"/>
+  <path d="M0 52h64v-2c0 7-4 14-14 14H14C4 64 0 57 0 50z" fill="#0a4e4a"/>
+  <rect x="45" y="8" width="9" height="9" rx="2" fill="#b23a2b"/>
+  <text x="32" y="45" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-weight="700" font-size="38" fill="#fffbf0">汉</text>
+</svg>

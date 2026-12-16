@@ -1,0 +1,106 @@
+{
+  "char": "话",
+  "level": "1",
+  "radical": "讠",
+  "strokes": 8,
+  "readings": [
+    {
+      "pinyin": "huà",
+      "audio": "hua4",
+      "meanings": [
+        {
+          "t": "说出来的、能表达意思的声音。",
+          "py": [
+            "shuō",
+            "chū",
+            "lái",
+            "de",
+            null,
+            "néng",
+            "biǎo",
+            "dá",
+            "yì",
+            "si",
+            "de",
+            "shēng",
+            "yīn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "说话",
+          "py": [
+            "shuō",
+            "huà"
+          ]
+        },
+        {
+          "t": "电话",
+          "py": [
+            "diàn",
+            "huà"
+          ]
+        },
+        {
+          "t": "笑话",
+          "py": [
+            "xiào",
+            "huà"
+          ]
+        },
+        {
+          "t": "听话",
+          "py": [
+            "tīng",
+            "huà"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "上课时不要随便说话。",
+          "py": [
+            "shàng",
+            "kè",
+            "shí",
+            "bú",
+            "yào",
+            "suí",
+            "biàn",
+            "shuō",
+            "huà",
+            null
+          ]
+        },
+        {
+          "t": "我给妈妈打了个电话。",
+          "py": [
+            "wǒ",
+            "gěi",
+            "mā",
+            "ma",
+            "dǎ",
+            "le",
+            "gè",
+            "diàn",
+            "huà",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,100 @@
+{
+  "char": "书",
+  "level": "1",
+  "radical": "乛",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "shū",
+      "audio": "shu1",
+      "meanings": [
+        {
+          "t": "装订成册的文字读物。",
+          "py": [
+            "zhuāng",
+            "dìng",
+            "chéng",
+            "cè",
+            "de",
+            "wén",
+            "zì",
+            "dú",
+            "wù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "书包",
+          "py": [
+            "shū",
+            "bāo"
+          ]
+        },
+        {
+          "t": "看书",
+          "py": [
+            "kàn",
+            "shū"
+          ]
+        },
+        {
+          "t": "图书",
+          "py": [
+            "tú",
+            "shū"
+          ]
+        },
+        {
+          "t": "书店",
+          "py": [
+            "shū",
+            "diàn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我每天放学后看书。",
+          "py": [
+            "wǒ",
+            "měi",
+            "tiān",
+            "fàng",
+            "xué",
+            "hòu",
+            "kàn",
+            "shū",
+            null
+          ]
+        },
+        {
+          "t": "这本新书很有意思。",
+          "py": [
+            "zhè",
+            "běn",
+            "xīn",
+            "shū",
+            "hěn",
+            "yǒu",
+            "yì",
+            "si",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

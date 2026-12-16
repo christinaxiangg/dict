@@ -1,0 +1,193 @@
+{
+  "char": "中",
+  "level": "1",
+  "radical": "丨",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "zhōng",
+      "audio": "zhong1",
+      "meanings": [
+        {
+          "t": "和四周距离相等的位置。",
+          "py": [
+            "hé",
+            "sì",
+            "zhōu",
+            "jù",
+            "lí",
+            "xiāng",
+            "děng",
+            "de",
+            "wèi",
+            "zhì",
+            null
+          ]
+        },
+        {
+          "t": "在一定范围内。",
+          "py": [
+            "zài",
+            "yí",
+            "dìng",
+            "fàn",
+            "wéi",
+            "nèi",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "中间",
+          "py": [
+            "zhōng",
+            "jiān"
+          ]
+        },
+        {
+          "t": "中国",
+          "py": [
+            "zhōng",
+            "guó"
+          ]
+        },
+        {
+          "t": "中午",
+          "py": [
+            "zhōng",
+            "wǔ"
+          ]
+        },
+        {
+          "t": "中心",
+          "py": [
+            "zhōng",
+            "xīn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我坐在教室中间。",
+          "py": [
+            "wǒ",
+            "zuò",
+            "zài",
+            "jiào",
+            "shì",
+            "zhōng",
+            "jiān",
+            null
+          ]
+        },
+        {
+          "t": "中午我们去食堂吃饭。",
+          "py": [
+            "zhōng",
+            "wǔ",
+            "wǒ",
+            "men",
+            "qù",
+            "shí",
+            "táng",
+            "chī",
+            "fàn",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "pinyin": "zhòng",
+      "audio": "zhong4",
+      "meanings": [
+        {
+          "t": "正好达到目标。",
+          "py": [
+            "zhèng",
+            "hǎo",
+            "dá",
+            "dào",
+            "mù",
+            "biāo",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "中奖",
+          "py": [
+            "zhòng",
+            "jiǎng"
+          ]
+        },
+        {
+          "t": "猜中",
+          "py": [
+            "cāi",
+            "zhòng"
+          ]
+        },
+        {
+          "t": "打中",
+          "py": [
+            "dǎ",
+            "zhòng"
+          ]
+        },
+        {
+          "t": "看中",
+          "py": [
+            "kàn",
+            "zhòng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "哥哥猜中了这道题。",
+          "py": [
+            "gē",
+            "ge",
+            "cāi",
+            "zhòng",
+            "le",
+            "zhè",
+            "dào",
+            "tí",
+            null
+          ]
+        },
+        {
+          "t": "爸爸中奖了，非常高兴。",
+          "py": [
+            "bà",
+            "ba",
+            "zhòng",
+            "jiǎng",
+            "le",
+            null,
+            "fēi",
+            "cháng",
+            "gāo",
+            "xìng",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "updatedAt": "2026-12-16",
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16"
+}

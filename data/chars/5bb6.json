@@ -1,0 +1,105 @@
+{
+  "char": "家",
+  "level": "1",
+  "radical": "宀",
+  "strokes": 10,
+  "readings": [
+    {
+      "pinyin": "jiā",
+      "audio": "jia1",
+      "meanings": [
+        {
+          "t": "共同生活的亲人和住的地方。",
+          "py": [
+            "gòng",
+            "tóng",
+            "shēng",
+            "huó",
+            "de",
+            "qīn",
+            "rén",
+            "hé",
+            "zhù",
+            "de",
+            "dì",
+            "fang",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "家人",
+          "py": [
+            "jiā",
+            "rén"
+          ]
+        },
+        {
+          "t": "回家",
+          "py": [
+            "huí",
+            "jiā"
+          ]
+        },
+        {
+          "t": "国家",
+          "py": [
+            "guó",
+            "jiā"
+          ]
+        },
+        {
+          "t": "大家",
+          "py": [
+            "dà",
+            "jiā"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我们一家人在一起吃饭。",
+          "py": [
+            "wǒ",
+            "men",
+            "yì",
+            "jiā",
+            "rén",
+            "zài",
+            "yì",
+            "qǐ",
+            "chī",
+            "fàn",
+            null
+          ]
+        },
+        {
+          "t": "哥哥每天走路回家。",
+          "py": [
+            "gē",
+            "ge",
+            "měi",
+            "tiān",
+            "zǒu",
+            "lù",
+            "huí",
+            "jiā",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

@@ -1,0 +1,99 @@
+{
+  "char": "学",
+  "level": "1",
+  "radical": "子",
+  "strokes": 8,
+  "readings": [
+    {
+      "pinyin": "xué",
+      "audio": "xue2",
+      "meanings": [
+        {
+          "t": "获得知识或技能。",
+          "py": [
+            "huò",
+            "dé",
+            "zhī",
+            "shí",
+            "huò",
+            "jì",
+            "néng",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "学习",
+          "py": [
+            "xué",
+            "xí"
+          ]
+        },
+        {
+          "t": "学生",
+          "py": [
+            "xué",
+            "sheng"
+          ]
+        },
+        {
+          "t": "小学",
+          "py": [
+            "xiǎo",
+            "xué"
+          ]
+        },
+        {
+          "t": "同学",
+          "py": [
+            "tóng",
+            "xué"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我在学校学习汉语。",
+          "py": [
+            "wǒ",
+            "zài",
+            "xué",
+            "xiào",
+            "xué",
+            "xí",
+            "hàn",
+            "yǔ",
+            null
+          ]
+        },
+        {
+          "t": "同学们在教室里学习。",
+          "py": [
+            "tóng",
+            "xué",
+            "men",
+            "zài",
+            "jiào",
+            "shì",
+            "lǐ",
+            "xué",
+            "xí",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

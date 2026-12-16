@@ -1,0 +1,101 @@
+{
+  "char": "车",
+  "level": "1",
+  "radical": "车",
+  "strokes": 4,
+  "readings": [
+    {
+      "pinyin": "chē",
+      "audio": "che1",
+      "meanings": [
+        {
+          "t": "陆地上有轮子的交通工具。",
+          "py": [
+            "lù",
+            "dì",
+            "shàng",
+            "yǒu",
+            "lún",
+            "zi",
+            "de",
+            "jiāo",
+            "tōng",
+            "gōng",
+            "jù",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "火车",
+          "py": [
+            "huǒ",
+            "chē"
+          ]
+        },
+        {
+          "t": "汽车",
+          "py": [
+            "qì",
+            "chē"
+          ]
+        },
+        {
+          "t": "开车",
+          "py": [
+            "kāi",
+            "chē"
+          ]
+        },
+        {
+          "t": "车站",
+          "py": [
+            "chē",
+            "zhàn"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "爸爸开车送我去学校。",
+          "py": [
+            "bà",
+            "ba",
+            "kāi",
+            "chē",
+            "sòng",
+            "wǒ",
+            "qù",
+            "xué",
+            "xiào",
+            null
+          ]
+        },
+        {
+          "t": "车站里人很多。",
+          "py": [
+            "chē",
+            "zhàn",
+            "lǐ",
+            "rén",
+            "hěn",
+            "duō",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

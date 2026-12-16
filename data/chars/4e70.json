@@ -1,0 +1,98 @@
+{
+  "char": "买",
+  "level": "1",
+  "radical": "乙",
+  "strokes": 6,
+  "readings": [
+    {
+      "pinyin": "mǎi",
+      "audio": "mai3",
+      "meanings": [
+        {
+          "t": "用钱换回东西。",
+          "py": [
+            "yòng",
+            "qián",
+            "huàn",
+            "huí",
+            "dōng",
+            "xi",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "买卖",
+          "py": [
+            "mǎi",
+            "mài"
+          ]
+        },
+        {
+          "t": "购买",
+          "py": [
+            "gòu",
+            "mǎi"
+          ]
+        },
+        {
+          "t": "买菜",
+          "py": [
+            "mǎi",
+            "cài"
+          ]
+        },
+        {
+          "t": "买东西",
+          "py": [
+            "mǎi",
+            "dōng",
+            "xi"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "妈妈去超市买东西。",
+          "py": [
+            "mā",
+            "ma",
+            "qù",
+            "chāo",
+            "shì",
+            "mǎi",
+            "dōng",
+            "xi",
+            null
+          ]
+        },
+        {
+          "t": "我买了一个新书包。",
+          "py": [
+            "wǒ",
+            "mǎi",
+            "le",
+            "yí",
+            "gè",
+            "xīn",
+            "shū",
+            "bāo",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

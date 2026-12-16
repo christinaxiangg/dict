@@ -1,0 +1,99 @@
+{
+  "char": "听",
+  "level": "1",
+  "radical": "口",
+  "strokes": 7,
+  "readings": [
+    {
+      "pinyin": "tīng",
+      "audio": "ting1",
+      "meanings": [
+        {
+          "t": "用耳朵接收声音。",
+          "py": [
+            "yòng",
+            "ěr",
+            "duo",
+            "jiē",
+            "shōu",
+            "shēng",
+            "yīn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "听见",
+          "py": [
+            "tīng",
+            "jiàn"
+          ]
+        },
+        {
+          "t": "听说",
+          "py": [
+            "tīng",
+            "shuō"
+          ]
+        },
+        {
+          "t": "好听",
+          "py": [
+            "hǎo",
+            "tīng"
+          ]
+        },
+        {
+          "t": "听讲",
+          "py": [
+            "tīng",
+            "jiǎng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "我听见门外有声音。",
+          "py": [
+            "wǒ",
+            "tīng",
+            "jiàn",
+            "mén",
+            "wài",
+            "yǒu",
+            "shēng",
+            "yīn",
+            null
+          ]
+        },
+        {
+          "t": "妹妹在听老师讲故事。",
+          "py": [
+            "mèi",
+            "mei",
+            "zài",
+            "tīng",
+            "lǎo",
+            "shī",
+            "jiǎng",
+            "gù",
+            "shì",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

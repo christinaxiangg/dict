@@ -1,0 +1,99 @@
+{
+  "char": "山",
+  "level": "3",
+  "radical": "山",
+  "strokes": 3,
+  "readings": [
+    {
+      "pinyin": "shān",
+      "audio": "shan1",
+      "meanings": [
+        {
+          "t": "地面上高耸起来的部分。",
+          "py": [
+            "dì",
+            "miàn",
+            "shàng",
+            "gāo",
+            "sǒng",
+            "qǐ",
+            "lái",
+            "de",
+            "bù",
+            "fèn",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "高山",
+          "py": [
+            "gāo",
+            "shān"
+          ]
+        },
+        {
+          "t": "上山",
+          "py": [
+            "shàng",
+            "shān"
+          ]
+        },
+        {
+          "t": "山水",
+          "py": [
+            "shān",
+            "shuǐ"
+          ]
+        },
+        {
+          "t": "山羊",
+          "py": [
+            "shān",
+            "yáng"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "远处有一座高山。",
+          "py": [
+            "yuǎn",
+            "chù",
+            "yǒu",
+            "yí",
+            "zuò",
+            "gāo",
+            "shān",
+            null
+          ]
+        },
+        {
+          "t": "周末我们去爬山。",
+          "py": [
+            "zhōu",
+            "mò",
+            "wǒ",
+            "men",
+            "qù",
+            "pá",
+            "shān",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}

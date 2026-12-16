@@ -1,0 +1,100 @@
+{
+  "char": "昨",
+  "level": "1",
+  "radical": "日",
+  "strokes": 9,
+  "readings": [
+    {
+      "pinyin": "zuó",
+      "audio": "zuo2",
+      "meanings": [
+        {
+          "t": "今天以前的一天。",
+          "py": [
+            "jīn",
+            "tiān",
+            "yǐ",
+            "qián",
+            "de",
+            "yì",
+            "tiān",
+            null
+          ]
+        }
+      ],
+      "words": [
+        {
+          "t": "昨天",
+          "py": [
+            "zuó",
+            "tiān"
+          ]
+        },
+        {
+          "t": "昨日",
+          "py": [
+            "zuó",
+            "rì"
+          ]
+        },
+        {
+          "t": "昨晚",
+          "py": [
+            "zuó",
+            "wǎn"
+          ]
+        },
+        {
+          "t": "昨夜",
+          "py": [
+            "zuó",
+            "yè"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "t": "昨天我和妈妈去超市了。",
+          "py": [
+            "zuó",
+            "tiān",
+            "wǒ",
+            "hé",
+            "mā",
+            "ma",
+            "qù",
+            "chāo",
+            "shì",
+            "le",
+            null
+          ]
+        },
+        {
+          "t": "昨晚的月亮特别圆。",
+          "py": [
+            "zuó",
+            "wǎn",
+            "de",
+            "yuè",
+            "liang",
+            "tè",
+            "bié",
+            "yuán",
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "image": null,
+  "status": "published",
+  "source": {
+    "meanings": "原创",
+    "sentences": "原创",
+    "words": "原创",
+    "audio": "Edge TTS 演示音频"
+  },
+  "reviewedBy": "陈老师",
+  "reviewedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}
