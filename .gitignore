@@ -18,6 +18,9 @@ web/*.tsbuildinfo
 .DS_Store
 Thumbs.db
 
+# 自动生成所需的上游语料（体积较大，按需下载）
+data/source/raw/upstream/
+
 # 本地环境变量与日志
 .env
 .env.*

@@ -1,0 +1,963 @@
+# 自动生成内容的人工整理知识库（作为自动化程序的输入，不走逐字人工审核流程）。
+# readings: 限定收录读音；by_reading: 按读音分别覆盖词语/例句；全局字段适用于单音字或所有读音。
+二:
+  readings: [èr]
+  meanings: [一加一的和。]
+  words: [{t: 二手}, {t: 二月}, {t: 第二}, {t: 二人}]
+  sentences: [二月天气还很冷。, 他排在第二名。]
+十:
+  readings: [shí]
+  meanings: [数字九加一的和。]
+  words: [{t: 十分}, {t: 十足}, {t: 十字路口}, {t: 十年}]
+  sentences: [他十分喜欢这首歌。, 这条路有十公里长。]
+七:
+  readings: [qī]
+  meanings: [数字六加一的和。]
+  words: [{t: 七月}, {t: 七天}, {t: 七点}, {t: 七彩}]
+  sentences: [我们七月去海边。, 他每天早上七点起床。]
+八:
+  readings: [bā]
+  meanings: [数字七加一的和。]
+  words: [{t: 八方}, {t: 八点}, {t: 八月}, {t: 八卦}]
+  sentences: [他八月八日回来。, 人们从四面八方赶来。]
+几:
+  readings: [jī, jǐ]
+  by_reading:
+    jī:
+      meanings: [小桌子。]
+      words: [{t: 茶几, pinyin: "chá jī"}, {t: 几乎, pinyin: "jī hū"}, {t: 几率, pinyin: "jī lǜ"}]
+      sentences: [茶几上有一杯水。, 这几乎不可能。]
+    "jǐ":
+      meanings: [询问数量的多少。]
+      words: [{t: 几个, pinyin: "jǐ gè"}, {t: 几点, pinyin: "jǐ diǎn"}, {t: 几天, pinyin: "jǐ tiān"}]
+      sentences: [你有几个苹果？, 你明天几点来？]
+九:
+  readings: [jiǔ]
+  meanings: [数字八加一的和。]
+  words: [{t: 九月}, {t: 九点}, {t: 九十}, {t: 九牛一毛}]
+  sentences: [九月一日开学。, 他九点睡觉。]
+三:
+  readings: [sān]
+  meanings: [数字二加一的和。]
+  words: [{t: 三个}, {t: 三月}, {t: 三角}, {t: 再三}]
+  sentences: [桌上有三个苹果。, 他再三问我。]
+工:
+  readings: [gōng]
+  meanings: [劳动或职业。]
+  words: [{t: 工人}, {t: 工作}, {t: 工厂}, {t: 手工}]
+  sentences: [爸爸在工厂工作。, 工人们正在休息。]
+士:
+  readings: [shì]
+  meanings: [有身份或读过书的人。]
+  words: [{t: 女士}, {t: 男士}, {t: 人士}, {t: 士兵}]
+  sentences: [这位女士是我的老师。, 他是一名士兵。]
+口:
+  readings: [kǒu]
+  meanings: [说话和吃东西的器官。]
+  words: [{t: 人口}, {t: 口语}, {t: 出口}, {t: 门口}]
+  sentences: [这个城市人口很多。, 我在门口等你。]
+千:
+  readings: [qiān]
+  meanings: [十个一百。]
+  words: [{t: 千万}, {t: 千克}, {t: 千年}, {t: 成千上万}]
+  sentences: [我买了两千克苹果。, 千万不要忘记。]
+个:
+  readings: [gè]
+  meanings: [用于人或事物的量词。]
+  words: [{t: 个人}, {t: 个子}, {t: 这个}, {t: 各个}]
+  sentences: [这个人是谁？, 这个杯子是我的。]
+么:
+  readings: [me]
+  meanings: [词尾或表示语气的助词。]
+  words: [{t: 什么}, {t: 怎么}, {t: 这么}, {t: 多么}]
+  sentences: [今天这么冷。, 你叫什么名字？]
+也:
+  readings: [yě]
+  meanings: [表示同样或并列。]
+  words: [{t: 也好}, {t: 也许}, {t: 再也}, {t: 也是}]
+  sentences: [现在去也好。, 他也是学生。]
+女:
+  readings: [nǚ]
+  meanings: [跟男性相对的人。]
+  words: [{t: 女儿}, {t: 女士}, {t: 女人}, {t: 少女}]
+  sentences: [我的女儿会唱歌。, 这位女士很亲切。]
+飞:
+  readings: [fēi]
+  meanings: [鸟或物体在空中移动。]
+  words: [{t: 飞机}, {t: 起飞}, {t: 飞行}, {t: 放飞}]
+  sentences: [飞机十点起飞。, 小鸟在天上飞。]
+习:
+  readings: [xí]
+  meanings: [反复学并反复练。]
+  words: [{t: 学习}, {t: 习惯}, {t: 复习}, {t: 练习}]
+  sentences: [我们学习汉语。, 我每天复习课文。]
+元:
+  readings: [yuán]
+  meanings: [货币单位或表示开始。]
+  words: [{t: 元旦}, {t: 公元}, {t: 多元}, {t: 元老}]
+  sentences: [元旦我们全家聚会。, 这个城市的文化很多元。]
+五:
+  readings: [wǔ]
+  meanings: [四加一的和。]
+  words: [{t: 五官}, {t: 五颜六色}, {t: 五湖四海}, {t: 第五}]
+  sentences: [她的五官很端正。, 朋友们从五湖四海来。]
+太:
+  readings: [tài]
+  meanings: [过于或表示极高。]
+  words: [{t: 太阳}, {t: 太太}, {t: 太空}, {t: 太多}]
+  sentences: [今天的太阳很好。, 这杯水太热了。]
+见:
+  readings: [jiàn]
+  meanings: [瞧到或碰到。]
+  words: [{t: 再见}, {t: 看见}, {t: 听见}, {t: 意见}]
+  sentences: [我看见一只小猫。, 我们明天再见。]
+午:
+  readings: [wǔ]
+  meanings: [白天十二点前后。]
+  words: [{t: 上午}, {t: 下午}, {t: 中午}, {t: 午饭}]
+  sentences: [中午我吃午饭。, 下午三点上课。]
+牛:
+  readings: [niú]
+  meanings: [一种能耕田的家畜。]
+  words: [{t: 牛奶}, {t: 牛肉}, {t: 水牛}, {t: 吹牛}]
+  sentences: [我每天喝一杯奶。, 田里有一头牛。]
+手:
+  readings: [shǒu]
+  meanings: [人用来拿东西的部位。]
+  words: [{t: 手机}, {t: 歌手}, {t: 二手}, {t: 手工}]
+  sentences: [我的手机不见了。, 她是一名歌手。]
+气:
+  readings: [qì]
+  meanings: [生命活动的动力或景象。]
+  words: [{t: 天气}, {t: 生气}, {t: 客气}, {t: 气候}]
+  sentences: [今天天气很好。, 他对客人很客气。]
+什:
+  readings: [shí, shén]
+  by_reading:
+    shí:
+      meanings: [种类杂多的物品。]
+      words: [{t: 什物}, {t: 家什}, {t: 什锦}]
+      sentences: [这些什物放在墙角。, 这是什锦糖果。]
+    shén:
+      meanings: [表示疑问。]
+      words: [{t: 什么}, {t: 为什么}, {t: 干什么}]
+      sentences: [你为什么学汉语？, 你晚饭想吃什么？]
+公:
+  readings: [gōng]
+  meanings: [共同的或官方的。]
+  words: [{t: 公司}, {t: 公园}, {t: 外公}, {t: 公共}]
+  sentences: [外公今天来了。, 公园里有很多人。]
+六:
+  readings: [liù]
+  meanings: [五加一的和。]
+  words: [{t: 六月}, {t: 六点}, {t: 六岁}, {t: 六十}]
+  sentences: [我六点起床。, 他今年六岁。]
+文:
+  readings: [wén]
+  meanings: [记录语言的符号或作品。]
+  words: [{t: 中文}, {t: 课文}, {t: 作文}, {t: 文化}]
+  sentences: [我会说中文。, 这篇课文很有意思。]
+认:
+  readings: [rèn]
+  meanings: [知道或识别。]
+  words: [{t: 认识}, {t: 认得}, {t: 认真}, {t: 公认}]
+  sentences: [我认得那个字。, 他是大家公认的好学生。]
+以:
+  readings: [yǐ]
+  meanings: [用或凭借。]
+  words: [{t: 可以}, {t: 以前}, {t: 以后}, {t: 以上}]
+  sentences: [我可以坐这儿吗？, 以前我不喜欢吃鱼。]
+打:
+  readings: [dǎ, dá]
+  by_reading:
+    dǎ:
+      meanings: [敲或做某种动作。]
+      words: [{t: 打开}, {t: 打车}, {t: 打工}, {t: 打包}]
+      sentences: [请打开本子。, 我们打车去车站。]
+    dá:
+      meanings: [量词，十二个为一份。]
+      words: [{t: 苏打, pinyin: "sū dá"}, {t: 小苏打, pinyin: "xiǎo sū dá"}, {t: 苏打水, pinyin: "sū dá shuǐ"}]
+      sentences: [她很少喝苏打水。, 这杯水像苏打水。]
+正:
+  readings: [zhèng, zhēng]
+  by_reading:
+    zhèng:
+      meanings: [不偏斜，合乎标准。]
+      words: [{t: 正好}, {t: 正常}, {t: 真正}, {t: 正在}]
+      sentences: [你来得正好。, 他正在吃饭。]
+    zhēng:
+      meanings: [农历一年的第一个月。]
+      words: [{t: 正月, pinyin: "zhēng yuè"}, {t: 正月十五, pinyin: "zhēng yuè shí wǔ"}]
+      sentences: [正月里家家都忙着过年。, 今天是正月十五。]
+本:
+  readings: [běn]
+  meanings: [事物的根基或原来的。]
+  words: [{t: 本子}, {t: 课本}, {t: 本来}, {t: 日本}]
+  sentences: [我的本子找不到了。, 他本来打算今天来。]
+可:
+  readings: [kě]
+  meanings: [同意或值得。]
+  words: [{t: 可以}, {t: 可能}, {t: 可爱}, {t: 可口}]
+  sentences: [这只小猫非常可爱。, 他可能今天不来。]
+东:
+  readings: [dōng]
+  meanings: [太阳升起的方向。]
+  words: [{t: 东西}, {t: 房东}, {t: 东北}, {t: 东南}]
+  sentences: [超市的东西很便宜。, 学校在城市的东南。]
+号:
+  readings: [hào, háo]
+  by_reading:
+    hào:
+      meanings: [名称或标记。]
+      words: [{t: 号码}, {t: 外号}, {t: 口号}, {t: 信号}]
+      sentences: [你的电话号码是多少？, 同学们给他起了个外号。]
+    háo:
+      meanings: [大声哭喊。]
+      words: [{t: 号叫, pinyin: "háo jiào"}, {t: 号哭, pinyin: "háo kū"}]
+      sentences: [他急得大声号叫。, 风在外面号叫。]
+叫:
+  readings: [jiào]
+  meanings: [呼喊或称呼。]
+  words: [{t: 叫作}, {t: 叫好}, {t: 叫声}, {t: 叫醒}]
+  sentences: [这种茶叫作绿茶。, 大家为他叫好。]
+四:
+  readings: [sì]
+  meanings: [三加一的和。]
+  words: [{t: 四季}, {t: 四周}, {t: 四处}, {t: 四方}]
+  sentences: [这里四季分明。, 小猫四处找东西吃。]
+们:
+  readings: [men]
+  meanings: [表示复数的人称词尾。]
+  words: [{t: 我们, pinyin: "wǒ men"}, {t: 你们, pinyin: "nǐ men"}, {t: 他们, pinyin: "tā men"}, {t: 她们, pinyin: "tā men"}]
+  sentences: [我们是学生。, 你们去看电影吗？]
+白:
+  readings: [bái]
+  meanings: [像雪一样的颜色。]
+  words: [{t: 白天}, {t: 白色}, {t: 明白}, {t: 白话}]
+  sentences: [白天很热。, 我喜欢白色。]
+外:
+  readings: [wài]
+  meanings: [与内相对的方向。]
+  words: [{t: 外边}, {t: 外国}, {t: 外面}, {t: 课外}]
+  sentences: [外面下雨了。, 我想去外国学习。]
+包:
+  readings: [bāo]
+  meanings: [裹起来或装东西的袋。]
+  words: [{t: 包子}, {t: 面包}, {t: 书包}, {t: 打包}]
+  sentences: [我早上吃了包子。, 他背着书包上学。]
+市:
+  readings: [shì]
+  meanings: [做买卖的场所或城镇。]
+  words: [{t: 超市}, {t: 城市}, {t: 市场}, {t: 上市}]
+  sentences: [超市里的东西很便宜。, 我们的城市很大。]
+半:
+  readings: [bàn]
+  meanings: [二分之一。]
+  words: [{t: 一半}, {t: 半天}, {t: 半夜}, {t: 半边}]
+  sentences: [我吃了一半米饭。, 我等了半天。]
+汉:
+  readings: [hàn]
+  meanings: [中国人数最多的民族或男子。]
+  words: [{t: 汉字}, {t: 汉语}, {t: 汉人}, {t: 老汉}]
+  sentences: [我会写汉字。, 他的汉语很好。]
+它:
+  readings: [tā]
+  meanings: [指人以外的事物。]
+  words: [{t: 它们}, {t: 其它}]
+  sentences: [它们在公园里玩。, 这本书很好，它讲了很多故事。]
+司:
+  readings: [sī]
+  meanings: [主管或操作。]
+  words: [{t: 公司}, {t: 司机}, {t: 上司}, {t: 司令}]
+  sentences: [爸爸在公司上班。, 司机在前面带路。]
+出:
+  readings: [chū]
+  meanings: [从里面到外面。]
+  words: [{t: 出去}, {t: 出来}, {t: 出国}, {t: 出租}]
+  sentences: [我们出去走走。, 我想出国学习。]
+奶:
+  readings: [nǎi]
+  meanings: [乳汁或祖母。]
+  words: [{t: 牛奶}, {t: 奶奶}, {t: 奶茶}, {t: 酸奶}]
+  sentences: [我奶奶会做饭。, 我早上喝牛奶。]
+边:
+  readings: [biān]
+  meanings: [靠近物体的地方。]
+  words: [{t: 外边}, {t: 这边}, {t: 那边}, {t: 旁边}]
+  sentences: [外边下雪了。, 我的学校在那边。]
+对:
+  readings: [duì]
+  meanings: [朝向或正确。]
+  words: [{t: 对不起}, {t: 对话}, {t: 对面}, {t: 面对}]
+  sentences: [对不起，我来晚了。, 课文里有一段对话。]
+机:
+  readings: [jī]
+  meanings: [器械或合适的时刻。]
+  words: [{t: 手机}, {t: 飞机}, {t: 司机}, {t: 机会}]
+  sentences: [这里有一台机器。, 手机放在桌上。]
+再:
+  readings: [zài]
+  meanings: [表示又一次。]
+  words: [{t: 再见}, {t: 再说}, {t: 再次}, {t: 再来}]
+  sentences: [时间不早了，再见。, 这个问题明天再说。]
+西:
+  readings: [xī]
+  meanings: [太阳落下的方向。]
+  words: [{t: 东西}, {t: 西北}, {t: 西南}, {t: 西方}]
+  sentences: [这个国家在中国的西北。, 太阳从西方落下。]
+百:
+  readings: [bǎi]
+  meanings: [十个十。]
+  words: [{t: 百姓}, {t: 百货}, {t: 百年}, {t: 百分}]
+  sentences: [老百姓的日子越来越好。, 我们学校有五百人。]
+早:
+  readings: [zǎo]
+  meanings: [时间靠前。]
+  words: [{t: 早上}, {t: 早饭}, {t: 早晚}, {t: 早期}]
+  sentences: [早饭我吃了包子。, 他早晚会知道。]
+同:
+  readings: [tóng, tòng]
+  by_reading:
+    tóng:
+      meanings: [一样或一起。]
+      words: [{t: 同学}, {t: 同事}, {t: 同时}, {t: 同样}]
+      sentences: [我的同学很友好。, 我和同事一起吃饭。]
+    tòng:
+      meanings: [小巷。]
+      words: [{t: 胡同, pinyin: "hú tòng"}, {t: 死胡同, pinyin: "sǐ hú tòng"}]
+      sentences: [这条胡同很安静。, 这家小店在胡同里。]
+吗:
+  readings: [ma]
+  meanings: [表示疑问的语气词。]
+  words: [{t: 好吗, pinyin: "hǎo ma"}, {t: 是吗, pinyin: "shì ma"}, {t: 行吗, pinyin: "xíng ma"}]
+  sentences: [你今天有空吗？, 这样做行吗？]
+岁:
+  readings: [suì]
+  meanings: [年龄或年。]
+  words: [{t: 岁月}, {t: 岁数}, {t: 周岁}, {t: 压岁钱}]
+  sentences: [孩子今天满三周岁。, 岁月过得真快。]
+先:
+  readings: [xiān]
+  meanings: [时间或次序在前。]
+  words: [{t: 先生}, {t: 事先}, {t: 先后}, {t: 先前}]
+  sentences: [先生，请进。, 他先前说过这件事。]
+休:
+  readings: [xiū]
+  meanings: [停止或歇息。]
+  words: [{t: 休息}, {t: 休假}, {t: 休闲}, {t: 休养}]
+  sentences: [工作后要休息。, 他这个月休假。]
+件:
+  readings: [jiàn]
+  meanings: [用于物品的量词。]
+  words: [{t: 文件}, {t: 条件}, {t: 事件}, {t: 邮件}]
+  sentences: [这个文件很重要。, 这里有两件衣服。]
+会:
+  readings: [huì, kuài]
+  by_reading:
+    huì:
+      meanings: [聚合或懂得。]
+      words: [{t: 会议}, {t: 学会}, {t: 机会}, {t: 大会}]
+      sentences: [我们开会讨论。, 我学会了游泳。]
+    kuài:
+      meanings: [总计。]
+      words: [{t: 会计, pinyin: "kuài jì"}, {t: 会计师, pinyin: "kuài jì shī"}]
+      sentences: [他是一名会计。, 会计师在算账。]
+名:
+  readings: [míng]
+  meanings: [人或事物的称呼。]
+  words: [{t: 名字}, {t: 有名}, {t: 名词}, {t: 第一名}]
+  sentences: [这个名字很好记。, 她是有名的医生。]
+多:
+  readings: [duō]
+  meanings: [数量大。]
+  words: [{t: 很多}, {t: 多少}, {t: 多么}, {t: 多余}]
+  sentences: [这里有不少人。, 你有多少本书？]
+衣:
+  readings: [yī]
+  meanings: [穿在身上的东西。]
+  words: [{t: 衣服}, {t: 上衣}, {t: 毛衣}, {t: 衣架}]
+  sentences: [我买了一件衣服。, 这件毛衣很暖和。]
+问:
+  readings: [wèn]
+  meanings: [打听或请教。]
+  words: [{t: 问题}, {t: 请问}, {t: 问候}, {t: 访问}]
+  sentences: [请问，车站在哪里？, 老师回答了问题。]
+米:
+  readings: [mǐ]
+  meanings: [一种粮食，也作长度单位。]
+  words: [{t: 米饭}, {t: 大米}, {t: 千米}, {t: 小米}]
+  sentences: [我中午吃米饭。, 这里有一千米长。]
+忙:
+  readings: [máng]
+  meanings: [事情多，没有空闲。]
+  words: [{t: 忙碌}, {t: 帮忙}, {t: 急忙}, {t: 繁忙}]
+  sentences: [我今天很忙。, 请帮我一个忙。]
+兴:
+  readings: [xīng, xìng]
+  by_reading:
+    xīng:
+      meanings: [起来或开始。]
+      words: [{t: 兴起}, {t: 兴奋}, {t: 复兴}, {t: 兴旺}]
+      sentences: [大家都很兴奋。, 这里渐渐兴旺起来。]
+    xìng:
+      meanings: [对事物喜爱的心情。]
+      words: [{t: 高兴}, {t: 兴趣}, {t: 扫兴}, {t: 兴致}]
+      sentences: [他对画画有兴趣。, 这个假期真让人开心。]
+字:
+  readings: [zì]
+  meanings: [记录语言的符号。]
+  words: [{t: 汉字}, {t: 名字}, {t: 写字}, {t: 字典}]
+  sentences: [我在写汉字。, 这个名字很好听。]
+那:
+  readings: [nà]
+  meanings: [指较远的人或事物。]
+  words: [{t: 那里}, {t: 那个}, {t: 那边}, {t: 那样}]
+  sentences: [那边有一家商店。, 那个苹果是我的。]
+她:
+  readings: [tā]
+  meanings: [指女性第三人称。]
+  words: [{t: 她们}, {t: 她的}, {t: 她的书}]
+  sentences: [她是我的姐姐。, 她们一起去进行教育的场所。]
+欢:
+  readings: [huān]
+  meanings: [快乐或喜爱。]
+  words: [{t: 欢迎}, {t: 欢乐}, {t: 喜欢}, {t: 欢笑}]
+  sentences: [我欢迎你来。, 大家都很欢乐。]
+找:
+  readings: [zhǎo]
+  meanings: [寻求或发现。]
+  words: [{t: 找人}, {t: 寻找}, {t: 找钱}, {t: 找得到}]
+  sentences: [我在找钥匙。, 请帮我找一下。]
+块:
+  readings: [kuài]
+  meanings: [量词或成片的东西。]
+  words: [{t: 一块}, {t: 石块}, {t: 方块}, {t: 块头}]
+  sentences: [我买了一块面包。, 地上有一块石头。]
+两:
+  readings: [liǎng]
+  meanings: [数字二。]
+  words: [{t: 两个}, {t: 两天}, {t: 两岁}, {t: 两旁}]
+  sentences: [我有两个苹果。, 他两天没来。]
+医:
+  readings: [yī]
+  meanings: [治病的人或行业。]
+  words: [{t: 医生}, {t: 医院}, {t: 中医}, {t: 医学}]
+  sentences: [医生给我看病。, 他在医院工作。]
+里:
+  readings: [lǐ]
+  meanings: [内部或长度单位。]
+  words: [{t: 里面}, {t: 哪里}, {t: 公里}, {t: 手里}]
+  sentences: [屋子里面很暖和。, 这里离学校一公里。]
+男:
+  readings: [nán]
+  meanings: [跟女性相对的人。]
+  words: [{t: 男人}, {t: 男孩}, {t: 男生}, {t: 男女}]
+  sentences: [他是一个男孩。, 男同学们在打球。]
+吧:
+  readings: [ba]
+  meanings: [表示商量或语气的词。]
+  words: [{t: 好吧, pinyin: "hǎo ba"}, {t: 行吧, pinyin: "xíng ba"}, {t: 走吧, pinyin: "zǒu ba"}]
+  sentences: [我们走吧。, 好吧，我同意。]
+作:
+  readings: [zuò, zuō]
+  by_reading:
+    zuò:
+      meanings: [做或从事。]
+      words: [{t: 工作}, {t: 作文}, {t: 作家}, {t: 叫作}]
+      sentences: [我的作文写好了。, 他是一名作家。]
+    zuō:
+      meanings: [操办某种活计。]
+      words: [{t: 作坊, pinyin: "zuō fáng"}, {t: 作弄, pinyin: "zuō nòng"}]
+      sentences: [他在作坊里干活。, 别作弄别人。]
+住:
+  readings: [zhù]
+  meanings: [居留或停下。]
+  words: [{t: 住房}, {t: 住处}, {t: 记住}, {t: 站住}]
+  sentences: [我住在学校附近。, 请记住这个字。]
+坐:
+  readings: [zuò]
+  meanings: [把身体放在椅子上。]
+  words: [{t: 坐下}, {t: 请坐}, {t: 坐车}, {t: 坐在}]
+  sentences: [请坐。, 我坐在窗边。]
+条:
+  readings: [tiáo]
+  meanings: [细长的东西或量词。]
+  words: [{t: 一条}, {t: 面条}, {t: 条件}, {t: 条理}]
+  sentences: [我吃了一碗面条。, 桌上有一条毛巾。]
+饭:
+  readings: [fàn]
+  meanings: [煮熟的谷物或用餐。]
+  words: [{t: 米饭}, {t: 早饭}, {t: 饭店}, {t: 饭桌}]
+  sentences: [我早上吃早饭。, 这家饭店很好。]
+系:
+  readings: [xì, jì]
+  by_reading:
+    xì:
+      meanings: [事物之间相关联。]
+      words: [{t: 关系}, {t: 联系}, {t: 系统}, {t: 系列}]
+      sentences: [我们的关系很好。, 这和数学有联系。]
+    jì:
+      meanings: [打结或扣上。]
+      words: [{t: 系上, pinyin: "jì shàng"}, {t: 系鞋带, pinyin: "jì xié dài"}, {t: 系紧, pinyin: "jì jǐn"}]
+      sentences: [请系上安全带。, 他会系鞋带。]
+床:
+  readings: [chuáng]
+  meanings: [睡觉用的家具。]
+  words: [{t: 床铺}, {t: 起床}, {t: 病床}, {t: 床头}]
+  sentences: [我每天早上六点起床。, 床上有一本书。]
+冷:
+  readings: [lěng]
+  meanings: [温度低或不热情。]
+  words: [{t: 寒冷}, {t: 冷天}, {t: 冷水}, {t: 冷淡}]
+  sentences: [今天天气很冷。, 我喝了一杯冷水。]
+间:
+  readings: [jiān, jiàn]
+  by_reading:
+    jiān:
+      meanings: [正中或房屋。]
+      words: [{t: 中间}, {t: 房间}, {t: 时间}, {t: 人间}]
+      sentences: [我住在中间的房间。, 时间是宝贵的。]
+    jiàn:
+      meanings: [空隙或隔开。]
+      words: [{t: 间隔, pinyin: "jiàn gé"}, {t: 间接, pinyin: "jiàn jiē"}, {t: 间隙, pinyin: "jiàn xì"}]
+      sentences: [这两棵树间隔很远。, 他们间接知道了消息。]
+没:
+  readings: [méi, mò]
+  by_reading:
+    méi:
+      meanings: [表示不存在。]
+      words: [{t: 没有}, {t: 没事}, {t: 没用}, {t: 没错}]
+      sentences: [我一分钱也没有。, 今天没事做。]
+    mò:
+      meanings: [沉入水中或终了。]
+      words: [{t: 淹没, pinyin: "yān mò"}, {t: 没落, pinyin: "mò luò"}]
+      sentences: [洪水淹没了田地。, 这个家族渐渐没落。]
+识:
+  readings: [shí]
+  meanings: [知道或认得。]
+  words: [{t: 认识}, {t: 知识}, {t: 识别}, {t: 常识}]
+  sentences: [我认识他。, 我要识别这些字。]
+鸡:
+  readings: [jī]
+  meanings: [一种常见的家禽。]
+  words: [{t: 鸡蛋}, {t: 小鸡}, {t: 鸡肉}, {t: 鸡毛}]
+  sentences: [我早上吃鸡蛋。, 院子里有小鸡。]
+玩:
+  readings: [wán]
+  meanings: [游戏或娱乐。]
+  words: [{t: 玩耍}, {t: 玩具}, {t: 好玩}, {t: 玩儿}]
+  sentences: [孩子们在公园玩。, 这个游戏很好玩。]
+现:
+  readings: [xiàn]
+  meanings: [此刻或显露出来。]
+  words: [{t: 现在}, {t: 出现}, {t: 现实}, {t: 表现}]
+  sentences: [我现在很忙。, 天边出现彩虹。]
+苹:
+  readings: [píng]
+  meanings: [一种落叶果树或其果实。]
+  words: [{t: 苹果}, {t: 苹果树}]
+  sentences: [我吃了一个苹果。, 苹果树上结满了果子。]
+杯:
+  readings: [bēi]
+  meanings: [盛水或其他饮料的器具。]
+  words: [{t: 杯子}, {t: 水杯}, {t: 茶杯}, {t: 一杯}]
+  sentences: [我喝了一杯水。, 这个杯子很漂亮。]
+事:
+  readings: [shì]
+  meanings: [发生的情况或工作。]
+  words: [{t: 事情}, {t: 故事}, {t: 同事}, {t: 事故}]
+  sentences: [我有一件事要做。, 他给我讲了故事。]
+卖:
+  readings: [mài]
+  meanings: [把货物售出。]
+  words: [{t: 买卖}, {t: 卖东西}, {t: 售卖}, {t: 卖出}]
+  sentences: [他在市场卖水果。, 这家店卖衣服。]
+到:
+  readings: [dào]
+  meanings: [抵达或去往。]
+  words: [{t: 到来}, {t: 到达}, {t: 看到}, {t: 到家}]
+  sentences: [我昨天到家很晚。, 春天到了。]
+非:
+  readings: [fēi]
+  meanings: [不是或表示程度很高。]
+  words: [{t: 非常}, {t: 非但}, {t: 除非}, {t: 是非}]
+  sentences: [今天天气非常好。, 除非下雨，否则我去。]
+些:
+  readings: [xiē]
+  meanings: [表示少量。]
+  words: [{t: 一些}, {t: 有些}, {t: 这些}, {t: 那些}]
+  sentences: [我买了一些苹果。, 这些人来自南方。]
+果:
+  readings: [guǒ]
+  meanings: [植物结出的籽实或结局。]
+  words: [{t: 水果}, {t: 苹果}, {t: 结果}, {t: 果园}]
+  sentences: [这种果实很好吃。, 果园里有很多苹果树。]
+国:
+  readings: [guó]
+  meanings: [有共同文化和边界的地方。]
+  words: [{t: 国家}, {t: 中国}, {t: 外国}, {t: 国旗}]
+  sentences: [中国是一个大国。, 外国朋友来参观学校。]
+呢:
+  readings: [ne]
+  meanings: [表示疑问或停顿的语气词。]
+  words: [{t: 什么呢, pinyin: "shén me ne"}, {t: 是呢, pinyin: "shì ne"}, {t: 好呢, pinyin: "hǎo ne"}]
+  sentences: [你在干什么呢？, 他是老师呢。]
+知:
+  readings: [zhī]
+  meanings: [明白或了解。]
+  words: [{t: 知道}, {t: 知识}, {t: 通知}, {t: 知己}]
+  sentences: [我知道答案。, 我们要学习知识。]
+服:
+  readings: [fú]
+  meanings: [穿戴或听从。]
+  words: [{t: 衣服}, {t: 舒服}, {t: 服从}, {t: 服务}]
+  sentences: [这件衣服很舒服。, 大家要服从安排。]
+宜:
+  readings: [yí]
+  meanings: [合适或应当。]
+  words: [{t: 便宜}, {t: 适宜}, {t: 宜人}, {t: 权宜}]
+  sentences: [这家店的东西便宜。, 这个办法很适宜。]
+房:
+  readings: [fáng]
+  meanings: [供人居住的建筑物。]
+  words: [{t: 房子}, {t: 房间}, {t: 书房}, {t: 楼房}]
+  sentences: [我家的房子很大。, 书房里有很多书。]
+视:
+  readings: [shì]
+  meanings: [看或看待。]
+  words: [{t: 电视}, {t: 视力}, {t: 重视}, {t: 轻视}]
+  sentences: [我每天看电视。, 老师看重我们的意见。]
+茶:
+  readings: [chá]
+  meanings: [一种常见饮品或灌木。]
+  words: [{t: 喝茶}, {t: 茶杯}, {t: 茶叶}, {t: 奶茶}]
+  sentences: [我早上喝茶。, 这个茶杯很漂亮。]
+要:
+  readings: [yào]
+  meanings: [需求或希望。]
+  words: [{t: 要紧}, {t: 重要}, {t: 需要}, {t: 只要}]
+  sentences: [这件事很重要。, 我需要一本书。]
+面:
+  readings: [miàn]
+  meanings: [脸或物体的表层。]
+  words: [{t: 面包}, {t: 见面}, {t: 外面}, {t: 桌面}]
+  sentences: [我早上吃面包。, 我们明天见面。]
+点:
+  readings: [diǎn]
+  meanings: [少量或时间的单位。]
+  words: [{t: 一点}, {t: 点心}, {t: 几点}, {t: 重点}]
+  sentences: [我买了一点水果。, 现在几点？]
+贵:
+  readings: [guì]
+  meanings: [价格高或值得尊重。]
+  words: [{t: 贵重}, {t: 宝贵}, {t: 昂贵}, {t: 贵族}]
+  sentences: [这件衣服太贵了。, 时间很宝贵。]
+哪:
+  readings: [nǎ]
+  meanings: [表示疑问，指不确定的对象。]
+  words: [{t: 哪里}, {t: 哪个}, {t: 哪些}, {t: 哪儿}]
+  sentences: [你在哪里工作？, 哪个杯子是你的？]
+钟:
+  readings: [zhōng]
+  meanings: [计时器或时间点。]
+  words: [{t: 钟表}, {t: 分钟}, {t: 钟头}, {t: 闹钟}]
+  sentences: [现在几点钟？, 我等了十分钟。]
+怎:
+  readings: [zěn]
+  meanings: [询问方式或原因。]
+  words: [{t: 怎么}, {t: 怎样}, {t: 怎么办}]
+  sentences: [你怎么来了？, 这件事怎么办？]
+便:
+  readings: [biàn, pián]
+  by_reading:
+    biàn:
+      meanings: [容易或顺带。]
+      words: [{t: 方便}, {t: 便利}, {t: 随便}, {t: 以便}]
+      sentences: [这里交通很方便。, 请随便坐。]
+    pián:
+      meanings: [价格低。]
+      words: [{t: 便宜, pinyin: "pián yi"}, {t: 便宜货, pinyin: "pián yi huò"}]
+      sentences: [这里的苹果很便宜。, 这件衣服很便宜。]
+很:
+  readings: [hěn]
+  meanings: [表示程度高。]
+  words: [{t: 很好}, {t: 很多}, {t: 很快}, {t: 很高}]
+  sentences: [他很好。, 这里有很多人。]
+亮:
+  readings: [liàng]
+  meanings: [光线充足或显露出来。]
+  words: [{t: 明亮}, {t: 亮光}, {t: 漂亮}, {t: 亮出}]
+  sentences: [教室很明亮。, 她长得很漂亮。]
+前:
+  readings: [qián]
+  meanings: [时间或位置在先。]
+  words: [{t: 前面}, {t: 以前}, {t: 前进}, {t: 眼前}]
+  sentences: [我以前住在这里。, 学校在前面。]
+穿:
+  readings: [chuān]
+  meanings: [把衣服套在身上。]
+  words: [{t: 穿衣}, {t: 穿上}, {t: 穿过}, {t: 穿好}]
+  sentences: [我穿上外套。, 他穿着校服。]
+客:
+  readings: [kè]
+  meanings: [来访的人。]
+  words: [{t: 客人}, {t: 客观}, {t: 做客}, {t: 乘客}]
+  sentences: [家里来了客人。, 乘客请上车。]
+语:
+  readings: [yǔ]
+  meanings: [人说的话或一种表达系统。]
+  words: [{t: 汉语}, {t: 语言}, {t: 语文}, {t: 英语}]
+  sentences: [我学习汉语。, 语言很重要。]
+孩:
+  readings: [hái]
+  meanings: [儿童。]
+  words: [{t: 孩子}, {t: 小孩}, {t: 女孩}, {t: 男孩}]
+  sentences: [孩子在公园玩。, 她是一个女孩。]
+院:
+  readings: [yuàn]
+  meanings: [房屋周围的空地或机构。]
+  words: [{t: 院子}, {t: 医院}, {t: 学院}, {t: 院长}]
+  sentences: [院子里有很多花。, 他在医院工作。]
+给:
+  readings: [gěi, jǐ]
+  by_reading:
+    gěi:
+      meanings: [交付或替别人做。]
+      words: [{t: 给钱, pinyin: "gěi qián"}, {t: 送给, pinyin: "sòng gěi"}, {t: 交给, pinyin: "jiāo gěi"}]
+      sentences: [我给他一本书。, 妈妈给我做饭。]
+    jǐ:
+      meanings: [供应或充足。]
+      words: [{t: 给予, pinyin: "jǐ yǔ"}, {t: 供给, pinyin: "gōng jǐ"}, {t: 自给, pinyin: "zì jǐ"}]
+      sentences: [我们要给予帮助。, 这里粮食能够自给。]
+班:
+  readings: [bān]
+  meanings: [组织或工作的时间段。]
+  words: [{t: 班级}, {t: 上班}, {t: 下班}, {t: 班车}]
+  sentences: [我每天上班。, 我们班有二十人。]
+起:
+  readings: [qǐ]
+  meanings: [由下向上或开始。]
+  words: [{t: 起床}, {t: 起来}, {t: 起飞}, {t: 一起}]
+  sentences: [我每天六点起床。, 我们一起去。]
+都:
+  readings: [dōu, dū]
+  by_reading:
+    dōu:
+      meanings: [表示全体或甚至。]
+      words: [{t: 都是}, {t: 全都}, {t: 都会}, {t: 都好}]
+      sentences: [我们都是学生。, 同学们全都到了。]
+    dū:
+      meanings: [国家的中心或大城市。]
+      words: [{t: 首都, pinyin: "shǒu dū"}, {t: 都市, pinyin: "dū shì"}, {t: 大都, pinyin: "dà dū"}]
+      sentences: [首都是国家的中心。, 这是一座繁华的都市。]
+热:
+  readings: [rè]
+  meanings: [温度高或喜欢。]
+  words: [{t: 天气热}, {t: 热水}, {t: 热闹}, {t: 热爱}]
+  sentences: [今天天气很热。, 我喝了一杯热水。]
+真:
+  readings: [zhēn]
+  meanings: [确实或不假。]
+  words: [{t: 真正}, {t: 认真}, {t: 真的}, {t: 真心}]
+  sentences: [他真的来了。, 他学习很认真。]
+校:
+  readings: [xiào, jiào]
+  by_reading:
+    xiào:
+      meanings: [进行教育的场所。]
+      words: [{t: 学校}, {t: 校长}, {t: 校服}, {t: 校园}]
+      sentences: [我在学校学习。, 校长在开会。]
+    jiào:
+      meanings: [核对或订正。]
+      words: [{t: 校对, pinyin: "jiào duì"}, {t: 校正, pinyin: "jiào zhèng"}]
+      sentences: [请校对这篇文章。, 这个数字需要校正。]
+样:
+  readings: [yàng]
+  meanings: [形状或种类。]
+  words: [{t: 样子}, {t: 同样}, {t: 一样}, {t: 样品}]
+  sentences: [这个样子很好看。, 我们一样高。]
+桌:
+  readings: [zhuō]
+  meanings: [有平面和腿的家具。]
+  words: [{t: 桌子}, {t: 书桌}, {t: 饭桌}, {t: 桌面}]
+  sentences: [桌上有一本书。, 我们在饭桌旁聊天。]
+钱:
+  readings: [qián]
+  meanings: [买东西用的货币。]
+  words: [{t: 金钱}, {t: 花钱}, {t: 价钱}, {t: 钱包}]
+  sentences: [我没有钱。, 这个价钱很贵。]
+租:
+  readings: [zū]
+  meanings: [付钱借用别人的东西。]
+  words: [{t: 租房子}, {t: 租车}, {t: 出租}, {t: 租金}]
+  sentences: [我租了一间房。, 这里可以租车。]
+候:
+  readings: [hòu]
+  meanings: [等待或时节。]
+  words: [{t: 时候}, {t: 等候}, {t: 气候}, {t: 问候}]
+  sentences: [你什么时候来？, 我们在门口等候。]
+息:
+  readings: [xī]
+  meanings: [停歇或音讯。]
+  words: [{t: 休息}, {t: 消息}, {t: 叹息}, {t: 利息}]
+  sentences: [工作后要歇一会儿。, 我听到了好消息。]
+脑:
+  readings: [nǎo]
+  meanings: [人或动物的思维器官。]
+  words: [{t: 大脑}, {t: 头脑}, {t: 电脑}, {t: 脑袋}]
+  sentences: [电脑放在桌上。, 他头脑很聪明。]
+高:
+  readings: [gāo]
+  meanings: [距离大或水平超出一般。]
+  words: [{t: 高兴}, {t: 高度}, {t: 高山}, {t: 长高}]
+  sentences: [我今天很高兴。, 这座山很高。]
+病:
+  readings: [bìng]
+  meanings: [身体不舒服。]
+  words: [{t: 生病}, {t: 病人}, {t: 疾病}, {t: 看病}]
+  sentences: [他生病了。, 医生给病人看病。]
+请:
+  readings: [qǐng]
+  meanings: [要求或邀约。]
+  words: [{t: 请客}, {t: 请求}, {t: 请假}, {t: 请坐}]
+  sentences: [请坐。, 我请他吃饭。]
+课:
+  readings: [kè]
+  meanings: [教学的科目或段落。]
+  words: [{t: 课文}, {t: 上课}, {t: 下课}, {t: 课本}]
+  sentences: [我们上午上课。, 这篇课文很难。]
+谁:
+  readings: [shuí]
+  meanings: [询问人。]
+  words: [{t: 是谁}, {t: 谁的}, {t: 谁家}, {t: 谁都}]
+  sentences: [你是谁？, 谁的书包在这里？]
+能:
+  readings: [néng]
+  meanings: [有本领或被允许。]
+  words: [{t: 能够}, {t: 可能}, {t: 能力}, {t: 能干}]
+  sentences: [我能帮你。, 他能力很强。]
+菜:
+  readings: [cài]
+  meanings: [可做副食品的各种植物。]
+  words: [{t: 蔬菜}, {t: 炒菜}, {t: 菜市场}, {t: 白菜}]
+  sentences: [我买了一些蔬菜。, 妈妈炒菜很好吃。]
+常:
+  readings: [cháng]
+  meanings: [屡次或一般。]
+  words: [{t: 经常}, {t: 平常}, {t: 常常}, {t: 正常}]
+  sentences: [我经常去图书馆。, 这是平常的事。]
+晚:
+  readings: [wǎn]
+  meanings: [时间靠后或入夜以后。]
+  words: [{t: 晚上}, {t: 晚安}, {t: 早晚}, {t: 晚年}]
+  sentences: [我晚上看电视。, 时间晚了。]
+唱:
+  readings: [chàng]
+  meanings: [按曲调发出声音。]
+  words: [{t: 唱歌}, {t: 合唱}, {t: 歌唱}, {t: 唱戏}]
+  sentences: [她喜欢唱歌。, 大家一起合唱。]
+第:
+  readings: [dì]
+  meanings: [表示次序。]
+  words: [{t: 第一}, {t: 第二}, {t: 第三}, {t: 第几}]
+  sentences: [他是第一名。, 你住在第几层？]
+做:
+  readings: [zuò]
+  meanings: [从事某种劳动。]
+  words: [{t: 做饭}, {t: 做工}, {t: 做客}, {t: 做事}]
+  sentences: [妈妈在做饭。, 他做事很认真。]
+您:
+  readings: [nín]
+  meanings: [对人的尊称。]
+  words: [{t: 您好, pinyin: "nín hǎo"}, {t: 您的, pinyin: "nín de"}, {t: 您老, pinyin: "nín lǎo"}]
+  sentences: [您好，请进。, 您的书在这里。]
+商:
+  readings: [shāng]
+  meanings: [做买卖或讨论。]
+  words: [{t: 商店}, {t: 商人}, {t: 商品}, {t: 商量}]
+  sentences: [这家商店很大。, 我们商量一下。]
+蛋:
+  readings: [dàn]
+  meanings: [鸟兽或禽类产下的卵。]
+  words: [{t: 鸡蛋}, {t: 蛋糕}, {t: 鸭蛋}, {t: 蛋白}]
+  sentences: [这个蛋很大。, 她买了蛋糕。]
+超:
+  readings: [chāo]
+  meanings: [越过或高出。]
+  words: [{t: 超市}, {t: 超过}, {t: 超级}, {t: 超人}]
+  sentences: [我在超市买东西。, 这个数字超过了十。]
+喜:
+  readings: [xǐ]
+  meanings: [高兴或爱好。]
+  words: [{t: 喜欢}, {t: 喜爱}, {t: 喜事}, {t: 恭喜}]
+  sentences: [我喜欢音乐。, 他家有喜事。]
+椅:
+  readings: [yǐ]
+  meanings: [有靠背的坐具。]
+  words: [{t: 椅子}, {t: 座椅}, {t: 木椅}, {t: 靠椅}]
+  sentences: [请坐在椅子上。, 这把椅子很舒服。]
+喂:
+  readings: [wèi]
+  meanings: [给东西吃或呼喊对方。]
+  words: [{t: 喂食}, {t: 喂养}, {t: 喂饭}]
+  sentences: [妈妈喂孩子吃饭。, 喂，你在哪里？]
+道:
+  readings: [dào]
+  meanings: [路或讲述。]
+  words: [{t: 道路}, {t: 知道}, {t: 道理}, {t: 道歉}]
+  sentences: [我知道这件事。, 这条路很平。]
+谢:
+  readings: [xiè]
+  meanings: [感激或认错。]
+  words: [{t: 谢谢}, {t: 感谢}, {t: 道谢}, {t: 谢绝}]
+  sentences: [谢谢你帮我。, 我向他道谢。]
+想:
+  readings: [xiǎng]
+  meanings: [思考或希望。]
+  words: [{t: 思想}, {t: 想念}, {t: 想法}, {t: 想家}]
+  sentences: [我想去北京。, 我很想念家人。]
+零:
+  readings: [líng]
+  meanings: [数字空位或少量。]
+  words: [{t: 零钱}, {t: 零食}, {t: 零点}, {t: 零下}]
+  sentences: [我有一些零钱。, 今天零下五度。]
+睡:
+  readings: [shuì]
+  meanings: [闭眼休息。]
+  words: [{t: 睡觉}, {t: 睡着}, {t: 入睡}, {t: 睡眠}]
+  sentences: [我每天十点睡觉。, 孩子睡着了。]
+新:
+  readings: [xīn]
+  meanings: [刚出现或没有用过的。]
+  words: [{t: 新年}, {t: 新书}, {t: 新鲜}, {t: 全新}]
+  sentences: [我买了一本新书。, 新年快到了。]
+歌:
+  readings: [gē]
+  meanings: [可以唱的乐曲。]
+  words: [{t: 唱歌}, {t: 歌曲}, {t: 民歌}, {t: 歌声}]
+  sentences: [她唱了一首歌。, 这首歌很好听。]
+漂:
+  readings: [piāo, piǎo, piào]
+  by_reading:
+    piāo:
+      meanings: [浮在水面上。]
+      words: [{t: 漂浮, pinyin: "piāo fú"}, {t: 漂流, pinyin: "piāo liú"}]
+      sentences: [树叶漂在水上。, 小船漂向远方。]
+    piǎo:
+      meanings: [用水冲洗使变白。]
+      words: [{t: 漂洗, pinyin: "piǎo xǐ"}, {t: 漂白, pinyin: "piǎo bái"}]
+      sentences: [妈妈在漂洗衣服。, 这块布漂白了。]
+    piào:
+      meanings: [好看。]
+      words: [{t: 漂亮, pinyin: "piào liang"}, {t: 漂漂亮亮, pinyin: "piào piào liàng liàng"}]
+      sentences: [这朵花很漂亮。, 她穿得很漂亮。]
+题:
+  readings: [tí]
+  meanings: [需要解答的功课。]
+  words: [{t: 题目}, {t: 问题}, {t: 做题}, {t: 标题}]
+  sentences: [这道题很难。, 我写完了题目。]
+影:
+  readings: [yǐng]
+  meanings: [光线被挡后形成的暗像。]
+  words: [{t: 电影}, {t: 影子}, {t: 影响}, {t: 身影}]
+  sentences: [我们去看电影。, 树上有一个影子。]

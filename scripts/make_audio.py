@@ -25,7 +25,7 @@ from common import (  # noqa: E402
     load_catalog,
     load_char_files,
 )
-from pinyin_util import clean, to_numeric  # noqa: E402
+from pinyin_util import clean, is_valid_syllable, to_numeric  # noqa: E402
 
 VOICE = "zh-CN-XiaoxiaoNeural"
 
@@ -51,13 +51,14 @@ def collect_needed() -> tuple[dict[str, dict[str, object]], list[str]]:
     candidates: dict[str, dict[str, object]] = {}
     singles: dict[str, str] = {}
     for entry in catalog["chars"]:
-        py = clean(entry["pinyin"][0])
-        key = to_numeric(py)
-        if not key:
-            continue
-        if len(entry["pinyin"]) == 1:
-            singles.setdefault(py, entry["char"])
-        candidates.setdefault(key, {"pinyin": py, "numeric": key, "representative": ""})
+        for raw in entry["pinyin"]:
+            py = clean(raw)
+            key = to_numeric(py)
+            if not key or not is_valid_syllable(py) or any(c.isdigit() for c in py):
+                continue
+            if len(entry["pinyin"]) == 1:
+                singles.setdefault(py, entry["char"])
+            candidates.setdefault(key, {"pinyin": py, "numeric": key, "representative": ""})
     # 已撰写稿件中的全部读音（多音字各读音、轻声）
     authored = load_char_files()
     for entry in authored.values():
@@ -65,7 +66,7 @@ def collect_needed() -> tuple[dict[str, dict[str, object]], list[str]]:
             continue
         for reading in entry.get("readings", []):
             py = clean(reading.get("pinyin", ""))
-            if not py:
+            if not py or not is_valid_syllable(py) or any(c.isdigit() for c in py):
                 continue
             key = to_numeric(py)
             candidates.setdefault(key, {"pinyin": py, "numeric": key, "representative": ""})
@@ -76,6 +77,12 @@ def collect_needed() -> tuple[dict[str, dict[str, object]], list[str]]:
     for key, item in sorted(candidates.items()):
         py = str(item["pinyin"])
         rep = PREFERRED_REPRESENTATIVE.get(py) or singles.get(py)
+        if not rep:
+            # 多音字的生僻读音：从已生成条目中找一个该读音的代表字
+            for entry in authored.values():
+                if any(clean(str(r.get("pinyin", ""))) == py for r in entry.get("readings", [])):
+                    rep = entry["char"]
+                    break
         if not rep:
             skipped.append(key)
             continue
