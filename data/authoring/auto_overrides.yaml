@@ -1121,3 +1121,34 @@
       meanings: [摇动或鼓动。]
       words: [{t: 扇风, pinyin: "shān fēng"}, {t: 扇动, pinyin: "shān dòng"}, {t: 扇凉, pinyin: "shān liáng"}]
       sentences: [妈妈给我扇风。, 他轻轻扇动扇子。]
+亡:
+  readings: [wáng]
+  meanings: [失去或不在了。]
+  words: [{t: 伤亡}, {t: 灭亡}, {t: 逃亡}, {t: 亡命}]
+  sentences: [这次事故没有人员伤亡。, 那个国家最后灭亡了。]
+嘛:
+  readings: [má, ma]
+  meanings: [表示语气或道理明显。]
+  words: [{t: 干嘛, pinyin: "gàn má"}, {t: 喇嘛, pinyin: "lǎ ma"}, {t: 好嘛, pinyin: "hǎo ma"}, {t: 是嘛, pinyin: "shì ma"}]
+  sentences: [你干嘛生气？, 没问题，我当然同意嘛。]
+塔:
+  readings: [tǎ]
+  meanings: [高耸的建筑。]
+  words: [{t: 金字塔}, {t: 佛塔}, {t: 水塔}, {t: 灯塔}]
+  sentences: [金字塔的尖端指向天空。, 埃及的金字塔非常有名。]
+帝:
+  readings: [dì]
+  meanings: [君主或最高统治者。]
+  words: [{t: 皇帝}, {t: 帝国}, {t: 帝王}, {t: 帝制}]
+  sentences: [这个帝国存在了几百年。, 他是古代的皇帝。]
+粘:
+  readings: [zhān, nián]
+  by_reading:
+    zhān:
+      meanings: [用胶或糊状物贴上。]
+      words: [{t: 粘住, pinyin: "zhān zhù"}, {t: 粘贴, pinyin: "zhān tiē"}, {t: 粘上, pinyin: "zhān shàng"}]
+      sentences: [他把海报粘在墙上。, 这张纸粘住了。]
+    nián:
+      meanings: [像胶一样发稠的性质。]
+      words: [{t: 粘液, pinyin: "nián yè"}, {t: 粘稠, pinyin: "nián chóu"}, {t: 粘性, pinyin: "nián xìng"}]
+      sentences: [这种液体很粘稠。, 糯米有粘性。]

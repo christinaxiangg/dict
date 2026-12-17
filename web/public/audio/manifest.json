@@ -719,7 +719,7 @@
     },
     "ci1": {
       "pinyin": "cī",
-      "representative": "刺",
+      "representative": "差",
       "file": "audio/ci1.mp3"
     },
     "ci2": {
@@ -1101,6 +1101,11 @@
       "pinyin": "é",
       "representative": "讹",
       "file": "audio/e2.mp3"
+    },
+    "e3": {
+      "pinyin": "ě",
+      "representative": "恶",
+      "file": "audio/e3.mp3"
     },
     "e4": {
       "pinyin": "è",
@@ -1651,6 +1656,11 @@
       "pinyin": "héng",
       "representative": "恒",
       "file": "audio/heng2.mp3"
+    },
+    "heng4": {
+      "pinyin": "hèng",
+      "representative": "横",
+      "file": "audio/heng4.mp3"
     },
     "hong1": {
       "pinyin": "hōng",
@@ -3792,6 +3802,11 @@
       "representative": "嗓",
       "file": "audio/sang3.mp3"
     },
+    "sang4": {
+      "pinyin": "sàng",
+      "representative": "丧",
+      "file": "audio/sang4.mp3"
+    },
     "sao1": {
       "pinyin": "sāo",
       "representative": "搔",
@@ -4522,6 +4537,11 @@
       "representative": "唾",
       "file": "audio/tuo4.mp3"
     },
+    "wa": {
+      "pinyin": "wa",
+      "representative": "哇",
+      "file": "audio/wa.mp3"
+    },
     "wa1": {
       "pinyin": "wā",
       "representative": "挖",
@@ -5172,6 +5192,11 @@
       "representative": "月",
       "file": "audio/yue4.mp3"
     },
+    "yun1": {
+      "pinyin": "yūn",
+      "representative": "晕",
+      "file": "audio/yun1.mp3"
+    },
     "yun2": {
       "pinyin": "yún",
       "representative": "云",
@@ -5668,7 +5693,6 @@
     "chuai4",
     "da",
     "dei3",
-    "e3",
     "er",
     "ga1",
     "ge3",
@@ -5676,7 +5700,6 @@
     "ha4",
     "hai1",
     "hang4",
-    "heng4",
     "hng",
     "hong3",
     "hong4",
@@ -5706,14 +5729,11 @@
     "pie3",
     "qiang4",
     "rang1",
-    "sang4",
     "shou2",
     "shua4",
     "suo4",
     "tun4",
-    "wa",
     "yo",
-    "yun1",
     "za3",
     "ze4",
     "zhe",

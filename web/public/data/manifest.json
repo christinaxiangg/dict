@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "buildId": "a882e49604b4",
+  "buildId": "c40c9419b337",
   "date": "2026-12-17",
   "index": {
-    "file": "data/index.993487034b.json",
+    "file": "data/index.9f55d1d01c.json",
     "version": 1,
-    "sha256": "993487034b7175ecda6bd0358337c2de0bfe5e6e4f1e17d2098d51f761b044ca",
-    "bytes": 271435
+    "sha256": "9f55d1d01c0dd7f27831bae67eb26952f08c7c44d8d2b3c9f98061293363c6c6",
+    "bytes": 270701
   },
   "counts": {
     "catalog": 3500,
-    "published": 1529,
-    "placeholder": 1971,
-    "strokes": 1529,
-    "audio": 1133,
-    "wordShards": 2654,
-    "shards": 79
+    "published": 1940,
+    "placeholder": 1560,
+    "strokes": 1940,
+    "audio": 1138,
+    "wordShards": 2666,
+    "shards": 80
   },
   "chars": [
     {
@@ -182,6 +182,16 @@
       ]
     },
     {
+      "char": "丧",
+      "file": "data/chars/4e27.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "sāng",
+        "sàng"
+      ]
+    },
+    {
       "char": "个",
       "file": "data/chars/4e2a.json",
       "level": "1",
@@ -207,6 +217,15 @@
       "strokes": 4,
       "readings": [
         "fēng"
+      ]
+    },
+    {
+      "char": "串",
+      "file": "data/chars/4e32.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "chuàn"
       ]
     },
     {
@@ -290,6 +309,15 @@
       "strokes": 3,
       "readings": [
         "zhī"
+      ]
+    },
+    {
+      "char": "乌",
+      "file": "data/chars/4e4c.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "wū"
       ]
     },
     {
@@ -430,6 +458,15 @@
       ]
     },
     {
+      "char": "予",
+      "file": "data/chars/4e88.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "yǔ"
+      ]
+    },
+    {
       "char": "争",
       "file": "data/chars/4e89.json",
       "level": "4",
@@ -502,6 +539,15 @@
       ]
     },
     {
+      "char": "井",
+      "file": "data/chars/4e95.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "jǐng"
+      ]
+    },
+    {
       "char": "亚",
       "file": "data/chars/4e9a.json",
       "level": "4",
@@ -517,6 +563,15 @@
       "strokes": 8,
       "readings": [
         "xiē"
+      ]
+    },
+    {
+      "char": "亡",
+      "file": "data/chars/4ea1.json",
+      "level": "6",
+      "strokes": 3,
+      "readings": [
+        "wáng"
       ]
     },
     {
@@ -647,6 +702,15 @@
       ]
     },
     {
+      "char": "仓",
+      "file": "data/chars/4ed3.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "cāng"
+      ]
+    },
+    {
       "char": "仔",
       "file": "data/chars/4ed4.json",
       "level": "4",
@@ -663,6 +727,15 @@
       "strokes": 5,
       "readings": [
         "tā"
+      ]
+    },
+    {
+      "char": "仗",
+      "file": "data/chars/4ed7.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "zhàng"
       ]
     },
     {
@@ -703,12 +776,30 @@
       ]
     },
     {
+      "char": "仪",
+      "file": "data/chars/4eea.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "yí"
+      ]
+    },
+    {
       "char": "们",
       "file": "data/chars/4eec.json",
       "level": "1",
       "strokes": 5,
       "readings": [
         "men"
+      ]
+    },
+    {
+      "char": "仰",
+      "file": "data/chars/4ef0.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "yǎng"
       ]
     },
     {
@@ -987,6 +1078,15 @@
       ]
     },
     {
+      "char": "佩",
+      "file": "data/chars/4f69.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pèi"
+      ]
+    },
+    {
       "char": "佳",
       "file": "data/chars/4f73.json",
       "level": "5",
@@ -1002,6 +1102,15 @@
       "strokes": 8,
       "readings": [
         "shǐ"
+      ]
+    },
+    {
+      "char": "侄",
+      "file": "data/chars/4f84.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "zhí"
       ]
     },
     {
@@ -1030,6 +1139,15 @@
       "strokes": 8,
       "readings": [
         "yī"
+      ]
+    },
+    {
+      "char": "侧",
+      "file": "data/chars/4fa7.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "cè"
       ]
     },
     {
@@ -1097,6 +1215,15 @@
       ]
     },
     {
+      "char": "俱",
+      "file": "data/chars/4ff1.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "jù"
+      ]
+    },
+    {
       "char": "倍",
       "file": "data/chars/500d.json",
       "level": "4",
@@ -1152,6 +1279,15 @@
       ]
     },
     {
+      "char": "倾",
+      "file": "data/chars/503e.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "qīng"
+      ]
+    },
+    {
       "char": "假",
       "file": "data/chars/5047.json",
       "level": "3",
@@ -1198,6 +1334,24 @@
       ]
     },
     {
+      "char": "偷",
+      "file": "data/chars/5077.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "tōu"
+      ]
+    },
+    {
+      "char": "偿",
+      "file": "data/chars/507f.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "cháng"
+      ]
+    },
+    {
       "char": "傅",
       "file": "data/chars/5085.json",
       "level": "4",
@@ -1213,6 +1367,15 @@
       "strokes": 12,
       "readings": [
         "bàng"
+      ]
+    },
+    {
+      "char": "储",
+      "file": "data/chars/50a8.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "chǔ"
       ]
     },
     {
@@ -1387,6 +1550,15 @@
       ]
     },
     {
+      "char": "兰",
+      "file": "data/chars/5170.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "lán"
+      ]
+    },
+    {
       "char": "共",
       "file": "data/chars/5171.json",
       "level": "3",
@@ -1412,6 +1584,15 @@
       "readings": [
         "xīng",
         "xìng"
+      ]
+    },
+    {
+      "char": "兵",
+      "file": "data/chars/5175.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "bīng"
       ]
     },
     {
@@ -1448,6 +1629,15 @@
       "strokes": 9,
       "readings": [
         "yǎng"
+      ]
+    },
+    {
+      "char": "兼",
+      "file": "data/chars/517c.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "jiān"
       ]
     },
     {
@@ -1643,6 +1833,15 @@
       ]
     },
     {
+      "char": "凡",
+      "file": "data/chars/51e1.json",
+      "level": "6",
+      "strokes": 3,
+      "readings": [
+        "fán"
+      ]
+    },
+    {
       "char": "凭",
       "file": "data/chars/51ed.json",
       "level": "5",
@@ -1679,6 +1878,15 @@
       ]
     },
     {
+      "char": "击",
+      "file": "data/chars/51fb.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "jī"
+      ]
+    },
+    {
       "char": "刀",
       "file": "data/chars/5200.json",
       "level": "4",
@@ -1704,6 +1912,15 @@
       "readings": [
         "qiē",
         "qiè"
+      ]
+    },
+    {
+      "char": "刊",
+      "file": "data/chars/520a.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "kān"
       ]
     },
     {
@@ -1836,6 +2053,25 @@
       ]
     },
     {
+      "char": "券",
+      "file": "data/chars/5238.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "quàn"
+      ]
+    },
+    {
+      "char": "刹",
+      "file": "data/chars/5239.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "chà",
+        "shā"
+      ]
+    },
+    {
       "char": "刺",
       "file": "data/chars/523a.json",
       "level": "5",
@@ -1860,6 +2096,15 @@
       "strokes": 9,
       "readings": [
         "qián"
+      ]
+    },
+    {
+      "char": "剑",
+      "file": "data/chars/5251.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "jiàn"
       ]
     },
     {
@@ -1896,6 +2141,15 @@
       "strokes": 11,
       "readings": [
         "fù"
+      ]
+    },
+    {
+      "char": "割",
+      "file": "data/chars/5272.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "gē"
       ]
     },
     {
@@ -1953,6 +2207,15 @@
       ]
     },
     {
+      "char": "劣",
+      "file": "data/chars/52a3.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "liè"
+      ]
+    },
+    {
       "char": "动",
       "file": "data/chars/52a8.json",
       "level": "2",
@@ -1989,6 +2252,16 @@
       ]
     },
     {
+      "char": "劲",
+      "file": "data/chars/52b2.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "jìn",
+        "jìng"
+      ]
+    },
+    {
       "char": "劳",
       "file": "data/chars/52b3.json",
       "level": "5",
@@ -2016,6 +2289,15 @@
       ]
     },
     {
+      "char": "勉",
+      "file": "data/chars/52c9.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "miǎn"
+      ]
+    },
+    {
       "char": "勤",
       "file": "data/chars/52e4.json",
       "level": "5",
@@ -2034,12 +2316,30 @@
       ]
     },
     {
+      "char": "匀",
+      "file": "data/chars/5300.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "yún"
+      ]
+    },
+    {
       "char": "包",
       "file": "data/chars/5305.json",
       "level": "1",
       "strokes": 5,
       "readings": [
         "bāo"
+      ]
+    },
+    {
+      "char": "匆",
+      "file": "data/chars/5306.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "cōng"
       ]
     },
     {
@@ -2527,6 +2827,15 @@
       ]
     },
     {
+      "char": "叙",
+      "file": "data/chars/53d9.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "xù"
+      ]
+    },
+    {
       "char": "口",
       "file": "data/chars/53e3.json",
       "level": "1",
@@ -2682,6 +2991,24 @@
       ]
     },
     {
+      "char": "吉",
+      "file": "data/chars/5409.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "jí"
+      ]
+    },
+    {
+      "char": "吊",
+      "file": "data/chars/540a.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "diào"
+      ]
+    },
+    {
       "char": "同",
       "file": "data/chars/540c.json",
       "level": "1",
@@ -2710,6 +3037,16 @@
       ]
     },
     {
+      "char": "吐",
+      "file": "data/chars/5410.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "tǔ",
+        "tù"
+      ]
+    },
+    {
       "char": "向",
       "file": "data/chars/5411.json",
       "level": "3",
@@ -2719,12 +3056,31 @@
       ]
     },
     {
+      "char": "吓",
+      "file": "data/chars/5413.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "xià",
+        "hè"
+      ]
+    },
+    {
       "char": "吗",
       "file": "data/chars/5417.json",
       "level": "1",
       "strokes": 6,
       "readings": [
         "ma"
+      ]
+    },
+    {
+      "char": "吞",
+      "file": "data/chars/541e.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "tūn"
       ]
     },
     {
@@ -2774,6 +3130,15 @@
       ]
     },
     {
+      "char": "启",
+      "file": "data/chars/542f.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "qǐ"
+      ]
+    },
+    {
       "char": "吵",
       "file": "data/chars/5435.json",
       "level": "5",
@@ -2808,6 +3173,24 @@
       "readings": [
         "yā",
         "ya"
+      ]
+    },
+    {
+      "char": "呆",
+      "file": "data/chars/5446.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "dāi"
+      ]
+    },
+    {
+      "char": "呈",
+      "file": "data/chars/5448.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "chéng"
       ]
     },
     {
@@ -2943,6 +3326,16 @@
       "strokes": 9,
       "readings": [
         "pǐn"
+      ]
+    },
+    {
+      "char": "哇",
+      "file": "data/chars/54c7.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "wā",
+        "wa"
       ]
     },
     {
@@ -3094,6 +3487,15 @@
       ]
     },
     {
+      "char": "啦",
+      "file": "data/chars/5566.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "lā"
+      ]
+    },
+    {
       "char": "喂",
       "file": "data/chars/5582.json",
       "level": "1",
@@ -3139,12 +3541,30 @@
       ]
     },
     {
+      "char": "喷",
+      "file": "data/chars/55b7.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "pēn"
+      ]
+    },
+    {
       "char": "喻",
       "file": "data/chars/55bb.json",
       "level": "5",
       "strokes": 12,
       "readings": [
         "yù"
+      ]
+    },
+    {
+      "char": "嗓",
+      "file": "data/chars/55d3.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "sǎng"
       ]
     },
     {
@@ -3166,6 +3586,25 @@
       ]
     },
     {
+      "char": "嘛",
+      "file": "data/chars/561b.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "má",
+        "ma"
+      ]
+    },
+    {
+      "char": "嘲",
+      "file": "data/chars/5632.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "cháo"
+      ]
+    },
+    {
       "char": "嘴",
       "file": "data/chars/5634.json",
       "level": "3",
@@ -3175,12 +3614,30 @@
       ]
     },
     {
+      "char": "嘿",
+      "file": "data/chars/563f.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "hēi"
+      ]
+    },
+    {
       "char": "器",
       "file": "data/chars/5668.json",
       "level": "5",
       "strokes": 16,
       "readings": [
         "qì"
+      ]
+    },
+    {
+      "char": "噪",
+      "file": "data/chars/566a.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "zào"
       ]
     },
     {
@@ -3280,6 +3737,15 @@
       "strokes": 10,
       "readings": [
         "yuán"
+      ]
+    },
+    {
+      "char": "圈",
+      "file": "data/chars/5708.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "quān"
       ]
     },
     {
@@ -3384,6 +3850,33 @@
       ]
     },
     {
+      "char": "坛",
+      "file": "data/chars/575b.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "tán"
+      ]
+    },
+    {
+      "char": "坡",
+      "file": "data/chars/5761.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pō"
+      ]
+    },
+    {
+      "char": "垂",
+      "file": "data/chars/5782.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "chuí"
+      ]
+    },
+    {
       "char": "垃",
       "file": "data/chars/5783.json",
       "level": "4",
@@ -3399,6 +3892,16 @@
       "strokes": 9,
       "readings": [
         "xíng"
+      ]
+    },
+    {
+      "char": "埋",
+      "file": "data/chars/57cb.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "mái",
+        "mán"
       ]
     },
     {
@@ -3474,6 +3977,26 @@
       ]
     },
     {
+      "char": "塔",
+      "file": "data/chars/5854.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "tǎ"
+      ]
+    },
+    {
+      "char": "塞",
+      "file": "data/chars/585e.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "sāi",
+        "sài",
+        "sè"
+      ]
+    },
+    {
       "char": "填",
       "file": "data/chars/586b.json",
       "level": "4",
@@ -3510,12 +4033,39 @@
       ]
     },
     {
+      "char": "壁",
+      "file": "data/chars/58c1.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "bì"
+      ]
+    },
+    {
+      "char": "壤",
+      "file": "data/chars/58e4.json",
+      "level": "6",
+      "strokes": 20,
+      "readings": [
+        "rǎng"
+      ]
+    },
+    {
       "char": "士",
       "file": "data/chars/58eb.json",
       "level": "1",
       "strokes": 3,
       "readings": [
         "shì"
+      ]
+    },
+    {
+      "char": "壮",
+      "file": "data/chars/58ee.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "zhuàng"
       ]
     },
     {
@@ -3656,6 +4206,15 @@
       ]
     },
     {
+      "char": "央",
+      "file": "data/chars/592e.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "yāng"
+      ]
+    },
+    {
       "char": "失",
       "file": "data/chars/5931.json",
       "level": "4",
@@ -3672,6 +4231,34 @@
       "readings": [
         "tóu",
         "tou"
+      ]
+    },
+    {
+      "char": "夸",
+      "file": "data/chars/5938.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "kuā"
+      ]
+    },
+    {
+      "char": "夹",
+      "file": "data/chars/5939.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "jiā",
+        "jiá"
+      ]
+    },
+    {
+      "char": "夺",
+      "file": "data/chars/593a.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "duó"
       ]
     },
     {
@@ -3694,12 +4281,40 @@
       ]
     },
     {
+      "char": "奉",
+      "file": "data/chars/5949.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "fèng"
+      ]
+    },
+    {
       "char": "奋",
       "file": "data/chars/594b.json",
       "level": "4",
       "strokes": 8,
       "readings": [
         "fèn"
+      ]
+    },
+    {
+      "char": "奏",
+      "file": "data/chars/594f.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "zòu"
+      ]
+    },
+    {
+      "char": "奔",
+      "file": "data/chars/5954.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "bēn",
+        "bèn"
       ]
     },
     {
@@ -3767,6 +4382,15 @@
       ]
     },
     {
+      "char": "妆",
+      "file": "data/chars/5986.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "zhuāng"
+      ]
+    },
+    {
       "char": "妇",
       "file": "data/chars/5987.json",
       "level": "5",
@@ -3782,6 +4406,24 @@
       "strokes": 6,
       "readings": [
         "mā"
+      ]
+    },
+    {
+      "char": "妙",
+      "file": "data/chars/5999.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "miào"
+      ]
+    },
+    {
+      "char": "妨",
+      "file": "data/chars/59a8.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "fáng"
       ]
     },
     {
@@ -3839,6 +4481,15 @@
       ]
     },
     {
+      "char": "委",
+      "file": "data/chars/59d4.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "wěi"
+      ]
+    },
+    {
       "char": "姥",
       "file": "data/chars/59e5.json",
       "level": "5",
@@ -3854,6 +4505,15 @@
       "strokes": 9,
       "readings": [
         "yí"
+      ]
+    },
+    {
+      "char": "姻",
+      "file": "data/chars/59fb.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "yīn"
       ]
     },
     {
@@ -3875,6 +4535,15 @@
       ]
     },
     {
+      "char": "娃",
+      "file": "data/chars/5a03.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "wá"
+      ]
+    },
+    {
       "char": "娘",
       "file": "data/chars/5a18.json",
       "level": "4",
@@ -3890,6 +4559,15 @@
       "strokes": 10,
       "readings": [
         "yú"
+      ]
+    },
+    {
+      "char": "娶",
+      "file": "data/chars/5a36.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "qǔ"
       ]
     },
     {
@@ -3911,6 +4589,15 @@
       ]
     },
     {
+      "char": "婴",
+      "file": "data/chars/5a74.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yīng"
+      ]
+    },
+    {
       "char": "媒",
       "file": "data/chars/5a92.json",
       "level": "5",
@@ -3920,12 +4607,48 @@
       ]
     },
     {
+      "char": "媳",
+      "file": "data/chars/5ab3.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "xí"
+      ]
+    },
+    {
+      "char": "嫁",
+      "file": "data/chars/5ac1.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "jià"
+      ]
+    },
+    {
+      "char": "嫌",
+      "file": "data/chars/5acc.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "xián"
+      ]
+    },
+    {
       "char": "子",
       "file": "data/chars/5b50.json",
       "level": "1",
       "strokes": 3,
       "readings": [
         "zǐ"
+      ]
+    },
+    {
+      "char": "孕",
+      "file": "data/chars/5b55.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "yùn"
       ]
     },
     {
@@ -3965,6 +4688,15 @@
       ]
     },
     {
+      "char": "孤",
+      "file": "data/chars/5b64.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "gū"
+      ]
+    },
+    {
       "char": "学",
       "file": "data/chars/5b66.json",
       "level": "1",
@@ -3992,6 +4724,15 @@
       ]
     },
     {
+      "char": "宅",
+      "file": "data/chars/5b85.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "zhái"
+      ]
+    },
+    {
       "char": "守",
       "file": "data/chars/5b88.json",
       "level": "5",
@@ -4016,6 +4757,24 @@
       "strokes": 7,
       "readings": [
         "wán"
+      ]
+    },
+    {
+      "char": "宏",
+      "file": "data/chars/5b8f.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "hóng"
+      ]
+    },
+    {
+      "char": "官",
+      "file": "data/chars/5b98.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "guān"
       ]
     },
     {
@@ -4064,6 +4823,15 @@
       ]
     },
     {
+      "char": "审",
+      "file": "data/chars/5ba1.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "shěn"
+      ]
+    },
+    {
       "char": "客",
       "file": "data/chars/5ba2.json",
       "level": "1",
@@ -4091,12 +4859,39 @@
       ]
     },
     {
+      "char": "宫",
+      "file": "data/chars/5bab.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "gōng"
+      ]
+    },
+    {
       "char": "害",
       "file": "data/chars/5bb3.json",
       "level": "3",
       "strokes": 10,
       "readings": [
         "hài"
+      ]
+    },
+    {
+      "char": "宴",
+      "file": "data/chars/5bb4.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yàn"
+      ]
+    },
+    {
+      "char": "宵",
+      "file": "data/chars/5bb5.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "xiāo"
       ]
     },
     {
@@ -4145,6 +4940,15 @@
       ]
     },
     {
+      "char": "寂",
+      "file": "data/chars/5bc2.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jì"
+      ]
+    },
+    {
       "char": "寄",
       "file": "data/chars/5bc4.json",
       "level": "4",
@@ -4190,12 +4994,30 @@
       ]
     },
     {
+      "char": "寞",
+      "file": "data/chars/5bde.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "mò"
+      ]
+    },
+    {
       "char": "察",
       "file": "data/chars/5bdf.json",
       "level": "4",
       "strokes": 14,
       "readings": [
         "chá"
+      ]
+    },
+    {
+      "char": "寸",
+      "file": "data/chars/5bf8.json",
+      "level": "6",
+      "strokes": 3,
+      "readings": [
+        "cùn"
       ]
     },
     {
@@ -4226,12 +5048,30 @@
       ]
     },
     {
+      "char": "寿",
+      "file": "data/chars/5bff.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "shòu"
+      ]
+    },
+    {
       "char": "封",
       "file": "data/chars/5c01.json",
       "level": "3",
       "strokes": 9,
       "readings": [
         "fēng"
+      ]
+    },
+    {
+      "char": "射",
+      "file": "data/chars/5c04.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "shè"
       ]
     },
     {
@@ -4282,6 +5122,33 @@
       ]
     },
     {
+      "char": "尖",
+      "file": "data/chars/5c16.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "jiān"
+      ]
+    },
+    {
+      "char": "尘",
+      "file": "data/chars/5c18.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "chén"
+      ]
+    },
+    {
+      "char": "尚",
+      "file": "data/chars/5c1a.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "shàng"
+      ]
+    },
+    {
       "char": "尝",
       "file": "data/chars/5c1d.json",
       "level": "3",
@@ -4300,12 +5167,30 @@
       ]
     },
     {
+      "char": "尬",
+      "file": "data/chars/5c2c.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "gà"
+      ]
+    },
+    {
       "char": "就",
       "file": "data/chars/5c31.json",
       "level": "2",
       "strokes": 12,
       "readings": [
         "jiù"
+      ]
+    },
+    {
+      "char": "尴",
+      "file": "data/chars/5c34.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "gān"
       ]
     },
     {
@@ -4365,6 +5250,15 @@
       ]
     },
     {
+      "char": "屈",
+      "file": "data/chars/5c48.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "qū"
+      ]
+    },
+    {
       "char": "届",
       "file": "data/chars/5c4a.json",
       "level": "5",
@@ -4411,6 +5305,15 @@
       ]
     },
     {
+      "char": "履",
+      "file": "data/chars/5c65.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "lǚ"
+      ]
+    },
+    {
       "char": "山",
       "file": "data/chars/5c71.json",
       "level": "3",
@@ -4426,6 +5329,69 @@
       "strokes": 6,
       "readings": [
         "suì"
+      ]
+    },
+    {
+      "char": "岗",
+      "file": "data/chars/5c97.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "gǎng"
+      ]
+    },
+    {
+      "char": "岛",
+      "file": "data/chars/5c9b.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "dǎo"
+      ]
+    },
+    {
+      "char": "岸",
+      "file": "data/chars/5cb8.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "àn"
+      ]
+    },
+    {
+      "char": "峰",
+      "file": "data/chars/5cf0.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "fēng"
+      ]
+    },
+    {
+      "char": "崇",
+      "file": "data/chars/5d07.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "chóng"
+      ]
+    },
+    {
+      "char": "崭",
+      "file": "data/chars/5d2d.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "zhǎn"
+      ]
+    },
+    {
+      "char": "州",
+      "file": "data/chars/5dde.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "zhōu"
       ]
     },
     {
@@ -4462,6 +5428,15 @@
       "strokes": 4,
       "readings": [
         "jù"
+      ]
+    },
+    {
+      "char": "巩",
+      "file": "data/chars/5de9.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "gǒng"
       ]
     },
     {
@@ -4549,6 +5524,15 @@
       ]
     },
     {
+      "char": "帆",
+      "file": "data/chars/5e06.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "fān"
+      ]
+    },
+    {
       "char": "师",
       "file": "data/chars/5e08.json",
       "level": "1",
@@ -4564,6 +5548,15 @@
       "strokes": 7,
       "readings": [
         "xī"
+      ]
+    },
+    {
+      "char": "帝",
+      "file": "data/chars/5e1d.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "dì"
       ]
     },
     {
@@ -4676,6 +5669,15 @@
       ]
     },
     {
+      "char": "幻",
+      "file": "data/chars/5e7b.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "huàn"
+      ]
+    },
+    {
       "char": "幼",
       "file": "data/chars/5e7c.json",
       "level": "5",
@@ -4700,6 +5702,15 @@
       "strokes": 3,
       "readings": [
         "guǎng"
+      ]
+    },
+    {
+      "char": "庄",
+      "file": "data/chars/5e84.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "zhuāng"
       ]
     },
     {
@@ -4776,6 +5787,15 @@
       ]
     },
     {
+      "char": "庞",
+      "file": "data/chars/5e9e.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "páng"
+      ]
+    },
+    {
       "char": "度",
       "file": "data/chars/5ea6.json",
       "level": "4",
@@ -4813,6 +5833,15 @@
       ]
     },
     {
+      "char": "廊",
+      "file": "data/chars/5eca.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "láng"
+      ]
+    },
+    {
       "char": "延",
       "file": "data/chars/5ef6.json",
       "level": "5",
@@ -4837,6 +5866,15 @@
       "strokes": 4,
       "readings": [
         "kāi"
+      ]
+    },
+    {
+      "char": "异",
+      "file": "data/chars/5f02.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "yì"
       ]
     },
     {
@@ -4895,6 +5933,15 @@
       ]
     },
     {
+      "char": "弥",
+      "file": "data/chars/5f25.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "mí"
+      ]
+    },
+    {
       "char": "弯",
       "file": "data/chars/5f2f.json",
       "level": "5",
@@ -4931,6 +5978,15 @@
         "qiáng",
         "qiǎng",
         "jiàng"
+      ]
+    },
+    {
+      "char": "归",
+      "file": "data/chars/5f52.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "guī"
       ]
     },
     {
@@ -5016,6 +6072,15 @@
       ]
     },
     {
+      "char": "径",
+      "file": "data/chars/5f84.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "jìng"
+      ]
+    },
+    {
       "char": "待",
       "file": "data/chars/5f85.json",
       "level": "4",
@@ -5043,6 +6108,15 @@
       ]
     },
     {
+      "char": "徒",
+      "file": "data/chars/5f92.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "tú"
+      ]
+    },
+    {
       "char": "得",
       "file": "data/chars/5f97.json",
       "level": "1",
@@ -5053,12 +6127,30 @@
       ]
     },
     {
+      "char": "循",
+      "file": "data/chars/5faa.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "xún"
+      ]
+    },
+    {
       "char": "微",
       "file": "data/chars/5fae.json",
       "level": "4",
       "strokes": 13,
       "readings": [
         "wēi"
+      ]
+    },
+    {
+      "char": "德",
+      "file": "data/chars/5fb7.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "dé"
       ]
     },
     {
@@ -5125,6 +6217,15 @@
       ]
     },
     {
+      "char": "忧",
+      "file": "data/chars/5fe7.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "yōu"
+      ]
+    },
+    {
       "char": "快",
       "file": "data/chars/5feb.json",
       "level": "2",
@@ -5179,12 +6280,30 @@
       ]
     },
     {
+      "char": "怒",
+      "file": "data/chars/6012.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "nù"
+      ]
+    },
+    {
       "char": "怕",
       "file": "data/chars/6015.json",
       "level": "3",
       "strokes": 8,
       "readings": [
         "pà"
+      ]
+    },
+    {
+      "char": "怜",
+      "file": "data/chars/601c.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "lián"
       ]
     },
     {
@@ -5269,6 +6388,15 @@
       ]
     },
     {
+      "char": "恨",
+      "file": "data/chars/6068.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "hèn"
+      ]
+    },
+    {
       "char": "恭",
       "file": "data/chars/606d.json",
       "level": "5",
@@ -5284,6 +6412,26 @@
       "strokes": 10,
       "readings": [
         "xī"
+      ]
+    },
+    {
+      "char": "恰",
+      "file": "data/chars/6070.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "qià"
+      ]
+    },
+    {
+      "char": "恶",
+      "file": "data/chars/6076.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "è",
+        "wù",
+        "ě"
       ]
     },
     {
@@ -5333,12 +6481,30 @@
       ]
     },
     {
+      "char": "患",
+      "file": "data/chars/60a3.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "huàn"
+      ]
+    },
+    {
       "char": "您",
       "file": "data/chars/60a8.json",
       "level": "1",
       "strokes": 11,
       "readings": [
         "nín"
+      ]
+    },
+    {
+      "char": "悲",
+      "file": "data/chars/60b2.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "bēi"
       ]
     },
     {
@@ -5360,6 +6526,15 @@
       ]
     },
     {
+      "char": "惑",
+      "file": "data/chars/60d1.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "huò"
+      ]
+    },
+    {
       "char": "惜",
       "file": "data/chars/60dc.json",
       "level": "4",
@@ -5378,6 +6553,24 @@
       ]
     },
     {
+      "char": "惧",
+      "file": "data/chars/60e7.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jù"
+      ]
+    },
+    {
+      "char": "惩",
+      "file": "data/chars/60e9.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "chéng"
+      ]
+    },
+    {
       "char": "惯",
       "file": "data/chars/60ef.json",
       "level": "3",
@@ -5393,6 +6586,15 @@
       "strokes": 13,
       "readings": [
         "xiǎng"
+      ]
+    },
+    {
+      "char": "愁",
+      "file": "data/chars/6101.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "chóu"
       ]
     },
     {
@@ -5420,6 +6622,15 @@
       "strokes": 13,
       "readings": [
         "gǎn"
+      ]
+    },
+    {
+      "char": "愤",
+      "file": "data/chars/6124.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "fèn"
       ]
     },
     {
@@ -5531,6 +6742,15 @@
       ]
     },
     {
+      "char": "戒",
+      "file": "data/chars/6212.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "jiè"
+      ]
+    },
+    {
       "char": "或",
       "file": "data/chars/6216.json",
       "level": "3",
@@ -5555,6 +6775,15 @@
       "strokes": 11,
       "readings": [
         "qī"
+      ]
+    },
+    {
+      "char": "截",
+      "file": "data/chars/622a.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "jié"
       ]
     },
     {
@@ -5622,6 +6851,26 @@
       ]
     },
     {
+      "char": "扎",
+      "file": "data/chars/624e.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "zā",
+        "zhā",
+        "zhá"
+      ]
+    },
+    {
+      "char": "扑",
+      "file": "data/chars/6251.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "pū"
+      ]
+    },
+    {
       "char": "打",
       "file": "data/chars/6253.json",
       "level": "1",
@@ -5638,6 +6887,15 @@
       "strokes": 5,
       "readings": [
         "rēng"
+      ]
+    },
+    {
+      "char": "托",
+      "file": "data/chars/6258.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "tuō"
       ]
     },
     {
@@ -5684,6 +6942,15 @@
       "strokes": 6,
       "readings": [
         "yáng"
+      ]
+    },
+    {
+      "char": "扭",
+      "file": "data/chars/626d.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "niǔ"
       ]
     },
     {
@@ -5750,6 +7017,15 @@
       ]
     },
     {
+      "char": "抄",
+      "file": "data/chars/6284.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "chāo"
+      ]
+    },
+    {
       "char": "把",
       "file": "data/chars/628a.json",
       "level": "3",
@@ -5757,6 +7033,15 @@
       "readings": [
         "bǎ",
         "bà"
+      ]
+    },
+    {
+      "char": "抑",
+      "file": "data/chars/6291.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "yì"
       ]
     },
     {
@@ -5778,6 +7063,15 @@
       ]
     },
     {
+      "char": "抗",
+      "file": "data/chars/6297.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "kàng"
+      ]
+    },
+    {
       "char": "折",
       "file": "data/chars/6298.json",
       "level": "4",
@@ -5786,6 +7080,15 @@
         "zhē",
         "zhé",
         "shé"
+      ]
+    },
+    {
+      "char": "抛",
+      "file": "data/chars/629b.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "pāo"
       ]
     },
     {
@@ -5816,6 +7119,15 @@
       ]
     },
     {
+      "char": "披",
+      "file": "data/chars/62ab.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pī"
+      ]
+    },
+    {
       "char": "抬",
       "file": "data/chars/62ac.json",
       "level": "4",
@@ -5831,6 +7143,15 @@
       "strokes": 8,
       "readings": [
         "bào"
+      ]
+    },
+    {
+      "char": "抵",
+      "file": "data/chars/62b5.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "dǐ"
       ]
     },
     {
@@ -5889,12 +7210,30 @@
       ]
     },
     {
+      "char": "拐",
+      "file": "data/chars/62d0.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "guǎi"
+      ]
+    },
+    {
       "char": "拒",
       "file": "data/chars/62d2.json",
       "level": "4",
       "strokes": 7,
       "readings": [
         "jù"
+      ]
+    },
+    {
+      "char": "拔",
+      "file": "data/chars/62d4.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "bá"
       ]
     },
     {
@@ -5916,12 +7255,39 @@
       ]
     },
     {
+      "char": "拜",
+      "file": "data/chars/62dc.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "bài"
+      ]
+    },
+    {
+      "char": "拟",
+      "file": "data/chars/62df.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "nǐ"
+      ]
+    },
+    {
       "char": "拥",
       "file": "data/chars/62e5.json",
       "level": "5",
       "strokes": 8,
       "readings": [
         "yōng"
+      ]
+    },
+    {
+      "char": "拦",
+      "file": "data/chars/62e6.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "lán"
       ]
     },
     {
@@ -6025,6 +7391,15 @@
       ]
     },
     {
+      "char": "挖",
+      "file": "data/chars/6316.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "wā"
+      ]
+    },
+    {
       "char": "挡",
       "file": "data/chars/6321.json",
       "level": "5",
@@ -6062,6 +7437,15 @@
       ]
     },
     {
+      "char": "挫",
+      "file": "data/chars/632b.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "cuò"
+      ]
+    },
+    {
       "char": "挺",
       "file": "data/chars/633a.json",
       "level": "3",
@@ -6071,12 +7455,30 @@
       ]
     },
     {
+      "char": "捉",
+      "file": "data/chars/6349.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhuō"
+      ]
+    },
+    {
       "char": "捐",
       "file": "data/chars/6350.json",
       "level": "5",
       "strokes": 10,
       "readings": [
         "juān"
+      ]
+    },
+    {
+      "char": "捕",
+      "file": "data/chars/6355.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "bǔ"
       ]
     },
     {
@@ -6107,12 +7509,30 @@
       ]
     },
     {
+      "char": "捧",
+      "file": "data/chars/6367.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "pěng"
+      ]
+    },
+    {
       "char": "据",
       "file": "data/chars/636e.json",
       "level": "3",
       "strokes": 11,
       "readings": [
         "jù"
+      ]
+    },
+    {
+      "char": "捷",
+      "file": "data/chars/6377.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jié"
       ]
     },
     {
@@ -6143,12 +7563,30 @@
       ]
     },
     {
+      "char": "掏",
+      "file": "data/chars/638f.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "tāo"
+      ]
+    },
+    {
       "char": "排",
       "file": "data/chars/6392.json",
       "level": "4",
       "strokes": 11,
       "readings": [
         "pái"
+      ]
+    },
+    {
+      "char": "探",
+      "file": "data/chars/63a2.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "tàn"
       ]
     },
     {
@@ -6225,6 +7663,15 @@
       ]
     },
     {
+      "char": "援",
+      "file": "data/chars/63f4.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "yuán"
+      ]
+    },
+    {
       "char": "搜",
       "file": "data/chars/641c.json",
       "level": "5",
@@ -6252,12 +7699,39 @@
       ]
     },
     {
+      "char": "搭",
+      "file": "data/chars/642d.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "dā"
+      ]
+    },
+    {
+      "char": "携",
+      "file": "data/chars/643a.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "xié"
+      ]
+    },
+    {
       "char": "摄",
       "file": "data/chars/6444.json",
       "level": "4",
       "strokes": 13,
       "readings": [
         "shè"
+      ]
+    },
+    {
+      "char": "摆",
+      "file": "data/chars/6446.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "bǎi"
       ]
     },
     {
@@ -6288,6 +7762,15 @@
       ]
     },
     {
+      "char": "摩",
+      "file": "data/chars/6469.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "mó"
+      ]
+    },
+    {
       "char": "摸",
       "file": "data/chars/6478.json",
       "level": "5",
@@ -6297,12 +7780,40 @@
       ]
     },
     {
+      "char": "撑",
+      "file": "data/chars/6491.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "chēng"
+      ]
+    },
+    {
+      "char": "撒",
+      "file": "data/chars/6492.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "sā",
+        "sǎ"
+      ]
+    },
+    {
       "char": "撞",
       "file": "data/chars/649e.json",
       "level": "5",
       "strokes": 15,
       "readings": [
         "zhuàng"
+      ]
+    },
+    {
+      "char": "撤",
+      "file": "data/chars/64a4.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "chè"
       ]
     },
     {
@@ -6366,6 +7877,15 @@
       "strokes": 7,
       "readings": [
         "gǎi"
+      ]
+    },
+    {
+      "char": "攻",
+      "file": "data/chars/653b.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "gōng"
       ]
     },
     {
@@ -6598,12 +8118,30 @@
       ]
     },
     {
+      "char": "旋",
+      "file": "data/chars/65cb.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "xuán"
+      ]
+    },
+    {
       "char": "族",
       "file": "data/chars/65cf.json",
       "level": "4",
       "strokes": 11,
       "readings": [
         "zú"
+      ]
+    },
+    {
+      "char": "旗",
+      "file": "data/chars/65d7.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "qí"
       ]
     },
     {
@@ -6661,12 +8199,39 @@
       ]
     },
     {
+      "char": "旬",
+      "file": "data/chars/65ec.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "xún"
+      ]
+    },
+    {
+      "char": "旱",
+      "file": "data/chars/65f1.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "hàn"
+      ]
+    },
+    {
       "char": "时",
       "file": "data/chars/65f6.json",
       "level": "1",
       "strokes": 7,
       "readings": [
         "shí"
+      ]
+    },
+    {
+      "char": "昂",
+      "file": "data/chars/6602.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "áng"
       ]
     },
     {
@@ -6760,6 +8325,16 @@
       ]
     },
     {
+      "char": "晕",
+      "file": "data/chars/6655.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yùn",
+        "yūn"
+      ]
+    },
+    {
       "char": "晚",
       "file": "data/chars/665a.json",
       "level": "1",
@@ -6796,6 +8371,15 @@
       ]
     },
     {
+      "char": "晰",
+      "file": "data/chars/6670.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "xī"
+      ]
+    },
+    {
       "char": "晴",
       "file": "data/chars/6674.json",
       "level": "2",
@@ -6811,6 +8395,15 @@
       "strokes": 12,
       "readings": [
         "zhì"
+      ]
+    },
+    {
+      "char": "晾",
+      "file": "data/chars/667e.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "liàng"
       ]
     },
     {
@@ -6943,6 +8536,15 @@
       ]
     },
     {
+      "char": "朗",
+      "file": "data/chars/6717.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "lǎng"
+      ]
+    },
+    {
       "char": "望",
       "file": "data/chars/671b.json",
       "level": "2",
@@ -7016,6 +8618,15 @@
       ]
     },
     {
+      "char": "朴",
+      "file": "data/chars/6734.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "pǔ"
+      ]
+    },
+    {
       "char": "朵",
       "file": "data/chars/6735.json",
       "level": "3",
@@ -7031,6 +8642,15 @@
       "strokes": 6,
       "readings": [
         "jī"
+      ]
+    },
+    {
+      "char": "杀",
+      "file": "data/chars/6740.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "shā"
       ]
     },
     {
@@ -7115,6 +8735,15 @@
       ]
     },
     {
+      "char": "杰",
+      "file": "data/chars/6770.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "jié"
+      ]
+    },
+    {
       "char": "松",
       "file": "data/chars/677e.json",
       "level": "4",
@@ -7160,6 +8789,15 @@
       ]
     },
     {
+      "char": "枕",
+      "file": "data/chars/6795.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "zhěn"
+      ]
+    },
+    {
       "char": "林",
       "file": "data/chars/6797.json",
       "level": "4",
@@ -7175,6 +8813,33 @@
       "strokes": 8,
       "readings": [
         "guǒ"
+      ]
+    },
+    {
+      "char": "枝",
+      "file": "data/chars/679d.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "zhī"
+      ]
+    },
+    {
+      "char": "枪",
+      "file": "data/chars/67aa.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "qiāng"
+      ]
+    },
+    {
+      "char": "枯",
+      "file": "data/chars/67af.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "kū"
       ]
     },
     {
@@ -7205,6 +8870,15 @@
       ]
     },
     {
+      "char": "柔",
+      "file": "data/chars/67d4.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "róu"
+      ]
+    },
+    {
       "char": "柜",
       "file": "data/chars/67dc.json",
       "level": "5",
@@ -7224,6 +8898,15 @@
       ]
     },
     {
+      "char": "柴",
+      "file": "data/chars/67f4.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "chái"
+      ]
+    },
+    {
       "char": "柿",
       "file": "data/chars/67ff.json",
       "level": "4",
@@ -7239,6 +8922,24 @@
       "strokes": 9,
       "readings": [
         "biāo"
+      ]
+    },
+    {
+      "char": "栋",
+      "file": "data/chars/680b.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "dòng"
+      ]
+    },
+    {
+      "char": "栏",
+      "file": "data/chars/680f.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "lán"
       ]
     },
     {
@@ -7261,12 +8962,30 @@
       ]
     },
     {
+      "char": "株",
+      "file": "data/chars/682a.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhū"
+      ]
+    },
+    {
       "char": "样",
       "file": "data/chars/6837.json",
       "level": "1",
       "strokes": 10,
       "readings": [
         "yàng"
+      ]
+    },
+    {
+      "char": "核",
+      "file": "data/chars/6838.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "hé"
       ]
     },
     {
@@ -7342,6 +9061,24 @@
       ]
     },
     {
+      "char": "梁",
+      "file": "data/chars/6881.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "liáng"
+      ]
+    },
+    {
+      "char": "梅",
+      "file": "data/chars/6885.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "méi"
+      ]
+    },
+    {
       "char": "梦",
       "file": "data/chars/68a6.json",
       "level": "4",
@@ -7369,6 +9106,15 @@
       ]
     },
     {
+      "char": "械",
+      "file": "data/chars/68b0.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "xiè"
+      ]
+    },
+    {
       "char": "检",
       "file": "data/chars/68c0.json",
       "level": "3",
@@ -7378,12 +9124,48 @@
       ]
     },
     {
+      "char": "棉",
+      "file": "data/chars/68c9.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "mián"
+      ]
+    },
+    {
+      "char": "棋",
+      "file": "data/chars/68cb.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "qí"
+      ]
+    },
+    {
+      "char": "棍",
+      "file": "data/chars/68cd.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "gùn"
+      ]
+    },
+    {
       "char": "棒",
       "file": "data/chars/68d2.json",
       "level": "4",
       "strokes": 12,
       "readings": [
         "bàng"
+      ]
+    },
+    {
+      "char": "棕",
+      "file": "data/chars/68d5.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "zōng"
       ]
     },
     {
@@ -7423,6 +9205,24 @@
       ]
     },
     {
+      "char": "椎",
+      "file": "data/chars/690e.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "zhuī"
+      ]
+    },
+    {
+      "char": "椒",
+      "file": "data/chars/6912.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "jiāo"
+      ]
+    },
+    {
       "char": "楚",
       "file": "data/chars/695a.json",
       "level": "3",
@@ -7450,6 +9250,15 @@
       ]
     },
     {
+      "char": "榜",
+      "file": "data/chars/699c.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "bǎng"
+      ]
+    },
+    {
       "char": "模",
       "file": "data/chars/6a21.json",
       "level": "5",
@@ -7457,6 +9266,16 @@
       "readings": [
         "mó",
         "mú"
+      ]
+    },
+    {
+      "char": "横",
+      "file": "data/chars/6a2a.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "héng",
+        "hèng"
       ]
     },
     {
@@ -7532,12 +9351,39 @@
       ]
     },
     {
+      "char": "欲",
+      "file": "data/chars/6b32.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yù"
+      ]
+    },
+    {
+      "char": "欺",
+      "file": "data/chars/6b3a.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "qī"
+      ]
+    },
+    {
       "char": "款",
       "file": "data/chars/6b3e.json",
       "level": "5",
       "strokes": 12,
       "readings": [
         "kuǎn"
+      ]
+    },
+    {
+      "char": "歇",
+      "file": "data/chars/6b47.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "xiē"
       ]
     },
     {
@@ -7605,6 +9451,15 @@
       ]
     },
     {
+      "char": "歪",
+      "file": "data/chars/6b6a.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "wāi"
+      ]
+    },
+    {
       "char": "死",
       "file": "data/chars/6b7b.json",
       "level": "4",
@@ -7620,6 +9475,24 @@
       "strokes": 10,
       "readings": [
         "shū"
+      ]
+    },
+    {
+      "char": "残",
+      "file": "data/chars/6b8b.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "cán"
+      ]
+    },
+    {
+      "char": "殖",
+      "file": "data/chars/6b96.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "zhí"
       ]
     },
     {
@@ -7650,6 +9523,15 @@
       ]
     },
     {
+      "char": "毒",
+      "file": "data/chars/6bd2.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "dú"
+      ]
+    },
+    {
       "char": "比",
       "file": "data/chars/6bd4.json",
       "level": "2",
@@ -7677,6 +9559,15 @@
       ]
     },
     {
+      "char": "毫",
+      "file": "data/chars/6beb.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "háo"
+      ]
+    },
+    {
       "char": "氏",
       "file": "data/chars/6c0f.json",
       "level": "4",
@@ -7701,6 +9592,24 @@
       "strokes": 4,
       "readings": [
         "qì"
+      ]
+    },
+    {
+      "char": "氛",
+      "file": "data/chars/6c1b.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "fēn"
+      ]
+    },
+    {
+      "char": "氧",
+      "file": "data/chars/6c27.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yǎng"
       ]
     },
     {
@@ -7804,12 +9713,30 @@
       ]
     },
     {
+      "char": "汰",
+      "file": "data/chars/6c70.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "tài"
+      ]
+    },
+    {
       "char": "汽",
       "file": "data/chars/6c7d.json",
       "level": "3",
       "strokes": 7,
       "readings": [
         "qì"
+      ]
+    },
+    {
+      "char": "沃",
+      "file": "data/chars/6c83.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "wò"
       ]
     },
     {
@@ -7913,6 +9840,25 @@
       ]
     },
     {
+      "char": "泡",
+      "file": "data/chars/6ce1.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pào",
+        "pāo"
+      ]
+    },
+    {
+      "char": "泥",
+      "file": "data/chars/6ce5.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "ní"
+      ]
+    },
+    {
       "char": "注",
       "file": "data/chars/6ce8.json",
       "level": "3",
@@ -7949,6 +9895,15 @@
       ]
     },
     {
+      "char": "洁",
+      "file": "data/chars/6d01.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "jié"
+      ]
+    },
+    {
       "char": "洋",
       "file": "data/chars/6d0b.json",
       "level": "4",
@@ -7982,6 +9937,15 @@
       "strokes": 9,
       "readings": [
         "dòng"
+      ]
+    },
+    {
+      "char": "洪",
+      "file": "data/chars/6d2a.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "hóng"
       ]
     },
     {
@@ -8094,6 +10058,24 @@
       ]
     },
     {
+      "char": "浮",
+      "file": "data/chars/6d6e.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "fú"
+      ]
+    },
+    {
+      "char": "浴",
+      "file": "data/chars/6d74.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yù"
+      ]
+    },
+    {
       "char": "海",
       "file": "data/chars/6d77.json",
       "level": "3",
@@ -8109,6 +10091,24 @@
       "strokes": 10,
       "readings": [
         "xiāo"
+      ]
+    },
+    {
+      "char": "涉",
+      "file": "data/chars/6d89.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "shè"
+      ]
+    },
+    {
+      "char": "涌",
+      "file": "data/chars/6d8c.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yǒng"
       ]
     },
     {
@@ -8130,6 +10130,42 @@
       ]
     },
     {
+      "char": "液",
+      "file": "data/chars/6db2.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yè"
+      ]
+    },
+    {
+      "char": "涵",
+      "file": "data/chars/6db5.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "hán"
+      ]
+    },
+    {
+      "char": "淋",
+      "file": "data/chars/6dcb.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "lín"
+      ]
+    },
+    {
+      "char": "淘",
+      "file": "data/chars/6dd8.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "táo"
+      ]
+    },
+    {
       "char": "淡",
       "file": "data/chars/6de1.json",
       "level": "5",
@@ -8145,6 +10181,33 @@
       "strokes": 11,
       "readings": [
         "shēn"
+      ]
+    },
+    {
+      "char": "混",
+      "file": "data/chars/6df7.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "hùn"
+      ]
+    },
+    {
+      "char": "淹",
+      "file": "data/chars/6df9.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yān"
+      ]
+    },
+    {
+      "char": "添",
+      "file": "data/chars/6dfb.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "tiān"
       ]
     },
     {
@@ -8166,12 +10229,39 @@
       ]
     },
     {
+      "char": "渠",
+      "file": "data/chars/6e20.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "qú"
+      ]
+    },
+    {
+      "char": "渡",
+      "file": "data/chars/6e21.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "dù"
+      ]
+    },
+    {
       "char": "温",
       "file": "data/chars/6e29.json",
       "level": "4",
       "strokes": 12,
       "readings": [
         "wēn"
+      ]
+    },
+    {
+      "char": "港",
+      "file": "data/chars/6e2f.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "gǎng"
       ]
     },
     {
@@ -8247,6 +10337,15 @@
       ]
     },
     {
+      "char": "滴",
+      "file": "data/chars/6ef4.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "dī"
+      ]
+    },
+    {
       "char": "漂",
       "file": "data/chars/6f02.json",
       "level": "1",
@@ -8294,6 +10393,33 @@
       ]
     },
     {
+      "char": "漱",
+      "file": "data/chars/6f31.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "shù"
+      ]
+    },
+    {
+      "char": "潜",
+      "file": "data/chars/6f5c.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "qián"
+      ]
+    },
+    {
+      "char": "潮",
+      "file": "data/chars/6f6e.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "cháo"
+      ]
+    },
+    {
       "char": "澡",
       "file": "data/chars/6fa1.json",
       "level": "3",
@@ -8321,6 +10447,15 @@
       ]
     },
     {
+      "char": "灭",
+      "file": "data/chars/706d.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "miè"
+      ]
+    },
+    {
       "char": "灯",
       "file": "data/chars/706f.json",
       "level": "3",
@@ -8345,6 +10480,24 @@
       "strokes": 7,
       "readings": [
         "líng"
+      ]
+    },
+    {
+      "char": "灾",
+      "file": "data/chars/707e.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "zāi"
+      ]
+    },
+    {
+      "char": "炎",
+      "file": "data/chars/708e.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "yán"
       ]
     },
     {
@@ -8382,6 +10535,15 @@
       "strokes": 9,
       "readings": [
         "liàn"
+      ]
+    },
+    {
+      "char": "烂",
+      "file": "data/chars/70c2.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "làn"
       ]
     },
     {
@@ -8430,6 +10592,15 @@
       ]
     },
     {
+      "char": "烫",
+      "file": "data/chars/70eb.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "tàng"
+      ]
+    },
+    {
       "char": "热",
       "file": "data/chars/70ed.json",
       "level": "1",
@@ -8439,12 +10610,30 @@
       ]
     },
     {
+      "char": "焦",
+      "file": "data/chars/7126.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "jiāo"
+      ]
+    },
+    {
       "char": "然",
       "file": "data/chars/7136.json",
       "level": "2",
       "strokes": 12,
       "readings": [
         "rán"
+      ]
+    },
+    {
+      "char": "煤",
+      "file": "data/chars/7164.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "méi"
       ]
     },
     {
@@ -8499,6 +10688,24 @@
       "strokes": 16,
       "readings": [
         "rán"
+      ]
+    },
+    {
+      "char": "燥",
+      "file": "data/chars/71e5.json",
+      "level": "6",
+      "strokes": 17,
+      "readings": [
+        "zào"
+      ]
+    },
+    {
+      "char": "爆",
+      "file": "data/chars/7206.json",
+      "level": "6",
+      "strokes": 19,
+      "readings": [
+        "bào"
       ]
     },
     {
@@ -8594,6 +10801,15 @@
       ]
     },
     {
+      "char": "牢",
+      "file": "data/chars/7262.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "láo"
+      ]
+    },
+    {
       "char": "物",
       "file": "data/chars/7269.json",
       "level": "3",
@@ -8603,12 +10819,30 @@
       ]
     },
     {
+      "char": "牵",
+      "file": "data/chars/7275.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "qiān"
+      ]
+    },
+    {
       "char": "特",
       "file": "data/chars/7279.json",
       "level": "3",
       "strokes": 10,
       "readings": [
         "tè"
+      ]
+    },
+    {
+      "char": "犯",
+      "file": "data/chars/72af.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "fàn"
       ]
     },
     {
@@ -8648,12 +10882,39 @@
       ]
     },
     {
+      "char": "狠",
+      "file": "data/chars/72e0.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "hěn"
+      ]
+    },
+    {
       "char": "独",
       "file": "data/chars/72ec.json",
       "level": "5",
       "strokes": 9,
       "readings": [
         "dú"
+      ]
+    },
+    {
+      "char": "狮",
+      "file": "data/chars/72ee.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "shī"
+      ]
+    },
+    {
+      "char": "狼",
+      "file": "data/chars/72fc.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "láng"
       ]
     },
     {
@@ -8720,6 +10981,15 @@
       ]
     },
     {
+      "char": "王",
+      "file": "data/chars/738b.json",
+      "level": "6",
+      "strokes": 4,
+      "readings": [
+        "wáng"
+      ]
+    },
+    {
       "char": "玩",
       "file": "data/chars/73a9.json",
       "level": "1",
@@ -8771,6 +11041,15 @@
       "strokes": 9,
       "readings": [
         "zhēn"
+      ]
+    },
+    {
+      "char": "珠",
+      "file": "data/chars/73e0.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhū"
       ]
     },
     {
@@ -8846,6 +11125,15 @@
       ]
     },
     {
+      "char": "瓷",
+      "file": "data/chars/74f7.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "cí"
+      ]
+    },
+    {
       "char": "甚",
       "file": "data/chars/751a.json",
       "level": "4",
@@ -8874,12 +11162,30 @@
       ]
     },
     {
+      "char": "甥",
+      "file": "data/chars/7525.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "shēng"
+      ]
+    },
+    {
       "char": "用",
       "file": "data/chars/7528.json",
       "level": "3",
       "strokes": 5,
       "readings": [
         "yòng"
+      ]
+    },
+    {
+      "char": "田",
+      "file": "data/chars/7530.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "tián"
       ]
     },
     {
@@ -8937,6 +11243,15 @@
       ]
     },
     {
+      "char": "畅",
+      "file": "data/chars/7545.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "chàng"
+      ]
+    },
+    {
       "char": "界",
       "file": "data/chars/754c.json",
       "level": "3",
@@ -8952,6 +11267,15 @@
       "strokes": 10,
       "readings": [
         "liú"
+      ]
+    },
+    {
+      "char": "略",
+      "file": "data/chars/7565.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "lüè"
       ]
     },
     {
@@ -8982,12 +11306,30 @@
       ]
     },
     {
+      "char": "疫",
+      "file": "data/chars/75ab.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "yì"
+      ]
+    },
+    {
       "char": "疯",
       "file": "data/chars/75af.json",
       "level": "5",
       "strokes": 9,
       "readings": [
         "fēng"
+      ]
+    },
+    {
+      "char": "疲",
+      "file": "data/chars/75b2.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "pí"
       ]
     },
     {
@@ -9015,6 +11357,34 @@
       "strokes": 10,
       "readings": [
         "bìng"
+      ]
+    },
+    {
+      "char": "症",
+      "file": "data/chars/75c7.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhèng",
+        "zhēng"
+      ]
+    },
+    {
+      "char": "痒",
+      "file": "data/chars/75d2.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yǎng"
+      ]
+    },
+    {
+      "char": "痕",
+      "file": "data/chars/75d5.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "hén"
       ]
     },
     {
@@ -9073,6 +11443,15 @@
       ]
     },
     {
+      "char": "皇",
+      "file": "data/chars/7687.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "huáng"
+      ]
+    },
+    {
       "char": "皮",
       "file": "data/chars/76ae.json",
       "level": "4",
@@ -9109,6 +11488,15 @@
       ]
     },
     {
+      "char": "监",
+      "file": "data/chars/76d1.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "jiān"
+      ]
+    },
+    {
       "char": "盒",
       "file": "data/chars/76d2.json",
       "level": "4",
@@ -9136,12 +11524,30 @@
       ]
     },
     {
+      "char": "盛",
+      "file": "data/chars/76db.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "shèng"
+      ]
+    },
+    {
       "char": "目",
       "file": "data/chars/76ee.json",
       "level": "3",
       "strokes": 5,
       "readings": [
         "mù"
+      ]
+    },
+    {
+      "char": "盲",
+      "file": "data/chars/76f2.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "máng"
       ]
     },
     {
@@ -9164,6 +11570,15 @@
       ]
     },
     {
+      "char": "盼",
+      "file": "data/chars/76fc.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "pàn"
+      ]
+    },
+    {
       "char": "盾",
       "file": "data/chars/76fe.json",
       "level": "5",
@@ -9180,6 +11595,15 @@
       "readings": [
         "shěng",
         "xǐng"
+      ]
+    },
+    {
+      "char": "眉",
+      "file": "data/chars/7709.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "méi"
       ]
     },
     {
@@ -9230,6 +11654,15 @@
       ]
     },
     {
+      "char": "睁",
+      "file": "data/chars/7741.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "zhēng"
+      ]
+    },
+    {
       "char": "睛",
       "file": "data/chars/775b.json",
       "level": "2",
@@ -9248,6 +11681,33 @@
       ]
     },
     {
+      "char": "督",
+      "file": "data/chars/7763.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "dū"
+      ]
+    },
+    {
+      "char": "瞧",
+      "file": "data/chars/77a7.json",
+      "level": "6",
+      "strokes": 17,
+      "readings": [
+        "qiáo"
+      ]
+    },
+    {
+      "char": "瞬",
+      "file": "data/chars/77ac.json",
+      "level": "6",
+      "strokes": 17,
+      "readings": [
+        "shùn"
+      ]
+    },
+    {
       "char": "矛",
       "file": "data/chars/77db.json",
       "level": "5",
@@ -9263,6 +11723,15 @@
       "strokes": 8,
       "readings": [
         "zhī"
+      ]
+    },
+    {
+      "char": "矩",
+      "file": "data/chars/77e9.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "jǔ"
       ]
     },
     {
@@ -9311,12 +11780,30 @@
       ]
     },
     {
+      "char": "砍",
+      "file": "data/chars/780d.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "kǎn"
+      ]
+    },
+    {
       "char": "研",
       "file": "data/chars/7814.json",
       "level": "4",
       "strokes": 9,
       "readings": [
         "yán"
+      ]
+    },
+    {
+      "char": "砖",
+      "file": "data/chars/7816.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "zhuān"
       ]
     },
     {
@@ -9374,6 +11861,15 @@
       ]
     },
     {
+      "char": "碍",
+      "file": "data/chars/788d.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "ài"
+      ]
+    },
+    {
       "char": "碎",
       "file": "data/chars/788e.json",
       "level": "5",
@@ -9398,6 +11894,15 @@
       "strokes": 13,
       "readings": [
         "pèng"
+      ]
+    },
+    {
+      "char": "碳",
+      "file": "data/chars/78b3.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "tàn"
       ]
     },
     {
@@ -9428,6 +11933,15 @@
       ]
     },
     {
+      "char": "祖",
+      "file": "data/chars/7956.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "zǔ"
+      ]
+    },
+    {
       "char": "祝",
       "file": "data/chars/795d.json",
       "level": "4",
@@ -9443,6 +11957,15 @@
       "strokes": 9,
       "readings": [
         "shén"
+      ]
+    },
+    {
+      "char": "祥",
+      "file": "data/chars/7965.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "xiáng"
       ]
     },
     {
@@ -9565,6 +12088,15 @@
       ]
     },
     {
+      "char": "秩",
+      "file": "data/chars/79e9.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhì"
+      ]
+    },
+    {
       "char": "积",
       "file": "data/chars/79ef.json",
       "level": "4",
@@ -9626,6 +12158,33 @@
       "strokes": 14,
       "readings": [
         "wěn"
+      ]
+    },
+    {
+      "char": "稻",
+      "file": "data/chars/7a3b.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "dào"
+      ]
+    },
+    {
+      "char": "稼",
+      "file": "data/chars/7a3c.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "jià"
+      ]
+    },
+    {
+      "char": "稿",
+      "file": "data/chars/7a3f.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "gǎo"
       ]
     },
     {
@@ -9702,6 +12261,15 @@
       ]
     },
     {
+      "char": "竖",
+      "file": "data/chars/7ad6.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "shù"
+      ]
+    },
+    {
       "char": "站",
       "file": "data/chars/7ad9.json",
       "level": "2",
@@ -9744,6 +12312,15 @@
       "strokes": 12,
       "readings": [
         "tóng"
+      ]
+    },
+    {
+      "char": "端",
+      "file": "data/chars/7aef.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "duān"
       ]
     },
     {
@@ -9801,6 +12378,16 @@
       ]
     },
     {
+      "char": "笼",
+      "file": "data/chars/7b3c.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "lóng",
+        "lǒng"
+      ]
+    },
+    {
       "char": "等",
       "file": "data/chars/7b49.json",
       "level": "2",
@@ -9819,6 +12406,15 @@
       ]
     },
     {
+      "char": "筒",
+      "file": "data/chars/7b52.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "tǒng"
+      ]
+    },
+    {
       "char": "答",
       "file": "data/chars/7b54.json",
       "level": "3",
@@ -9829,12 +12425,39 @@
       ]
     },
     {
+      "char": "策",
+      "file": "data/chars/7b56.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "cè"
+      ]
+    },
+    {
+      "char": "筛",
+      "file": "data/chars/7b5b.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "shāi"
+      ]
+    },
+    {
       "char": "筷",
       "file": "data/chars/7b77.json",
       "level": "3",
       "strokes": 13,
       "readings": [
         "kuài"
+      ]
+    },
+    {
+      "char": "筹",
+      "file": "data/chars/7b79.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "chóu"
       ]
     },
     {
@@ -9871,6 +12494,15 @@
       "strokes": 14,
       "readings": [
         "guǎn"
+      ]
+    },
+    {
+      "char": "箭",
+      "file": "data/chars/7bad.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "jiàn"
       ]
     },
     {
@@ -9928,12 +12560,49 @@
       ]
     },
     {
+      "char": "粉",
+      "file": "data/chars/7c89.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "fěn"
+      ]
+    },
+    {
+      "char": "粒",
+      "file": "data/chars/7c92.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "lì"
+      ]
+    },
+    {
       "char": "粗",
       "file": "data/chars/7c97.json",
       "level": "4",
       "strokes": 11,
       "readings": [
         "cū"
+      ]
+    },
+    {
+      "char": "粘",
+      "file": "data/chars/7c98.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "zhān",
+        "nián"
+      ]
+    },
+    {
+      "char": "粥",
+      "file": "data/chars/7ca5.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "zhōu"
       ]
     },
     {
@@ -10059,6 +12728,15 @@
       ]
     },
     {
+      "char": "纠",
+      "file": "data/chars/7ea0.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "jiū"
+      ]
+    },
+    {
       "char": "红",
       "file": "data/chars/7ea2.json",
       "level": "2",
@@ -10092,6 +12770,24 @@
       "strokes": 6,
       "readings": [
         "jì"
+      ]
+    },
+    {
+      "char": "纯",
+      "file": "data/chars/7eaf.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "chún"
+      ]
+    },
+    {
+      "char": "纳",
+      "file": "data/chars/7eb3.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "nà"
       ]
     },
     {
@@ -10185,6 +12881,15 @@
       ]
     },
     {
+      "char": "绒",
+      "file": "data/chars/7ed2.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "róng"
+      ]
+    },
+    {
       "char": "结",
       "file": "data/chars/7ed3.json",
       "level": "3",
@@ -10201,6 +12906,15 @@
       "strokes": 9,
       "readings": [
         "rào"
+      ]
+    },
+    {
+      "char": "绘",
+      "file": "data/chars/7ed8.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "huì"
       ]
     },
     {
@@ -10314,6 +13028,15 @@
       ]
     },
     {
+      "char": "编",
+      "file": "data/chars/7f16.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "biān"
+      ]
+    },
+    {
       "char": "缩",
       "file": "data/chars/7f29.json",
       "level": "5",
@@ -10332,6 +13055,15 @@
       ]
     },
     {
+      "char": "罐",
+      "file": "data/chars/7f50.json",
+      "level": "6",
+      "strokes": 23,
+      "readings": [
+        "guàn"
+      ]
+    },
+    {
       "char": "网",
       "file": "data/chars/7f51.json",
       "level": "2",
@@ -10341,12 +13073,30 @@
       ]
     },
     {
+      "char": "罕",
+      "file": "data/chars/7f55.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "hǎn"
+      ]
+    },
+    {
       "char": "罚",
       "file": "data/chars/7f5a.json",
       "level": "5",
       "strokes": 9,
       "readings": [
         "fá"
+      ]
+    },
+    {
+      "char": "罪",
+      "file": "data/chars/7f6a.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "zuì"
       ]
     },
     {
@@ -10476,12 +13226,30 @@
       ]
     },
     {
+      "char": "耗",
+      "file": "data/chars/8017.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "hào"
+      ]
+    },
+    {
       "char": "耳",
       "file": "data/chars/8033.json",
       "level": "3",
       "strokes": 6,
       "readings": [
         "ěr"
+      ]
+    },
+    {
+      "char": "耽",
+      "file": "data/chars/803d.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "dān"
       ]
     },
     {
@@ -10585,6 +13353,33 @@
       ]
     },
     {
+      "char": "肝",
+      "file": "data/chars/809d.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "gān"
+      ]
+    },
+    {
+      "char": "肠",
+      "file": "data/chars/80a0.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "cháng"
+      ]
+    },
+    {
+      "char": "股",
+      "file": "data/chars/80a1.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "gǔ"
+      ]
+    },
+    {
       "char": "肤",
       "file": "data/chars/80a4.json",
       "level": "4",
@@ -10603,6 +13398,24 @@
       ]
     },
     {
+      "char": "肩",
+      "file": "data/chars/80a9.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "jiān"
+      ]
+    },
+    {
+      "char": "肪",
+      "file": "data/chars/80aa.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "fáng"
+      ]
+    },
+    {
       "char": "肯",
       "file": "data/chars/80af.json",
       "level": "4",
@@ -10618,6 +13431,24 @@
       "strokes": 8,
       "readings": [
         "yù"
+      ]
+    },
+    {
+      "char": "肺",
+      "file": "data/chars/80ba.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "fèi"
+      ]
+    },
+    {
+      "char": "肿",
+      "file": "data/chars/80bf.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "zhǒng"
       ]
     },
     {
@@ -10676,6 +13507,15 @@
       ]
     },
     {
+      "char": "胞",
+      "file": "data/chars/80de.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "bāo"
+      ]
+    },
+    {
       "char": "胡",
       "file": "data/chars/80e1.json",
       "level": "5",
@@ -10694,12 +13534,48 @@
       ]
     },
     {
+      "char": "胶",
+      "file": "data/chars/80f6.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "jiāo"
+      ]
+    },
+    {
+      "char": "胸",
+      "file": "data/chars/80f8.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "xiōng"
+      ]
+    },
+    {
       "char": "能",
       "file": "data/chars/80fd.json",
       "level": "1",
       "strokes": 10,
       "readings": [
         "néng"
+      ]
+    },
+    {
+      "char": "脂",
+      "file": "data/chars/8102.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhī"
+      ]
+    },
+    {
+      "char": "脆",
+      "file": "data/chars/8106.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "cuì"
       ]
     },
     {
@@ -10719,6 +13595,15 @@
       "strokes": 10,
       "readings": [
         "nǎo"
+      ]
+    },
+    {
+      "char": "脖",
+      "file": "data/chars/8116.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "bó"
       ]
     },
     {
@@ -10767,6 +13652,15 @@
       ]
     },
     {
+      "char": "腔",
+      "file": "data/chars/8154.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "qiāng"
+      ]
+    },
+    {
       "char": "腰",
       "file": "data/chars/8170.json",
       "level": "5",
@@ -10812,6 +13706,24 @@
       ]
     },
     {
+      "char": "臂",
+      "file": "data/chars/81c2.json",
+      "level": "6",
+      "strokes": 17,
+      "readings": [
+        "bì"
+      ]
+    },
+    {
+      "char": "臣",
+      "file": "data/chars/81e3.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "chén"
+      ]
+    },
+    {
       "char": "自",
       "file": "data/chars/81ea.json",
       "level": "2",
@@ -10846,6 +13758,24 @@
       "strokes": 10,
       "readings": [
         "zhì"
+      ]
+    },
+    {
+      "char": "舅",
+      "file": "data/chars/8205.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "jiù"
+      ]
+    },
+    {
+      "char": "舌",
+      "file": "data/chars/820c.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "shé"
       ]
     },
     {
@@ -10904,6 +13834,15 @@
       ]
     },
     {
+      "char": "艘",
+      "file": "data/chars/8258.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "sōu"
+      ]
+    },
+    {
       "char": "良",
       "file": "data/chars/826f.json",
       "level": "5",
@@ -10929,6 +13868,15 @@
       "readings": [
         "sè",
         "shǎi"
+      ]
+    },
+    {
+      "char": "艳",
+      "file": "data/chars/8273.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "yàn"
       ]
     },
     {
@@ -10965,6 +13913,15 @@
       "strokes": 8,
       "readings": [
         "kǔ"
+      ]
+    },
+    {
+      "char": "英",
+      "file": "data/chars/82f1.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "yīng"
       ]
     },
     {
@@ -11050,6 +14007,24 @@
       ]
     },
     {
+      "char": "菊",
+      "file": "data/chars/83ca.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jú"
+      ]
+    },
+    {
+      "char": "菌",
+      "file": "data/chars/83cc.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jūn"
+      ]
+    },
+    {
       "char": "菜",
       "file": "data/chars/83dc.json",
       "level": "1",
@@ -11105,6 +14080,15 @@
       ]
     },
     {
+      "char": "蓄",
+      "file": "data/chars/84c4.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "xù"
+      ]
+    },
+    {
       "char": "蓝",
       "file": "data/chars/84dd.json",
       "level": "3",
@@ -11140,6 +14124,24 @@
         "báo",
         "bó",
         "bò"
+      ]
+    },
+    {
+      "char": "薪",
+      "file": "data/chars/85aa.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "xīn"
+      ]
+    },
+    {
+      "char": "薯",
+      "file": "data/chars/85af.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "shǔ"
       ]
     },
     {
@@ -11189,12 +14191,39 @@
       ]
     },
     {
+      "char": "虹",
+      "file": "data/chars/8679.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "hóng"
+      ]
+    },
+    {
       "char": "虽",
       "file": "data/chars/867d.json",
       "level": "2",
       "strokes": 9,
       "readings": [
         "suī"
+      ]
+    },
+    {
+      "char": "蚁",
+      "file": "data/chars/8681.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "yǐ"
+      ]
+    },
+    {
+      "char": "蚂",
+      "file": "data/chars/8682.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "mǎ"
       ]
     },
     {
@@ -11216,6 +14245,24 @@
       ]
     },
     {
+      "char": "蜂",
+      "file": "data/chars/8702.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "fēng"
+      ]
+    },
+    {
+      "char": "蜜",
+      "file": "data/chars/871c.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "mì"
+      ]
+    },
+    {
       "char": "蝴",
       "file": "data/chars/8774.json",
       "level": "5",
@@ -11231,6 +14278,15 @@
       "strokes": 15,
       "readings": [
         "dié"
+      ]
+    },
+    {
+      "char": "融",
+      "file": "data/chars/878d.json",
+      "level": "6",
+      "strokes": 16,
+      "readings": [
+        "róng"
       ]
     },
     {
@@ -11317,12 +14373,30 @@
       ]
     },
     {
+      "char": "衰",
+      "file": "data/chars/8870.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "shuāi"
+      ]
+    },
+    {
       "char": "袋",
       "file": "data/chars/888b.json",
       "level": "4",
       "strokes": 11,
       "readings": [
         "dài"
+      ]
+    },
+    {
+      "char": "袖",
+      "file": "data/chars/8896.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "xiù"
       ]
     },
     {
@@ -11359,6 +14433,15 @@
       "strokes": 12,
       "readings": [
         "zhuāng"
+      ]
+    },
+    {
+      "char": "裕",
+      "file": "data/chars/88d5.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "yù"
       ]
     },
     {
@@ -11404,6 +14487,15 @@
       "strokes": 9,
       "readings": [
         "yào"
+      ]
+    },
+    {
+      "char": "覆",
+      "file": "data/chars/8986.json",
+      "level": "6",
+      "strokes": 18,
+      "readings": [
+        "fù"
       ]
     },
     {
@@ -11501,6 +14593,15 @@
       ]
     },
     {
+      "char": "誉",
+      "file": "data/chars/8a89.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "yù"
+      ]
+    },
+    {
       "char": "警",
       "file": "data/chars/8b66.json",
       "level": "4",
@@ -11573,6 +14674,15 @@
       ]
     },
     {
+      "char": "讯",
+      "file": "data/chars/8baf.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "xùn"
+      ]
+    },
+    {
       "char": "记",
       "file": "data/chars/8bb0.json",
       "level": "2",
@@ -11588,6 +14698,15 @@
       "strokes": 6,
       "readings": [
         "jiǎng"
+      ]
+    },
+    {
+      "char": "讶",
+      "file": "data/chars/8bb6.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "yà"
       ]
     },
     {
@@ -11726,6 +14845,15 @@
       ]
     },
     {
+      "char": "诞",
+      "file": "data/chars/8bde.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "dàn"
+      ]
+    },
+    {
       "char": "询",
       "file": "data/chars/8be2.json",
       "level": "5",
@@ -11786,6 +14914,24 @@
       "strokes": 10,
       "readings": [
         "qǐng"
+      ]
+    },
+    {
+      "char": "诸",
+      "file": "data/chars/8bf8.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zhū"
+      ]
+    },
+    {
+      "char": "诺",
+      "file": "data/chars/8bfa.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "nuò"
       ]
     },
     {
@@ -11853,12 +14999,39 @@
       ]
     },
     {
+      "char": "谐",
+      "file": "data/chars/8c10.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "xié"
+      ]
+    },
+    {
+      "char": "谓",
+      "file": "data/chars/8c13.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "wèi"
+      ]
+    },
+    {
       "char": "谢",
       "file": "data/chars/8c22.json",
       "level": "1",
       "strokes": 12,
       "readings": [
         "xiè"
+      ]
+    },
+    {
+      "char": "谦",
+      "file": "data/chars/8c26.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "qiān"
       ]
     },
     {
@@ -11886,6 +15059,15 @@
       "strokes": 11,
       "readings": [
         "xiàng"
+      ]
+    },
+    {
+      "char": "豪",
+      "file": "data/chars/8c6a.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "háo"
       ]
     },
     {
@@ -11934,6 +15116,15 @@
       ]
     },
     {
+      "char": "财",
+      "file": "data/chars/8d22.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "cái"
+      ]
+    },
+    {
       "char": "责",
       "file": "data/chars/8d23.json",
       "level": "4",
@@ -11979,12 +15170,30 @@
       ]
     },
     {
+      "char": "贫",
+      "file": "data/chars/8d2b.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pín"
+      ]
+    },
+    {
       "char": "购",
       "file": "data/chars/8d2d.json",
       "level": "4",
       "strokes": 8,
       "readings": [
         "gòu"
+      ]
+    },
+    {
+      "char": "贯",
+      "file": "data/chars/8d2f.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "guàn"
       ]
     },
     {
@@ -12003,6 +15212,24 @@
       "strokes": 9,
       "readings": [
         "guì"
+      ]
+    },
+    {
+      "char": "贷",
+      "file": "data/chars/8d37.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "dài"
+      ]
+    },
+    {
+      "char": "贸",
+      "file": "data/chars/8d38.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "mào"
       ]
     },
     {
@@ -12033,6 +15260,15 @@
       ]
     },
     {
+      "char": "赋",
+      "file": "data/chars/8d4b.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "fù"
+      ]
+    },
+    {
       "char": "赏",
       "file": "data/chars/8d4f.json",
       "level": "5",
@@ -12048,6 +15284,15 @@
       "strokes": 12,
       "readings": [
         "péi"
+      ]
+    },
+    {
+      "char": "赖",
+      "file": "data/chars/8d56.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "lài"
       ]
     },
     {
@@ -12123,6 +15368,15 @@
       ]
     },
     {
+      "char": "趁",
+      "file": "data/chars/8d81.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "chèn"
+      ]
+    },
+    {
       "char": "超",
       "file": "data/chars/8d85.json",
       "level": "1",
@@ -12177,6 +15431,24 @@
       ]
     },
     {
+      "char": "跃",
+      "file": "data/chars/8dc3.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yuè"
+      ]
+    },
+    {
+      "char": "跌",
+      "file": "data/chars/8dcc.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "diē"
+      ]
+    },
+    {
       "char": "跑",
       "file": "data/chars/8dd1.json",
       "level": "2",
@@ -12201,6 +15473,15 @@
       "strokes": 13,
       "readings": [
         "gēn"
+      ]
+    },
+    {
+      "char": "跪",
+      "file": "data/chars/8dea.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "guì"
       ]
     },
     {
@@ -12231,6 +15512,16 @@
       ]
     },
     {
+      "char": "踏",
+      "file": "data/chars/8e0f.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "tā",
+        "tà"
+      ]
+    },
+    {
       "char": "踢",
       "file": "data/chars/8e22.json",
       "level": "2",
@@ -12240,12 +15531,39 @@
       ]
     },
     {
+      "char": "踩",
+      "file": "data/chars/8e29.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "cǎi"
+      ]
+    },
+    {
+      "char": "踪",
+      "file": "data/chars/8e2a.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "zōng"
+      ]
+    },
+    {
       "char": "蹈",
       "file": "data/chars/8e48.json",
       "level": "5",
       "strokes": 17,
       "readings": [
         "dǎo"
+      ]
+    },
+    {
+      "char": "蹲",
+      "file": "data/chars/8e72.json",
+      "level": "6",
+      "strokes": 19,
+      "readings": [
+        "dūn"
       ]
     },
     {
@@ -12285,6 +15603,15 @@
       ]
     },
     {
+      "char": "轨",
+      "file": "data/chars/8f68.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "guǐ"
+      ]
+    },
+    {
       "char": "转",
       "file": "data/chars/8f6c.json",
       "level": "4",
@@ -12292,6 +15619,15 @@
       "readings": [
         "zhuǎn",
         "zhuàn"
+      ]
+    },
+    {
+      "char": "轮",
+      "file": "data/chars/8f6e.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "lún"
       ]
     },
     {
@@ -12332,12 +15668,30 @@
       ]
     },
     {
+      "char": "辅",
+      "file": "data/chars/8f85.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "fǔ"
+      ]
+    },
+    {
       "char": "辆",
       "file": "data/chars/8f86.json",
       "level": "3",
       "strokes": 11,
       "readings": [
         "liàng"
+      ]
+    },
+    {
+      "char": "辈",
+      "file": "data/chars/8f88.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "bèi"
       ]
     },
     {
@@ -12419,6 +15773,15 @@
       "strokes": 6,
       "readings": [
         "guò"
+      ]
+    },
+    {
+      "char": "迈",
+      "file": "data/chars/8fc8.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "mài"
       ]
     },
     {
@@ -12522,6 +15885,15 @@
       ]
     },
     {
+      "char": "迫",
+      "file": "data/chars/8feb.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "pò"
+      ]
+    },
+    {
       "char": "述",
       "file": "data/chars/8ff0.json",
       "level": "5",
@@ -12585,12 +15957,30 @@
       ]
     },
     {
+      "char": "逃",
+      "file": "data/chars/9003.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "táo"
+      ]
+    },
+    {
       "char": "选",
       "file": "data/chars/9009.json",
       "level": "3",
       "strokes": 9,
       "readings": [
         "xuǎn"
+      ]
+    },
+    {
+      "char": "透",
+      "file": "data/chars/900f.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "tòu"
       ]
     },
     {
@@ -12618,6 +16008,15 @@
       "strokes": 10,
       "readings": [
         "tú"
+      ]
+    },
+    {
+      "char": "逗",
+      "file": "data/chars/9017.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "dòu"
       ]
     },
     {
@@ -12667,6 +16066,15 @@
       ]
     },
     {
+      "char": "逼",
+      "file": "data/chars/903c.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "bī"
+      ]
+    },
+    {
       "char": "遇",
       "file": "data/chars/9047.json",
       "level": "3",
@@ -12700,6 +16108,24 @@
       "strokes": 12,
       "readings": [
         "yí"
+      ]
+    },
+    {
+      "char": "遥",
+      "file": "data/chars/9065.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "yáo"
+      ]
+    },
+    {
+      "char": "遭",
+      "file": "data/chars/906d.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "zāo"
       ]
     },
     {
@@ -12812,6 +16238,24 @@
       ]
     },
     {
+      "char": "酱",
+      "file": "data/chars/9171.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "jiàng"
+      ]
+    },
+    {
+      "char": "酷",
+      "file": "data/chars/9177.json",
+      "level": "6",
+      "strokes": 14,
+      "readings": [
+        "kù"
+      ]
+    },
+    {
       "char": "酸",
       "file": "data/chars/9178.json",
       "level": "4",
@@ -12827,6 +16271,15 @@
       "strokes": 15,
       "readings": [
         "zuì"
+      ]
+    },
+    {
+      "char": "醋",
+      "file": "data/chars/918b.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "cù"
       ]
     },
     {
@@ -12876,6 +16329,15 @@
       ]
     },
     {
+      "char": "野",
+      "file": "data/chars/91ce.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yě"
+      ]
+    },
+    {
       "char": "量",
       "file": "data/chars/91cf.json",
       "level": "4",
@@ -12895,12 +16357,30 @@
       ]
     },
     {
+      "char": "鉴",
+      "file": "data/chars/9274.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "jiàn"
+      ]
+    },
+    {
       "char": "针",
       "file": "data/chars/9488.json",
       "level": "4",
       "strokes": 7,
       "readings": [
         "zhēn"
+      ]
+    },
+    {
+      "char": "钓",
+      "file": "data/chars/9493.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "diào"
       ]
     },
     {
@@ -12940,6 +16420,16 @@
       ]
     },
     {
+      "char": "钻",
+      "file": "data/chars/94bb.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "zuān",
+        "zuàn"
+      ]
+    },
+    {
       "char": "铁",
       "file": "data/chars/94c1.json",
       "level": "2",
@@ -12967,12 +16457,40 @@
       ]
     },
     {
+      "char": "铜",
+      "file": "data/chars/94dc.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "tóng"
+      ]
+    },
+    {
       "char": "银",
       "file": "data/chars/94f6.json",
       "level": "3",
       "strokes": 11,
       "readings": [
         "yín"
+      ]
+    },
+    {
+      "char": "铺",
+      "file": "data/chars/94fa.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "pū",
+        "pù"
+      ]
+    },
+    {
+      "char": "链",
+      "file": "data/chars/94fe.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "liàn"
       ]
     },
     {
@@ -13030,6 +16548,15 @@
       ]
     },
     {
+      "char": "镇",
+      "file": "data/chars/9547.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "zhèn"
+      ]
+    },
+    {
       "char": "镜",
       "file": "data/chars/955c.json",
       "level": "4",
@@ -13058,6 +16585,15 @@
       ]
     },
     {
+      "char": "闪",
+      "file": "data/chars/95ea.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "shǎn"
+      ]
+    },
+    {
       "char": "闭",
       "file": "data/chars/95ed.json",
       "level": "5",
@@ -13073,6 +16609,15 @@
       "strokes": 6,
       "readings": [
         "wèn"
+      ]
+    },
+    {
+      "char": "闯",
+      "file": "data/chars/95ef.json",
+      "level": "6",
+      "strokes": 6,
+      "readings": [
+        "chuǎng"
       ]
     },
     {
@@ -13119,6 +16664,15 @@
       "strokes": 10,
       "readings": [
         "yuè"
+      ]
+    },
+    {
+      "char": "阔",
+      "file": "data/chars/9614.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "kuò"
       ]
     },
     {
@@ -13285,12 +16839,30 @@
       ]
     },
     {
+      "char": "陷",
+      "file": "data/chars/9677.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "xiàn"
+      ]
+    },
+    {
       "char": "随",
       "file": "data/chars/968f.json",
       "level": "4",
       "strokes": 11,
       "readings": [
         "suí"
+      ]
+    },
+    {
+      "char": "隐",
+      "file": "data/chars/9690.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "yǐn"
       ]
     },
     {
@@ -13303,6 +16875,15 @@
       ]
     },
     {
+      "char": "障",
+      "file": "data/chars/969c.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "zhàng"
+      ]
+    },
+    {
       "char": "难",
       "file": "data/chars/96be.json",
       "level": "3",
@@ -13310,6 +16891,15 @@
       "readings": [
         "nán",
         "nàn"
+      ]
+    },
+    {
+      "char": "雄",
+      "file": "data/chars/96c4.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "xióng"
       ]
     },
     {
@@ -13349,6 +16939,15 @@
       ]
     },
     {
+      "char": "雷",
+      "file": "data/chars/96f7.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "léi"
+      ]
+    },
+    {
       "char": "雾",
       "file": "data/chars/96fe.json",
       "level": "5",
@@ -13373,6 +16972,16 @@
       "strokes": 15,
       "readings": [
         "zhèn"
+      ]
+    },
+    {
+      "char": "露",
+      "file": "data/chars/9732.json",
+      "level": "6",
+      "strokes": 21,
+      "readings": [
+        "lù",
+        "lòu"
       ]
     },
     {
@@ -13457,6 +17066,15 @@
       ]
     },
     {
+      "char": "顶",
+      "file": "data/chars/9876.json",
+      "level": "6",
+      "strokes": 8,
+      "readings": [
+        "dǐng"
+      ]
+    },
+    {
       "char": "项",
       "file": "data/chars/9879.json",
       "level": "4",
@@ -13481,6 +17099,15 @@
       "strokes": 9,
       "readings": [
         "xū"
+      ]
+    },
+    {
+      "char": "顽",
+      "file": "data/chars/987d.json",
+      "level": "6",
+      "strokes": 10,
+      "readings": [
+        "wán"
       ]
     },
     {
@@ -13520,12 +17147,30 @@
       ]
     },
     {
+      "char": "颈",
+      "file": "data/chars/9888.json",
+      "level": "6",
+      "strokes": 11,
+      "readings": [
+        "jǐng"
+      ]
+    },
+    {
       "char": "频",
       "file": "data/chars/9891.json",
       "level": "4",
       "strokes": 13,
       "readings": [
         "pín"
+      ]
+    },
+    {
+      "char": "颖",
+      "file": "data/chars/9896.json",
+      "level": "6",
+      "strokes": 13,
+      "readings": [
+        "yǐng"
       ]
     },
     {
@@ -13556,12 +17201,30 @@
       ]
     },
     {
+      "char": "额",
+      "file": "data/chars/989d.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "é"
+      ]
+    },
+    {
       "char": "风",
       "file": "data/chars/98ce.json",
       "level": "3",
       "strokes": 4,
       "readings": [
         "fēng"
+      ]
+    },
+    {
+      "char": "飘",
+      "file": "data/chars/98d8.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "piāo"
       ]
     },
     {
@@ -13589,6 +17252,15 @@
       "strokes": 16,
       "readings": [
         "cān"
+      ]
+    },
+    {
+      "char": "饥",
+      "file": "data/chars/9965.json",
+      "level": "6",
+      "strokes": 5,
+      "readings": [
+        "jī"
       ]
     },
     {
@@ -13661,6 +17333,15 @@
       "strokes": 11,
       "readings": [
         "guǎn"
+      ]
+    },
+    {
+      "char": "馈",
+      "file": "data/chars/9988.json",
+      "level": "6",
+      "strokes": 12,
+      "readings": [
+        "kuì"
       ]
     },
     {
@@ -13763,6 +17444,24 @@
       ]
     },
     {
+      "char": "骤",
+      "file": "data/chars/9aa4.json",
+      "level": "6",
+      "strokes": 17,
+      "readings": [
+        "zhòu"
+      ]
+    },
+    {
+      "char": "骨",
+      "file": "data/chars/9aa8.json",
+      "level": "6",
+      "strokes": 9,
+      "readings": [
+        "gǔ"
+      ]
+    },
+    {
       "char": "高",
       "file": "data/chars/9ad8.json",
       "level": "1",
@@ -13800,6 +17499,15 @@
       ]
     },
     {
+      "char": "鲨",
+      "file": "data/chars/9ca8.json",
+      "level": "6",
+      "strokes": 15,
+      "readings": [
+        "shā"
+      ]
+    },
+    {
       "char": "鸟",
       "file": "data/chars/9e1f.json",
       "level": "2",
@@ -13824,6 +17532,15 @@
       "strokes": 10,
       "readings": [
         "yā"
+      ]
+    },
+    {
+      "char": "麦",
+      "file": "data/chars/9ea6.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "mài"
       ]
     },
     {
@@ -13924,6 +17641,15 @@
       "readings": [
         "lóng"
       ]
+    },
+    {
+      "char": "龟",
+      "file": "data/chars/9f9f.json",
+      "level": "6",
+      "strokes": 7,
+      "readings": [
+        "guī"
+      ]
     }
   ],
   "shards": [
@@ -13949,9 +17675,11 @@
         "4e22",
         "4e24",
         "4e25",
+        "4e27",
         "4e2a",
         "4e2d",
         "4e30",
+        "4e32",
         "4e34",
         "4e3a",
         "4e3b",
@@ -13961,6 +17689,7 @@
         "4e48",
         "4e49",
         "4e4b",
+        "4e4c",
         "4e4e",
         "4e4f",
         "4e50",
@@ -13976,6 +17705,7 @@
         "4e70",
         "4e71",
         "4e86",
+        "4e88",
         "4e89",
         "4e8b",
         "4e8c",
@@ -13984,8 +17714,10 @@
         "4e91",
         "4e92",
         "4e94",
+        "4e95",
         "4e9a",
         "4e9b",
+        "4ea1",
         "4ea4",
         "4ea7",
         "4eab",
@@ -14000,13 +17732,17 @@
         "4ecb",
         "4ecd",
         "4ece",
+        "4ed3",
         "4ed4",
         "4ed6",
+        "4ed7",
         "4ed8",
         "4ee3",
         "4ee4",
         "4ee5",
+        "4eea",
         "4eec",
+        "4ef0",
         "4ef6",
         "4ef7",
         "4efb",
@@ -14043,18 +17779,22 @@
         "4f5b",
         "4f5c",
         "4f60",
+        "4f69",
         "4f73",
         "4f7f",
+        "4f84",
         "4f8b",
         "4f9b",
         "4f9d",
+        "4fa7",
         "4fbf",
         "4fc3",
         "4fd7",
         "4fdd",
         "4fe1",
         "4fe9",
-        "4fee"
+        "4fee",
+        "4ff1"
       ]
     },
     {
@@ -14067,13 +17807,17 @@
         "501f",
         "5021",
         "503c",
+        "503e",
         "5047",
         "505a",
         "505c",
         "5065",
         "5076",
+        "5077",
+        "507f",
         "5085",
         "508d",
+        "50a8",
         "50ac",
         "50b2",
         "50bb",
@@ -14099,13 +17843,16 @@
         "516b",
         "516c",
         "516d",
+        "5170",
         "5171",
         "5173",
         "5174",
+        "5175",
         "5176",
         "5177",
         "5178",
         "517b",
+        "517c",
         "5185",
         "518c",
         "518d",
@@ -14127,10 +17874,12 @@
         "51cc",
         "51cf",
         "51e0",
+        "51e1",
         "51ed",
         "51f8",
         "51f9",
-        "51fa"
+        "51fa",
+        "51fb"
       ]
     },
     {
@@ -14140,6 +17889,7 @@
         "5200",
         "5206",
         "5207",
+        "520a",
         "5212",
         "5217",
         "5219",
@@ -14154,26 +17904,33 @@
         "5230",
         "5236",
         "5237",
+        "5238",
+        "5239",
         "523a",
         "523b",
         "524d",
+        "5251",
         "5267",
         "5269",
         "526a",
         "526f",
+        "5272",
         "529b",
         "529d",
         "529e",
         "529f",
         "52a0",
         "52a1",
+        "52a3",
         "52a8",
         "52a9",
         "52aa",
         "52b1",
+        "52b2",
         "52b3",
         "52bf",
         "52c7",
+        "52c9",
         "52e4",
         "52fa"
       ]
@@ -14182,7 +17939,9 @@
       "shard": "53",
       "file": "data/shards/53.json",
       "chars": [
+        "5300",
         "5305",
+        "5306",
         "5316",
         "5317",
         "5319",
@@ -14236,6 +17995,7 @@
         "53d6",
         "53d7",
         "53d8",
+        "53d9",
         "53e3",
         "53e4",
         "53e5",
@@ -14259,20 +18019,28 @@
         "5403",
         "5404",
         "5408",
+        "5409",
+        "540a",
         "540c",
         "540d",
         "540e",
+        "5410",
         "5411",
+        "5413",
         "5417",
+        "541e",
         "5426",
         "5427",
         "5428",
         "542b",
         "542c",
+        "542f",
         "5435",
         "5438",
         "5439",
         "5440",
+        "5446",
+        "5448",
         "544a",
         "5458",
         "5462",
@@ -14288,6 +18056,7 @@
         "54b3",
         "54b8",
         "54c1",
+        "54c7",
         "54c8",
         "54cd",
         "54ce",
@@ -14310,12 +18079,15 @@
         "554a",
         "5561",
         "5564",
+        "5566",
         "5582",
         "5584",
         "558a",
         "559c",
         "559d",
+        "55b7",
         "55bb",
+        "55d3",
         "55fd"
       ]
     },
@@ -14324,8 +18096,12 @@
       "file": "data/shards/56.json",
       "chars": [
         "5609",
+        "561b",
+        "5632",
         "5634",
+        "563f",
         "5668",
+        "566a",
         "56db",
         "56de",
         "56e0",
@@ -14343,6 +18119,7 @@
       "file": "data/shards/57.json",
       "chars": [
         "5706",
+        "5708",
         "571f",
         "5728",
         "5730",
@@ -14354,8 +18131,12 @@
         "5750",
         "5757",
         "575a",
+        "575b",
+        "5761",
+        "5782",
         "5783",
         "578b",
+        "57cb",
         "57ce",
         "57df",
         "57f9",
@@ -14370,11 +18151,16 @@
         "5806",
         "5835",
         "5851",
+        "5854",
+        "585e",
         "586b",
         "5883",
         "5899",
         "589e",
+        "58c1",
+        "58e4",
         "58eb",
+        "58ee",
         "58f0",
         "58f6"
       ]
@@ -14396,11 +18182,18 @@
         "5929",
         "592a",
         "592b",
+        "592e",
         "5931",
         "5934",
+        "5938",
+        "5939",
+        "593a",
         "5947",
         "5948",
+        "5949",
         "594b",
+        "594f",
+        "5954",
         "5956",
         "5957",
         "5973",
@@ -14408,16 +18201,21 @@
         "5979",
         "597d",
         "5982",
+        "5986",
         "5987",
         "5988",
+        "5999",
+        "59a8",
         "59b9",
         "59bb",
         "59cb",
         "59d0",
         "59d1",
         "59d3",
+        "59d4",
         "59e5",
         "59e8",
+        "59fb",
         "59ff"
       ]
     },
@@ -14426,11 +18224,17 @@
       "file": "data/shards/5a.json",
       "chars": [
         "5a01",
+        "5a03",
         "5a18",
         "5a31",
+        "5a36",
         "5a46",
         "5a5a",
-        "5a92"
+        "5a74",
+        "5a92",
+        "5ab3",
+        "5ac1",
+        "5acc"
       ]
     },
     {
@@ -14438,39 +18242,52 @@
       "file": "data/shards/5b.json",
       "chars": [
         "5b50",
+        "5b55",
         "5b57",
         "5b58",
         "5b59",
         "5b63",
+        "5b64",
         "5b66",
         "5b69",
         "5b83",
+        "5b85",
         "5b88",
         "5b89",
         "5b8c",
+        "5b8f",
+        "5b98",
         "5b9a",
         "5b9c",
         "5b9d",
         "5b9e",
         "5ba0",
+        "5ba1",
         "5ba2",
         "5ba3",
         "5ba4",
+        "5bab",
         "5bb3",
+        "5bb4",
+        "5bb5",
         "5bb6",
         "5bb9",
         "5bbd",
         "5bbe",
         "5bbf",
+        "5bc2",
         "5bc4",
         "5bc6",
         "5bcc",
         "5bd2",
         "5bd3",
+        "5bde",
         "5bdf",
+        "5bf8",
         "5bf9",
         "5bfb",
-        "5bfc"
+        "5bfc",
+        "5bff"
       ]
     },
     {
@@ -14478,37 +18295,53 @@
       "file": "data/shards/5c.json",
       "chars": [
         "5c01",
+        "5c04",
         "5c06",
         "5c0a",
         "5c0f",
         "5c11",
         "5c14",
+        "5c16",
+        "5c18",
+        "5c1a",
         "5c1d",
         "5c24",
+        "5c2c",
         "5c31",
+        "5c34",
         "5c3a",
         "5c3d",
         "5c3e",
         "5c40",
         "5c42",
         "5c45",
+        "5c48",
         "5c4a",
         "5c4b",
         "5c4f",
         "5c55",
         "5c5e",
+        "5c65",
         "5c71",
-        "5c81"
+        "5c81",
+        "5c97",
+        "5c9b",
+        "5cb8",
+        "5cf0"
       ]
     },
     {
       "shard": "5d",
       "file": "data/shards/5d.json",
       "chars": [
+        "5d07",
+        "5d2d",
+        "5dde",
         "5de5",
         "5de6",
         "5de7",
         "5de8",
+        "5de9",
         "5dee",
         "5df1",
         "5df2",
@@ -14524,8 +18357,10 @@
         "5e02",
         "5e03",
         "5e05",
+        "5e06",
         "5e08",
         "5e0c",
+        "5e1d",
         "5e26",
         "5e2d",
         "5e2e",
@@ -14538,9 +18373,11 @@
         "5e74",
         "5e76",
         "5e78",
+        "5e7b",
         "5e7c",
         "5e7d",
         "5e7f",
+        "5e84",
         "5e86",
         "5e8a",
         "5e8f",
@@ -14549,10 +18386,12 @@
         "5e95",
         "5e97",
         "5e9c",
+        "5e9e",
         "5ea6",
         "5ea7",
         "5ead",
         "5eb7",
+        "5eca",
         "5ef6",
         "5efa"
       ]
@@ -14562,16 +18401,19 @@
       "file": "data/shards/5f.json",
       "chars": [
         "5f00",
+        "5f02",
         "5f03",
         "5f04",
         "5f0f",
         "5f15",
         "5f1f",
         "5f20",
+        "5f25",
         "5f2f",
         "5f31",
         "5f39",
         "5f3a",
+        "5f52",
         "5f53",
         "5f55",
         "5f62",
@@ -14581,11 +18423,15 @@
         "5f7c",
         "5f80",
         "5f81",
+        "5f84",
         "5f85",
         "5f88",
         "5f8b",
+        "5f92",
         "5f97",
+        "5faa",
         "5fae",
+        "5fb7",
         "5fc3",
         "5fc5",
         "5fc6",
@@ -14593,6 +18439,7 @@
         "5fd7",
         "5fd8",
         "5fd9",
+        "5fe7",
         "5feb",
         "5ff5",
         "5ffd"
@@ -14605,7 +18452,9 @@
         "6000",
         "6001",
         "600e",
+        "6012",
         "6015",
+        "601c",
         "601d",
         "6025",
         "6027",
@@ -14615,18 +18464,26 @@
         "604b",
         "6050",
         "6062",
+        "6068",
         "606d",
         "606f",
+        "6070",
+        "6076",
         "607c",
         "6084",
         "6089",
         "6094",
         "60a0",
+        "60a3",
         "60a8",
+        "60b2",
         "60c5",
         "60ca",
+        "60d1",
         "60dc",
         "60e0",
+        "60e7",
+        "60e9",
         "60ef",
         "60f3"
       ]
@@ -14635,9 +18492,11 @@
       "shard": "61",
       "file": "data/shards/61.json",
       "chars": [
+        "6101",
         "6109",
         "610f",
         "611f",
+        "6124",
         "613f",
         "614e",
         "6155",
@@ -14656,9 +18515,11 @@
         "620f",
         "6210",
         "6211",
+        "6212",
         "6216",
         "6218",
         "621a",
+        "622a",
         "6234",
         "6237",
         "623f",
@@ -14666,13 +18527,17 @@
         "6247",
         "624b",
         "624d",
+        "624e",
+        "6251",
         "6253",
         "6254",
+        "6258",
         "6263",
         "6267",
         "6269",
         "626b",
         "626c",
+        "626d",
         "626e",
         "6270",
         "6276",
@@ -14680,25 +18545,36 @@
         "627e",
         "627f",
         "6280",
+        "6284",
         "628a",
+        "6291",
         "6293",
         "6295",
+        "6297",
         "6298",
+        "629b",
         "62a2",
         "62a4",
         "62a5",
+        "62ab",
         "62ac",
         "62b1",
+        "62b5",
         "62bc",
         "62bd",
         "62c5",
         "62c6",
         "62c9",
         "62cd",
+        "62d0",
         "62d2",
+        "62d4",
         "62d6",
         "62db",
+        "62dc",
+        "62df",
         "62e5",
+        "62e6",
         "62e8",
         "62e9",
         "62ec",
@@ -14716,20 +18592,28 @@
         "6307",
         "6309",
         "6311",
+        "6316",
         "6321",
         "6323",
         "6324",
         "6325",
+        "632b",
         "633a",
+        "6349",
         "6350",
+        "6355",
         "635f",
         "6361",
         "6362",
+        "6367",
         "636e",
+        "6377",
         "6388",
         "6389",
         "638c",
+        "638f",
         "6392",
+        "63a2",
         "63a5",
         "63a7",
         "63a8",
@@ -14737,7 +18621,8 @@
         "63cf",
         "63d0",
         "63d2",
-        "63e1"
+        "63e1",
+        "63f4"
       ]
     },
     {
@@ -14747,12 +18632,19 @@
         "641c",
         "641e",
         "642c",
+        "642d",
+        "643a",
         "6444",
+        "6446",
         "6447",
         "6454",
         "6458",
+        "6469",
         "6478",
+        "6491",
+        "6492",
         "649e",
+        "64a4",
         "64ad",
         "64c5",
         "64cd",
@@ -14766,6 +18658,7 @@
         "652f",
         "6536",
         "6539",
+        "653b",
         "653e",
         "653f",
         "6545",
@@ -14791,13 +18684,17 @@
         "65bd",
         "65c1",
         "65c5",
+        "65cb",
         "65cf",
+        "65d7",
         "65e0",
         "65e2",
         "65e5",
         "65e6",
         "65e7",
         "65e9",
+        "65ec",
+        "65f1",
         "65f6"
       ]
     },
@@ -14805,6 +18702,7 @@
       "shard": "66",
       "file": "data/shards/66.json",
       "chars": [
+        "6602",
         "6606",
         "660e",
         "6613",
@@ -14815,12 +18713,15 @@
         "662f",
         "663e",
         "6652",
+        "6655",
         "665a",
         "6668",
         "666e",
         "666f",
+        "6670",
         "6674",
         "667a",
+        "667e",
         "6682",
         "6691",
         "6696",
@@ -14841,6 +18742,7 @@
         "6709",
         "670b",
         "670d",
+        "6717",
         "671b",
         "671d",
         "671f",
@@ -14849,8 +18751,10 @@
         "672b",
         "672c",
         "672f",
+        "6734",
         "6735",
         "673a",
+        "6740",
         "6742",
         "6743",
         "674e",
@@ -14860,18 +18764,25 @@
         "6761",
         "6765",
         "676f",
+        "6770",
         "677e",
         "677f",
         "6781",
         "6784",
         "6790",
+        "6795",
         "6797",
         "679c",
+        "679d",
+        "67aa",
+        "67af",
         "67b6",
         "67d0",
         "67d3",
+        "67d4",
         "67dc",
         "67e5",
+        "67f4",
         "67ff"
       ]
     },
@@ -14880,9 +18791,13 @@
       "file": "data/shards/68.json",
       "chars": [
         "6807",
+        "680b",
+        "680f",
         "6811",
         "6821",
+        "682a",
         "6837",
+        "6838",
         "6839",
         "683c",
         "6843",
@@ -14891,11 +18806,18 @@
         "6863",
         "6865",
         "6876",
+        "6881",
+        "6885",
         "68a6",
         "68a8",
         "68af",
+        "68b0",
         "68c0",
+        "68c9",
+        "68cb",
+        "68cd",
         "68d2",
+        "68d5",
         "68ee",
         "68f5"
       ]
@@ -14906,9 +18828,12 @@
       "chars": [
         "6905",
         "690d",
+        "690e",
+        "6912",
         "695a",
         "697c",
-        "6982"
+        "6982",
+        "699c"
       ]
     },
     {
@@ -14916,6 +18841,7 @@
       "file": "data/shards/6a.json",
       "chars": [
         "6a21",
+        "6a2a",
         "6a58",
         "6a59",
         "6a61"
@@ -14930,7 +18856,10 @@
         "6b22",
         "6b23",
         "6b27",
+        "6b32",
+        "6b3a",
         "6b3e",
+        "6b47",
         "6b49",
         "6b4c",
         "6b62",
@@ -14938,14 +18867,19 @@
         "6b64",
         "6b65",
         "6b66",
+        "6b6a",
         "6b7b",
         "6b8a",
+        "6b8b",
+        "6b96",
         "6bb5",
         "6bcd",
         "6bcf",
+        "6bd2",
         "6bd4",
         "6bd5",
-        "6bdb"
+        "6bdb",
+        "6beb"
       ]
     },
     {
@@ -14955,6 +18889,8 @@
         "6c0f",
         "6c11",
         "6c14",
+        "6c1b",
+        "6c27",
         "6c34",
         "6c38",
         "6c41",
@@ -14966,7 +18902,9 @@
         "6c60",
         "6c61",
         "6c64",
+        "6c70",
         "6c7d",
+        "6c83",
         "6c89",
         "6c99",
         "6c9f",
@@ -14978,6 +18916,8 @@
         "6cc9",
         "6cd5",
         "6cdb",
+        "6ce1",
+        "6ce5",
         "6ce8",
         "6cea",
         "6cf3",
@@ -14988,10 +18928,12 @@
       "shard": "6d",
       "file": "data/shards/6d.json",
       "chars": [
+        "6d01",
         "6d0b",
         "6d12",
         "6d17",
         "6d1e",
+        "6d2a",
         "6d32",
         "6d3b",
         "6d3e",
@@ -15004,12 +18946,23 @@
         "6d4f",
         "6d53",
         "6d6a",
+        "6d6e",
+        "6d74",
         "6d77",
         "6d88",
+        "6d89",
+        "6d8c",
         "6da6",
         "6da8",
+        "6db2",
+        "6db5",
+        "6dcb",
+        "6dd8",
         "6de1",
-        "6df1"
+        "6df1",
+        "6df7",
+        "6df9",
+        "6dfb"
       ]
     },
     {
@@ -15018,7 +18971,10 @@
       "chars": [
         "6e05",
         "6e10",
+        "6e20",
+        "6e21",
         "6e29",
+        "6e2f",
         "6e34",
         "6e38",
         "6e56",
@@ -15026,7 +18982,8 @@
         "6e90",
         "6ed1",
         "6eda",
-        "6ee1"
+        "6ee1",
+        "6ef4"
       ]
     },
     {
@@ -15038,6 +18995,9 @@
         "6f14",
         "6f20",
         "6f2b",
+        "6f31",
+        "6f5c",
+        "6f6e",
         "6fa1",
         "6fc0"
       ]
@@ -15047,18 +19007,23 @@
       "file": "data/shards/70.json",
       "chars": [
         "706b",
+        "706d",
         "706f",
         "7070",
         "7075",
+        "707e",
+        "708e",
         "7092",
         "70b8",
         "70b9",
         "70bc",
+        "70c2",
         "70c8",
         "70df",
         "70e4",
         "70e6",
         "70e7",
+        "70eb",
         "70ed"
       ]
     },
@@ -15066,19 +19031,23 @@
       "shard": "71",
       "file": "data/shards/71.json",
       "chars": [
+        "7126",
         "7136",
+        "7164",
         "7167",
         "716e",
         "718a",
         "719f",
         "71ac",
-        "71c3"
+        "71c3",
+        "71e5"
       ]
     },
     {
       "shard": "72",
       "file": "data/shards/72.json",
       "chars": [
+        "7206",
         "722c",
         "7231",
         "7236",
@@ -15089,13 +19058,19 @@
         "724c",
         "7259",
         "725b",
+        "7262",
         "7269",
+        "7275",
         "7279",
+        "72af",
         "72b6",
         "72b9",
         "72c2",
         "72d7",
-        "72ec"
+        "72e0",
+        "72ec",
+        "72ee",
+        "72fc"
       ]
     },
     {
@@ -15109,12 +19084,14 @@
         "7334",
         "7387",
         "7389",
+        "738b",
         "73a9",
         "73ab",
         "73af",
         "73b0",
         "73bb",
         "73cd",
+        "73e0",
         "73ed"
       ]
     },
@@ -15128,7 +19105,8 @@
         "7470",
         "7483",
         "74dc",
-        "74f6"
+        "74f6",
+        "74f7"
       ]
     },
     {
@@ -15138,22 +19116,31 @@
         "751a",
         "751c",
         "751f",
+        "7525",
         "7528",
+        "7530",
         "7531",
         "7532",
         "7533",
         "7535",
         "7537",
         "753b",
+        "7545",
         "754c",
         "7559",
+        "7565",
         "756a",
         "7591",
         "7597",
+        "75ab",
         "75af",
+        "75b2",
         "75bc",
         "75be",
         "75c5",
+        "75c7",
+        "75d2",
+        "75d5",
         "75db"
       ]
     },
@@ -15166,16 +19153,21 @@
         "767d",
         "767e",
         "7684",
+        "7687",
         "76ae",
         "76c6",
         "76ca",
         "76d0",
+        "76d1",
         "76d2",
         "76d6",
         "76d8",
+        "76db",
         "76ee",
+        "76f2",
         "76f4",
         "76f8",
+        "76fc",
         "76fe"
       ]
     },
@@ -15184,15 +19176,21 @@
       "file": "data/shards/77.json",
       "chars": [
         "7701",
+        "7709",
         "770b",
         "771f",
         "7720",
         "773c",
         "7740",
+        "7741",
         "775b",
         "7761",
+        "7763",
+        "77a7",
+        "77ac",
         "77db",
         "77e5",
+        "77e9",
         "77ed",
         "77ee",
         "77f3",
@@ -15204,16 +19202,20 @@
       "file": "data/shards/78.json",
       "chars": [
         "7801",
+        "780d",
         "7814",
+        "7816",
         "7834",
         "7840",
         "7855",
         "786c",
         "786e",
         "788c",
+        "788d",
         "788e",
         "7897",
-        "78b0"
+        "78b0",
+        "78b3"
       ]
     },
     {
@@ -15223,8 +19225,10 @@
         "793a",
         "793c",
         "793e",
+        "7956",
         "795d",
         "795e",
+        "7965",
         "7968",
         "7978",
         "7981",
@@ -15238,6 +19242,7 @@
         "79d2",
         "79d8",
         "79df",
+        "79e9",
         "79ef",
         "79f0",
         "79fb"
@@ -15251,6 +19256,9 @@
         "7a0d",
         "7a0e",
         "7a33",
+        "7a3b",
+        "7a3c",
+        "7a3f",
         "7a76",
         "7a77",
         "7a7a",
@@ -15259,11 +19267,13 @@
         "7a84",
         "7a97",
         "7acb",
+        "7ad6",
         "7ad9",
         "7ade",
         "7adf",
         "7ae0",
         "7ae5",
+        "7aef",
         "7af9"
       ]
     },
@@ -15276,14 +19286,20 @@
         "7b26",
         "7b28",
         "7b2c",
+        "7b3c",
         "7b49",
         "7b51",
+        "7b52",
         "7b54",
+        "7b56",
+        "7b5b",
         "7b77",
+        "7b79",
         "7b7e",
         "7b80",
         "7b97",
         "7ba1",
+        "7bad",
         "7bb1",
         "7bc7",
         "7bee"
@@ -15296,7 +19312,11 @@
         "7c4d",
         "7c73",
         "7c7b",
+        "7c89",
+        "7c92",
         "7c97",
+        "7c98",
+        "7ca5",
         "7cae",
         "7cbe",
         "7cca",
@@ -15322,10 +19342,13 @@
       "file": "data/shards/7e.json",
       "chars": [
         "7e41",
+        "7ea0",
         "7ea2",
         "7ea6",
         "7ea7",
         "7eaa",
+        "7eaf",
+        "7eb3",
         "7eb7",
         "7eb8",
         "7ebf",
@@ -15336,8 +19359,10 @@
         "7ec8",
         "7ecd",
         "7ecf",
+        "7ed2",
         "7ed3",
         "7ed5",
+        "7ed8",
         "7ed9",
         "7edc",
         "7edd",
@@ -15356,10 +19381,14 @@
       "file": "data/shards/7f.json",
       "chars": [
         "7f13",
+        "7f16",
         "7f29",
         "7f3a",
+        "7f50",
         "7f51",
+        "7f55",
         "7f5a",
+        "7f6a",
         "7f6e",
         "7f8a",
         "7f8e",
@@ -15380,7 +19409,9 @@
         "8005",
         "800c",
         "8010",
+        "8017",
         "8033",
+        "803d",
         "804a",
         "804c",
         "8054",
@@ -15392,18 +19423,28 @@
         "808c",
         "8096",
         "809a",
+        "809d",
+        "80a0",
+        "80a1",
         "80a4",
         "80a5",
+        "80a9",
+        "80aa",
         "80af",
         "80b2",
+        "80ba",
+        "80bf",
         "80c1",
         "80c3",
         "80c6",
         "80cc",
         "80d6",
         "80dc",
+        "80de",
         "80e1",
         "80f3",
+        "80f6",
+        "80f8",
         "80fd"
       ]
     },
@@ -15411,18 +19452,24 @@
       "shard": "81",
       "file": "data/shards/81.json",
       "chars": [
+        "8102",
+        "8106",
         "810f",
         "8111",
+        "8116",
         "811a",
         "8131",
         "8138",
         "813e",
         "8150",
+        "8154",
         "8170",
         "817f",
         "8180",
         "818a",
         "818f",
+        "81c2",
+        "81e3",
         "81ea",
         "81ed",
         "81f3",
@@ -15433,19 +19480,24 @@
       "shard": "82",
       "file": "data/shards/82.json",
       "chars": [
+        "8205",
+        "820c",
         "820d",
         "8212",
         "821e",
         "822a",
         "822c",
         "8239",
+        "8258",
         "826f",
         "8270",
         "8272",
+        "8273",
         "827a",
         "8282",
         "82b1",
         "82e6",
+        "82f1",
         "82f9"
       ]
     },
@@ -15461,6 +19513,8 @@
         "8363",
         "836f",
         "83b7",
+        "83ca",
+        "83cc",
         "83dc"
       ]
     },
@@ -15473,6 +19527,7 @@
         "843d",
         "8457",
         "8461",
+        "84c4",
         "84dd"
       ]
     },
@@ -15483,6 +19538,8 @@
         "852c",
         "8549",
         "8584",
+        "85aa",
+        "85af",
         "85cf"
       ]
     },
@@ -15494,7 +19551,10 @@
         "8651",
         "865a",
         "866b",
+        "8679",
         "867d",
+        "8681",
+        "8682",
         "86c7",
         "86cb"
       ]
@@ -15503,8 +19563,11 @@
       "shard": "87",
       "file": "data/shards/87.json",
       "chars": [
+        "8702",
+        "871c",
         "8774",
-        "8776"
+        "8776",
+        "878d"
       ]
     },
     {
@@ -15520,11 +19583,14 @@
         "8868",
         "886b",
         "886c",
+        "8870",
         "888b",
+        "8896",
         "889c",
         "88ab",
         "88c1",
         "88c5",
+        "88d5",
         "88d9",
         "88e4",
         "88f9"
@@ -15536,6 +19602,7 @@
       "chars": [
         "897f",
         "8981",
+        "8986",
         "89c1",
         "89c2",
         "89c4",
@@ -15551,7 +19618,8 @@
       "shard": "8a",
       "file": "data/shards/8a.json",
       "chars": [
-        "8a00"
+        "8a00",
+        "8a89"
       ]
     },
     {
@@ -15566,8 +19634,10 @@
         "8ba9",
         "8bad",
         "8bae",
+        "8baf",
         "8bb0",
         "8bb2",
+        "8bb6",
         "8bb8",
         "8bba",
         "8bbe",
@@ -15583,6 +19653,7 @@
         "8bd7",
         "8bda",
         "8bdd",
+        "8bde",
         "8be2",
         "8be5",
         "8be6",
@@ -15590,6 +19661,8 @@
         "8bef",
         "8bf4",
         "8bf7",
+        "8bf8",
+        "8bfa",
         "8bfb",
         "8bfe"
       ]
@@ -15603,10 +19676,14 @@
         "8c05",
         "8c08",
         "8c0a",
+        "8c10",
+        "8c13",
         "8c22",
+        "8c26",
         "8c28",
         "8c46",
         "8c61",
+        "8c6a",
         "8c6b",
         "8c8c"
       ]
@@ -15618,19 +19695,26 @@
         "8d1d",
         "8d1f",
         "8d21",
+        "8d22",
         "8d23",
         "8d25",
         "8d26",
         "8d27",
         "8d28",
+        "8d2b",
         "8d2d",
+        "8d2f",
         "8d34",
         "8d35",
+        "8d37",
+        "8d38",
         "8d39",
         "8d3a",
         "8d44",
+        "8d4b",
         "8d4f",
         "8d54",
+        "8d56",
         "8d5a",
         "8d5b",
         "8d5e",
@@ -15639,15 +19723,19 @@
         "8d70",
         "8d76",
         "8d77",
+        "8d81",
         "8d85",
         "8d8a",
         "8d8b",
         "8d9f",
         "8da3",
         "8db3",
+        "8dc3",
+        "8dcc",
         "8dd1",
         "8ddd",
         "8ddf",
+        "8dea",
         "8def",
         "8df3",
         "8df5"
@@ -15657,8 +19745,12 @@
       "shard": "8e",
       "file": "data/shards/8e.json",
       "chars": [
+        "8e0f",
         "8e22",
+        "8e29",
+        "8e2a",
         "8e48",
+        "8e72",
         "8eab",
         "8eb2",
         "8eba"
@@ -15669,12 +19761,16 @@
       "file": "data/shards/8f.json",
       "chars": [
         "8f66",
+        "8f68",
         "8f6c",
+        "8f6e",
         "8f6f",
         "8f7b",
         "8f7d",
         "8f83",
+        "8f85",
         "8f86",
+        "8f88",
         "8f91",
         "8f93",
         "8f9b",
@@ -15684,6 +19780,7 @@
         "8fbe",
         "8fc5",
         "8fc7",
+        "8fc8",
         "8fce",
         "8fd0",
         "8fd1",
@@ -15695,6 +19792,7 @@
         "8fdd",
         "8fde",
         "8fdf",
+        "8feb",
         "8ff0",
         "8ff7",
         "8ff9",
@@ -15708,19 +19806,25 @@
         "9000",
         "9001",
         "9002",
+        "9003",
         "9009",
+        "900f",
         "9010",
         "9012",
         "9014",
+        "9017",
         "901a",
         "901b",
         "901f",
         "9020",
         "903b",
+        "903c",
         "9047",
         "904d",
         "9053",
         "9057",
+        "9065",
+        "906d",
         "9075",
         "907f",
         "9080",
@@ -15739,15 +19843,26 @@
       "chars": [
         "914d",
         "9152",
+        "9171",
+        "9177",
         "9178",
         "9189",
+        "918b",
         "9192",
         "91c7",
         "91ca",
         "91cc",
         "91cd",
+        "91ce",
         "91cf",
         "91d1"
+      ]
+    },
+    {
+      "shard": "92",
+      "file": "data/shards/92.json",
+      "chars": [
+        "9274"
       ]
     },
     {
@@ -15755,14 +19870,19 @@
       "file": "data/shards/94.json",
       "chars": [
         "9488",
+        "9493",
         "949f",
         "94a2",
         "94a5",
         "94b1",
+        "94bb",
         "94c1",
         "94c3",
         "94c5",
-        "94f6"
+        "94dc",
+        "94f6",
+        "94fa",
+        "94fe"
       ]
     },
     {
@@ -15775,11 +19895,14 @@
         "9519",
         "952e",
         "953b",
+        "9547",
         "955c",
         "957f",
         "95e8",
+        "95ea",
         "95ed",
         "95ee",
+        "95ef",
         "95f2",
         "95f4",
         "95f9",
@@ -15791,6 +19914,7 @@
       "file": "data/shards/96.json",
       "chars": [
         "9605",
+        "9614",
         "961f",
         "9632",
         "9633",
@@ -15809,13 +19933,18 @@
         "9664",
         "9669",
         "966a",
+        "9677",
         "968f",
+        "9690",
         "9694",
+        "969c",
         "96be",
+        "96c4",
         "96c6",
         "96e8",
         "96ea",
         "96f6",
+        "96f7",
         "96fe"
       ]
     },
@@ -15825,6 +19954,7 @@
       "chars": [
         "9700",
         "9707",
+        "9732",
         "9752",
         "9759",
         "975e",
@@ -15840,18 +19970,24 @@
       "file": "data/shards/98.json",
       "chars": [
         "9875",
+        "9876",
         "9879",
         "987a",
         "987b",
+        "987d",
         "987e",
         "987f",
         "9884",
         "9886",
+        "9888",
         "9891",
+        "9896",
         "9897",
         "9898",
         "989c",
+        "989d",
         "98ce",
+        "98d8",
         "98de",
         "98df"
       ]
@@ -15861,6 +19997,7 @@
       "file": "data/shards/99.json",
       "chars": [
         "9910",
+        "9965",
         "996d",
         "996e",
         "9970",
@@ -15869,6 +20006,7 @@
         "997c",
         "997f",
         "9986",
+        "9988",
         "9992",
         "9996",
         "9999"
@@ -15886,6 +20024,8 @@
         "9a8c",
         "9a91",
         "9a97",
+        "9aa4",
+        "9aa8",
         "9ad8"
       ]
     },
@@ -15901,7 +20041,8 @@
       "file": "data/shards/9c.json",
       "chars": [
         "9c7c",
-        "9c9c"
+        "9c9c",
+        "9ca8"
       ]
     },
     {
@@ -15911,6 +20052,7 @@
         "9e1f",
         "9e21",
         "9e2d",
+        "9ea6",
         "9ebb",
         "9ec4",
         "9ed1",
@@ -15927,7 +20069,8 @@
         "9f50",
         "9f7f",
         "9f84",
-        "9f99"
+        "9f99",
+        "9f9f"
       ]
     }
   ],
@@ -15952,9 +20095,11 @@
       "丢",
       "两",
       "严",
+      "丧",
       "个",
       "中",
       "丰",
+      "串",
       "临",
       "为",
       "主",
@@ -15964,6 +20109,7 @@
       "么",
       "义",
       "之",
+      "乌",
       "乎",
       "乏",
       "乐",
@@ -15979,6 +20125,7 @@
       "买",
       "乱",
       "了",
+      "予",
       "争",
       "事",
       "二",
@@ -15987,8 +20134,10 @@
       "云",
       "互",
       "五",
+      "井",
       "亚",
       "些",
+      "亡",
       "交",
       "产",
       "享",
@@ -16003,13 +20152,17 @@
       "介",
       "仍",
       "从",
+      "仓",
       "仔",
       "他",
+      "仗",
       "付",
       "代",
       "令",
       "以",
+      "仪",
       "们",
+      "仰",
       "件",
       "价",
       "任",
@@ -16040,11 +20193,14 @@
       "佛",
       "作",
       "你",
+      "佩",
       "佳",
       "使",
+      "侄",
       "例",
       "供",
       "依",
+      "侧",
       "便",
       "促",
       "俗",
@@ -16052,19 +20208,24 @@
       "信",
       "俩",
       "修",
+      "俱",
       "倍",
       "倒",
       "候",
       "借",
       "倡",
       "值",
+      "倾",
       "假",
       "做",
       "停",
       "健",
       "偶",
+      "偷",
+      "偿",
       "傅",
       "傍",
+      "储",
       "催",
       "傲",
       "傻",
@@ -16084,13 +20245,16 @@
       "八",
       "公",
       "六",
+      "兰",
       "共",
       "关",
       "兴",
+      "兵",
       "其",
       "具",
       "典",
       "养",
+      "兼",
       "内",
       "册",
       "再",
@@ -16112,13 +20276,16 @@
       "凌",
       "减",
       "几",
+      "凡",
       "凭",
       "凸",
       "凹",
       "出",
+      "击",
       "刀",
       "分",
       "切",
+      "刊",
       "划",
       "列",
       "则",
@@ -16133,29 +20300,38 @@
       "到",
       "制",
       "刷",
+      "券",
+      "刹",
       "刺",
       "刻",
       "前",
+      "剑",
       "剧",
       "剩",
       "剪",
       "副",
+      "割",
       "力",
       "劝",
       "办",
       "功",
       "加",
       "务",
+      "劣",
       "动",
       "助",
       "努",
       "励",
+      "劲",
       "劳",
       "势",
       "勇",
+      "勉",
       "勤",
       "勺",
+      "匀",
       "包",
+      "匆",
       "化",
       "北",
       "匙",
@@ -16209,6 +20385,7 @@
       "取",
       "受",
       "变",
+      "叙",
       "口",
       "古",
       "句",
@@ -16226,20 +20403,28 @@
       "吃",
       "各",
       "合",
+      "吉",
+      "吊",
       "同",
       "名",
       "后",
+      "吐",
       "向",
+      "吓",
       "吗",
+      "吞",
       "否",
       "吧",
       "吨",
       "含",
       "听",
+      "启",
       "吵",
       "吸",
       "吹",
       "呀",
+      "呆",
+      "呈",
       "告",
       "员",
       "呢",
@@ -16255,6 +20440,7 @@
       "咳",
       "咸",
       "品",
+      "哇",
       "哈",
       "响",
       "哎",
@@ -16271,16 +20457,23 @@
       "啊",
       "啡",
       "啤",
+      "啦",
       "喂",
       "善",
       "喊",
       "喜",
       "喝",
+      "喷",
       "喻",
+      "嗓",
       "嗽",
       "嘉",
+      "嘛",
+      "嘲",
       "嘴",
+      "嘿",
       "器",
+      "噪",
       "四",
       "回",
       "因",
@@ -16292,6 +20485,7 @@
       "国",
       "图",
       "圆",
+      "圈",
       "土",
       "在",
       "地",
@@ -16303,8 +20497,12 @@
       "坐",
       "块",
       "坚",
+      "坛",
+      "坡",
+      "垂",
       "垃",
       "型",
+      "埋",
       "城",
       "域",
       "培",
@@ -16313,11 +20511,16 @@
       "堆",
       "堵",
       "塑",
+      "塔",
+      "塞",
       "填",
       "境",
       "墙",
       "增",
+      "壁",
+      "壤",
       "士",
+      "壮",
       "声",
       "壶",
       "处",
@@ -16333,11 +20536,18 @@
       "天",
       "太",
       "夫",
+      "央",
       "失",
       "头",
+      "夸",
+      "夹",
+      "夺",
       "奇",
       "奈",
+      "奉",
       "奋",
+      "奏",
+      "奔",
       "奖",
       "套",
       "女",
@@ -16345,83 +20555,123 @@
       "她",
       "好",
       "如",
+      "妆",
       "妇",
       "妈",
+      "妙",
+      "妨",
       "妹",
       "妻",
       "始",
       "姐",
       "姑",
       "姓",
+      "委",
       "姥",
       "姨",
+      "姻",
       "姿",
       "威",
+      "娃",
       "娘",
       "娱",
+      "娶",
       "婆",
       "婚",
+      "婴",
       "媒",
+      "媳",
+      "嫁",
+      "嫌",
       "子",
+      "孕",
       "字",
       "存",
       "孙",
       "季",
+      "孤",
       "学",
       "孩",
       "它",
+      "宅",
       "守",
       "安",
       "完",
+      "宏",
+      "官",
       "定",
       "宜",
       "宝",
       "实",
       "宠",
+      "审",
       "客",
       "宣",
       "室",
+      "宫",
       "害",
+      "宴",
+      "宵",
       "家",
       "容",
       "宽",
       "宾",
       "宿",
+      "寂",
       "寄",
       "密",
       "富",
       "寒",
       "寓",
+      "寞",
       "察",
+      "寸",
       "对",
       "寻",
       "导",
+      "寿",
       "封",
+      "射",
       "将",
       "尊",
       "小",
       "少",
       "尔",
+      "尖",
+      "尘",
+      "尚",
       "尝",
       "尤",
+      "尬",
       "就",
+      "尴",
       "尺",
       "尽",
       "尾",
       "局",
       "层",
       "居",
+      "屈",
       "届",
       "屋",
       "屏",
       "展",
       "属",
+      "履",
       "山",
       "岁",
+      "岗",
+      "岛",
+      "岸",
+      "峰",
+      "崇",
+      "崭",
+      "州",
       "工",
       "左",
       "巧",
       "巨",
+      "巩",
       "差",
       "己",
       "已",
@@ -16431,8 +20681,10 @@
       "市",
       "布",
       "帅",
+      "帆",
       "师",
       "希",
+      "帝",
       "带",
       "席",
       "帮",
@@ -16445,9 +20697,11 @@
       "年",
       "并",
       "幸",
+      "幻",
       "幼",
       "幽",
       "广",
+      "庄",
       "庆",
       "床",
       "序",
@@ -16456,23 +20710,28 @@
       "底",
       "店",
       "府",
+      "庞",
       "度",
       "座",
       "庭",
       "康",
+      "廊",
       "延",
       "建",
       "开",
+      "异",
       "弃",
       "弄",
       "式",
       "引",
       "弟",
       "张",
+      "弥",
       "弯",
       "弱",
       "弹",
       "强",
+      "归",
       "当",
       "录",
       "形",
@@ -16482,11 +20741,15 @@
       "彼",
       "往",
       "征",
+      "径",
       "待",
       "很",
       "律",
+      "徒",
       "得",
+      "循",
       "微",
+      "德",
       "心",
       "必",
       "忆",
@@ -16494,13 +20757,16 @@
       "志",
       "忘",
       "忙",
+      "忧",
       "快",
       "念",
       "忽",
       "怀",
       "态",
       "怎",
+      "怒",
       "怕",
+      "怜",
       "思",
       "急",
       "性",
@@ -16510,23 +20776,33 @@
       "恋",
       "恐",
       "恢",
+      "恨",
       "恭",
       "息",
+      "恰",
+      "恶",
       "恼",
       "悄",
       "悉",
       "悔",
       "悠",
+      "患",
       "您",
+      "悲",
       "情",
       "惊",
+      "惑",
       "惜",
       "惠",
+      "惧",
+      "惩",
       "惯",
       "想",
+      "愁",
       "愉",
       "意",
       "感",
+      "愤",
       "愿",
       "慎",
       "慕",
@@ -16539,9 +20815,11 @@
       "戏",
       "成",
       "我",
+      "戒",
       "或",
       "战",
       "戚",
+      "截",
       "戴",
       "户",
       "房",
@@ -16549,13 +20827,17 @@
       "扇",
       "手",
       "才",
+      "扎",
+      "扑",
       "打",
       "扔",
+      "托",
       "扣",
       "执",
       "扩",
       "扫",
       "扬",
+      "扭",
       "扮",
       "扰",
       "扶",
@@ -16563,25 +20845,36 @@
       "找",
       "承",
       "技",
+      "抄",
       "把",
+      "抑",
       "抓",
       "投",
+      "抗",
       "折",
+      "抛",
       "抢",
       "护",
       "报",
+      "披",
       "抬",
       "抱",
+      "抵",
       "押",
       "抽",
       "担",
       "拆",
       "拉",
       "拍",
+      "拐",
       "拒",
+      "拔",
       "拖",
       "招",
+      "拜",
+      "拟",
       "拥",
+      "拦",
       "拨",
       "择",
       "括",
@@ -16593,20 +20886,28 @@
       "指",
       "按",
       "挑",
+      "挖",
       "挡",
       "挣",
       "挤",
       "挥",
+      "挫",
       "挺",
+      "捉",
       "捐",
+      "捕",
       "损",
       "捡",
       "换",
+      "捧",
       "据",
+      "捷",
       "授",
       "掉",
       "掌",
+      "掏",
       "排",
+      "探",
       "接",
       "控",
       "推",
@@ -16615,15 +20916,23 @@
       "提",
       "插",
       "握",
+      "援",
       "搜",
       "搞",
       "搬",
+      "搭",
+      "携",
       "摄",
+      "摆",
       "摇",
       "摔",
       "摘",
+      "摩",
       "摸",
+      "撑",
+      "撒",
       "撞",
+      "撤",
       "播",
       "擅",
       "操",
@@ -16631,6 +20940,7 @@
       "支",
       "收",
       "改",
+      "攻",
       "放",
       "政",
       "故",
@@ -16656,14 +20966,19 @@
       "施",
       "旁",
       "旅",
+      "旋",
       "族",
+      "旗",
       "无",
       "既",
       "日",
       "旦",
       "旧",
       "早",
+      "旬",
+      "旱",
       "时",
+      "昂",
       "昆",
       "明",
       "易",
@@ -16674,12 +20989,15 @@
       "是",
       "显",
       "晒",
+      "晕",
       "晚",
       "晨",
       "普",
       "景",
+      "晰",
       "晴",
       "智",
+      "晾",
       "暂",
       "暑",
       "暖",
@@ -16694,6 +21012,7 @@
       "有",
       "朋",
       "服",
+      "朗",
       "望",
       "朝",
       "期",
@@ -16702,8 +21021,10 @@
       "末",
       "本",
       "术",
+      "朴",
       "朵",
       "机",
+      "杀",
       "杂",
       "权",
       "李",
@@ -16713,23 +21034,34 @@
       "条",
       "来",
       "杯",
+      "杰",
       "松",
       "板",
       "极",
       "构",
       "析",
+      "枕",
       "林",
       "果",
+      "枝",
+      "枪",
+      "枯",
       "架",
       "某",
       "染",
+      "柔",
       "柜",
       "查",
+      "柴",
       "柿",
       "标",
+      "栋",
+      "栏",
       "树",
       "校",
+      "株",
       "样",
+      "核",
       "根",
       "格",
       "桃",
@@ -16738,19 +21070,30 @@
       "档",
       "桥",
       "桶",
+      "梁",
+      "梅",
       "梦",
       "梨",
       "梯",
+      "械",
       "检",
+      "棉",
+      "棋",
+      "棍",
       "棒",
+      "棕",
       "森",
       "棵",
       "椅",
       "植",
+      "椎",
+      "椒",
       "楚",
       "楼",
       "概",
+      "榜",
       "模",
+      "横",
       "橘",
       "橙",
       "橡",
@@ -16759,7 +21102,10 @@
       "欢",
       "欣",
       "欧",
+      "欲",
+      "欺",
       "款",
+      "歇",
       "歉",
       "歌",
       "止",
@@ -16767,17 +21113,24 @@
       "此",
       "步",
       "武",
+      "歪",
       "死",
       "殊",
+      "残",
+      "殖",
       "段",
       "母",
       "每",
+      "毒",
       "比",
       "毕",
       "毛",
+      "毫",
       "氏",
       "民",
       "气",
+      "氛",
+      "氧",
       "水",
       "永",
       "汁",
@@ -16789,7 +21142,9 @@
       "池",
       "污",
       "汤",
+      "汰",
       "汽",
+      "沃",
       "沉",
       "沙",
       "沟",
@@ -16801,14 +21156,18 @@
       "泉",
       "法",
       "泛",
+      "泡",
+      "泥",
       "注",
       "泪",
       "泳",
       "泼",
+      "洁",
       "洋",
       "洒",
       "洗",
       "洞",
+      "洪",
       "洲",
       "活",
       "派",
@@ -16821,15 +21180,29 @@
       "浏",
       "浓",
       "浪",
+      "浮",
+      "浴",
       "海",
       "消",
+      "涉",
+      "涌",
       "润",
       "涨",
+      "液",
+      "涵",
+      "淋",
+      "淘",
       "淡",
       "深",
+      "混",
+      "淹",
+      "添",
       "清",
       "渐",
+      "渠",
+      "渡",
       "温",
+      "港",
       "渴",
       "游",
       "湖",
@@ -16838,34 +21211,47 @@
       "滑",
       "滚",
       "满",
+      "滴",
       "漂",
       "漏",
       "演",
       "漠",
       "漫",
+      "漱",
+      "潜",
+      "潮",
       "澡",
       "激",
       "火",
+      "灭",
       "灯",
       "灰",
       "灵",
+      "灾",
+      "炎",
       "炒",
       "炸",
       "点",
       "炼",
+      "烂",
       "烈",
       "烟",
       "烤",
       "烦",
       "烧",
+      "烫",
       "热",
+      "焦",
       "然",
+      "煤",
       "照",
       "煮",
       "熊",
       "熟",
       "熬",
       "燃",
+      "燥",
+      "爆",
       "爬",
       "爱",
       "父",
@@ -16876,13 +21262,19 @@
       "牌",
       "牙",
       "牛",
+      "牢",
       "物",
+      "牵",
       "特",
+      "犯",
       "状",
       "犹",
       "狂",
       "狗",
+      "狠",
       "独",
+      "狮",
+      "狼",
       "猜",
       "猪",
       "猫",
@@ -16890,12 +21282,14 @@
       "猴",
       "率",
       "玉",
+      "王",
       "玩",
       "玫",
       "环",
       "现",
       "玻",
       "珍",
+      "珠",
       "班",
       "球",
       "理",
@@ -16904,72 +21298,99 @@
       "璃",
       "瓜",
       "瓶",
+      "瓷",
       "甚",
       "甜",
       "生",
+      "甥",
       "用",
+      "田",
       "由",
       "甲",
       "申",
       "电",
       "男",
       "画",
+      "畅",
       "界",
       "留",
+      "略",
       "番",
       "疑",
       "疗",
+      "疫",
       "疯",
+      "疲",
       "疼",
       "疾",
       "病",
+      "症",
+      "痒",
+      "痕",
       "痛",
       "瘦",
       "登",
       "白",
       "百",
       "的",
+      "皇",
       "皮",
       "盆",
       "益",
       "盐",
+      "监",
       "盒",
       "盖",
       "盘",
+      "盛",
       "目",
+      "盲",
       "直",
       "相",
+      "盼",
       "盾",
       "省",
+      "眉",
       "看",
       "真",
       "眠",
       "眼",
       "着",
+      "睁",
       "睛",
       "睡",
+      "督",
+      "瞧",
+      "瞬",
       "矛",
       "知",
+      "矩",
       "短",
       "矮",
       "石",
       "矿",
       "码",
+      "砍",
       "研",
+      "砖",
       "破",
       "础",
       "硕",
       "硬",
       "确",
       "碌",
+      "碍",
       "碎",
       "碗",
       "碰",
+      "碳",
       "示",
       "礼",
       "社",
+      "祖",
       "祝",
       "神",
+      "祥",
       "票",
       "祸",
       "禁",
@@ -16983,6 +21404,7 @@
       "秒",
       "秘",
       "租",
+      "秩",
       "积",
       "称",
       "移",
@@ -16990,6 +21412,9 @@
       "稍",
       "税",
       "稳",
+      "稻",
+      "稼",
+      "稿",
       "究",
       "穷",
       "空",
@@ -16998,32 +21423,44 @@
       "窄",
       "窗",
       "立",
+      "竖",
       "站",
       "竞",
       "竟",
       "章",
       "童",
+      "端",
       "竹",
       "笑",
       "笔",
       "符",
       "笨",
       "第",
+      "笼",
       "等",
       "筑",
+      "筒",
       "答",
+      "策",
+      "筛",
       "筷",
+      "筹",
       "签",
       "简",
       "算",
       "管",
+      "箭",
       "箱",
       "篇",
       "篮",
       "籍",
       "米",
       "类",
+      "粉",
+      "粒",
       "粗",
+      "粘",
+      "粥",
       "粮",
       "精",
       "糊",
@@ -17037,10 +21474,13 @@
       "紫",
       "累",
       "繁",
+      "纠",
       "红",
       "约",
       "级",
       "纪",
+      "纯",
+      "纳",
       "纷",
       "纸",
       "线",
@@ -17051,8 +21491,10 @@
       "终",
       "绍",
       "经",
+      "绒",
       "结",
       "绕",
+      "绘",
       "给",
       "络",
       "绝",
@@ -17065,10 +21507,14 @@
       "综",
       "绿",
       "缓",
+      "编",
       "缩",
       "缺",
+      "罐",
       "网",
+      "罕",
       "罚",
+      "罪",
       "置",
       "羊",
       "美",
@@ -17083,7 +21529,9 @@
       "者",
       "而",
       "耐",
+      "耗",
       "耳",
+      "耽",
       "聊",
       "职",
       "联",
@@ -17095,48 +21543,69 @@
       "肌",
       "肖",
       "肚",
+      "肝",
+      "肠",
+      "股",
       "肤",
       "肥",
+      "肩",
+      "肪",
       "肯",
       "育",
+      "肺",
+      "肿",
       "胁",
       "胃",
       "胆",
       "背",
       "胖",
       "胜",
+      "胞",
       "胡",
       "胳",
+      "胶",
+      "胸",
       "能",
+      "脂",
+      "脆",
       "脏",
       "脑",
+      "脖",
       "脚",
       "脱",
       "脸",
       "脾",
       "腐",
+      "腔",
       "腰",
       "腿",
       "膀",
       "膊",
       "膏",
+      "臂",
+      "臣",
       "自",
       "臭",
       "至",
       "致",
+      "舅",
+      "舌",
       "舍",
       "舒",
       "舞",
       "航",
       "般",
       "船",
+      "艘",
       "良",
       "艰",
       "色",
+      "艳",
       "艺",
       "节",
       "花",
       "苦",
+      "英",
       "苹",
       "范",
       "茄",
@@ -17146,26 +21615,37 @@
       "荣",
       "药",
       "获",
+      "菊",
+      "菌",
       "菜",
       "萄",
       "营",
       "落",
       "著",
       "葡",
+      "蓄",
       "蓝",
       "蔬",
       "蕉",
       "薄",
+      "薪",
+      "薯",
       "藏",
       "虎",
       "虑",
       "虚",
       "虫",
+      "虹",
       "虽",
+      "蚁",
+      "蚂",
       "蛇",
       "蛋",
+      "蜂",
+      "蜜",
       "蝴",
       "蝶",
+      "融",
       "血",
       "行",
       "街",
@@ -17175,16 +21655,20 @@
       "表",
       "衫",
       "衬",
+      "衰",
       "袋",
+      "袖",
       "袜",
       "被",
       "裁",
       "装",
+      "裕",
       "裙",
       "裤",
       "裹",
       "西",
       "要",
+      "覆",
       "见",
       "观",
       "规",
@@ -17195,6 +21679,7 @@
       "解",
       "触",
       "言",
+      "誉",
       "警",
       "计",
       "订",
@@ -17203,8 +21688,10 @@
       "让",
       "训",
       "议",
+      "讯",
       "记",
       "讲",
+      "讶",
       "许",
       "论",
       "设",
@@ -17220,6 +21707,7 @@
       "诗",
       "诚",
       "话",
+      "诞",
       "询",
       "该",
       "详",
@@ -17227,6 +21715,8 @@
       "误",
       "说",
       "请",
+      "诸",
+      "诺",
       "读",
       "课",
       "谁",
@@ -17234,28 +21724,39 @@
       "谅",
       "谈",
       "谊",
+      "谐",
+      "谓",
       "谢",
+      "谦",
       "谨",
       "豆",
       "象",
+      "豪",
       "豫",
       "貌",
       "贝",
       "负",
       "贡",
+      "财",
       "责",
       "败",
       "账",
       "货",
       "质",
+      "贫",
       "购",
+      "贯",
       "贴",
       "贵",
+      "贷",
+      "贸",
       "费",
       "贺",
       "资",
+      "赋",
       "赏",
       "赔",
+      "赖",
       "赚",
       "赛",
       "赞",
@@ -17264,30 +21765,42 @@
       "走",
       "赶",
       "起",
+      "趁",
       "超",
       "越",
       "趋",
       "趟",
       "趣",
       "足",
+      "跃",
+      "跌",
       "跑",
       "距",
       "跟",
+      "跪",
       "路",
       "跳",
       "践",
+      "踏",
       "踢",
+      "踩",
+      "踪",
       "蹈",
+      "蹲",
       "身",
       "躲",
       "躺",
       "车",
+      "轨",
       "转",
+      "轮",
       "软",
       "轻",
       "载",
       "较",
+      "辅",
       "辆",
+      "辈",
       "辑",
       "输",
       "辛",
@@ -17297,6 +21810,7 @@
       "达",
       "迅",
       "过",
+      "迈",
       "迎",
       "运",
       "近",
@@ -17308,6 +21822,7 @@
       "违",
       "连",
       "迟",
+      "迫",
       "述",
       "迷",
       "迹",
@@ -17315,19 +21830,25 @@
       "退",
       "送",
       "适",
+      "逃",
       "选",
+      "透",
       "逐",
       "递",
       "途",
+      "逗",
       "通",
       "逛",
       "速",
       "造",
       "逻",
+      "逼",
       "遇",
       "遍",
       "道",
       "遗",
+      "遥",
+      "遭",
       "遵",
       "避",
       "邀",
@@ -17340,40 +21861,54 @@
       "都",
       "配",
       "酒",
+      "酱",
+      "酷",
       "酸",
       "醉",
+      "醋",
       "醒",
       "采",
       "释",
       "里",
       "重",
+      "野",
       "量",
       "金",
+      "鉴",
       "针",
+      "钓",
       "钟",
       "钢",
       "钥",
       "钱",
+      "钻",
       "铁",
       "铃",
       "铅",
+      "铜",
       "银",
+      "铺",
+      "链",
       "销",
       "锁",
       "锅",
       "错",
       "键",
       "锻",
+      "镇",
       "镜",
       "长",
       "门",
+      "闪",
       "闭",
       "问",
+      "闯",
       "闲",
       "间",
       "闹",
       "闻",
       "阅",
+      "阔",
       "队",
       "防",
       "阳",
@@ -17392,16 +21927,22 @@
       "除",
       "险",
       "陪",
+      "陷",
       "随",
+      "隐",
       "隔",
+      "障",
       "难",
+      "雄",
       "集",
       "雨",
       "雪",
       "零",
+      "雷",
       "雾",
       "需",
       "震",
+      "露",
       "青",
       "静",
       "非",
@@ -17411,21 +21952,28 @@
       "鞋",
       "音",
       "页",
+      "顶",
       "项",
       "顺",
       "须",
+      "顽",
       "顾",
       "顿",
       "预",
       "领",
+      "颈",
       "频",
+      "颖",
       "颗",
       "题",
       "颜",
+      "额",
       "风",
+      "飘",
       "飞",
       "食",
       "餐",
+      "饥",
       "饭",
       "饮",
       "饰",
@@ -17434,6 +21982,7 @@
       "饼",
       "饿",
       "馆",
+      "馈",
       "馒",
       "首",
       "香",
@@ -17445,13 +21994,17 @@
       "验",
       "骑",
       "骗",
+      "骤",
+      "骨",
       "高",
       "魅",
       "鱼",
       "鲜",
+      "鲨",
       "鸟",
       "鸡",
       "鸭",
+      "麦",
       "麻",
       "黄",
       "黑",
@@ -17462,7 +22015,8 @@
       "齐",
       "齿",
       "龄",
-      "龙"
+      "龙",
+      "龟"
     ]
   },
   "audio": {
@@ -17471,10 +22025,10 @@
   },
   "words": {
     "dir": "data/words/",
-    "total": 15686,
+    "total": 17173,
     "vocab": 10940,
-    "dict": 4746,
-    "withExamples": 4517,
+    "dict": 6233,
+    "withExamples": 5529,
     "shards": [
       "4e00",
       "4e01",
@@ -17798,6 +22352,7 @@
       "52fa",
       "52fe",
       "52ff",
+      "5300",
       "5305",
       "5306",
       "5316",
@@ -18030,6 +22585,7 @@
       "578b",
       "57ab",
       "57ae",
+      "57c3",
       "57cb",
       "57ce",
       "57f9",
@@ -18070,6 +22626,7 @@
       "5929",
       "592a",
       "592b",
+      "592e",
       "592f",
       "5931",
       "5934",
@@ -18146,6 +22703,7 @@
       "5b75",
       "5b81",
       "5b83",
+      "5b85",
       "5b87",
       "5b88",
       "5b89",
@@ -18179,6 +22737,7 @@
       "5bd2",
       "5bd3",
       "5bdd",
+      "5bde",
       "5bdf",
       "5be1",
       "5be5",
@@ -18687,6 +23246,7 @@
       "665a",
       "666e",
       "666f",
+      "6670",
       "6674",
       "6676",
       "667a",
@@ -18873,6 +23433,7 @@
       "6c72",
       "6c79",
       "6c7d",
+      "6c83",
       "6c89",
       "6c8f",
       "6c90",
@@ -19228,6 +23789,7 @@
       "789f",
       "78a7",
       "78b0",
+      "78b3",
       "78c1",
       "78c5",
       "78cb",
@@ -19343,6 +23905,7 @@
       "7cca",
       "7cd6",
       "7cdf",
+      "7cef",
       "7cfb",
       "7d0a",
       "7d20",
@@ -19669,6 +24232,7 @@
       "8baf",
       "8bb0",
       "8bb2",
+      "8bb6",
       "8bb8",
       "8bb9",
       "8bba",
@@ -20081,6 +24645,7 @@
       "9a70",
       "9a71",
       "9a73",
+      "9a74",
       "9a7b",
       "9a7e",
       "9a82",
@@ -20111,6 +24676,7 @@
       "9e26",
       "9e2d",
       "9e3d",
+      "9e3f",
       "9e45",
       "9e4f",
       "9e64",

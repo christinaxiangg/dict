@@ -151,8 +151,8 @@ test.describe('搜索与查字', () => {
   })
 
   test('拼音结果超过 50 个时分页加载更多', async ({ page }) => {
-    // 合成数据里拼音为 yi 的字最多，验证“加载更多”只追加不重复
-    await page.goto('/#/search?q=yi')
+    // 当前字表中读音为 ji 的字最多，验证“加载更多”只追加不重复
+    await page.goto('/#/search?q=ji')
     const status = page.locator('.search-status')
     await expect(status).toContainText('找到')
     const totalText = await status.textContent()
