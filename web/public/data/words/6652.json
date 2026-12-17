@@ -1,1 +1,1 @@
-{"shard":"6652","words":[{"w":"晒","p":"shài","py":["shài"],"lv":"5","lo":5,"pos":"动","src":"vocab","ex":[]}]}
+{"shard":"6652","words":[{"w":"晒","p":"shài","py":["shài"],"lv":"5","lo":5,"pos":"动","src":"vocab","ex":[{"t":"妈妈在晒衣服。","py":["mā","ma","zài","shài","yī","fu",null]},{"t":"我们晒太阳。","py":["wǒ","men","shài","tài","yáng",null]}]},{"w":"晒太阳","p":"shài tài yáng","py":["shài","tài","yáng"],"lv":"5","lo":5,"pos":"字典词语","src":"dict","ex":[{"t":"我们晒太阳。","py":["wǒ","men","shài","tài","yáng",null]}]}]}

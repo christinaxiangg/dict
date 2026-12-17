@@ -1063,3 +1063,61 @@
       meanings: [小巷。]
       words: [{t: 弄堂, pinyin: "lòng táng"}, {t: 里弄, pinyin: "lǐ lòng"}]
       sentences: [这条弄堂很窄。, 我们住在里弄里。]
+晒:
+  readings: [shài]
+  meanings: [把东西放在阳光下。]
+  words: [{t: 晒太阳}, {t: 晾晒}, {t: 日晒}]
+  sentences: [妈妈在晒衣服。, 我们晒太阳。]
+奈:
+  readings: [nài]
+  meanings: [表示没有办法或如何。]
+  words: [{t: 无奈}, {t: 奈何}]
+  sentences: [我很无奈。, 我无可奈何地离开了。]
+派:
+  readings: [pài]
+  meanings: [分遣或安排。]
+  words: [{t: 派人}, {t: 派遣}, {t: 派别}, {t: 气派}]
+  sentences: [老师派我去开会。, 他穿着很气派。]
+欧:
+  readings: [ōu]
+  meanings: [表示歌唱。]
+  words: [{t: 欧洲}, {t: 东欧}, {t: 西欧}, {t: 北欧}]
+  sentences: [她想去欧洲旅游。, 保加利亚在欧洲的东南部。]
+炸:
+  readings: [zhà, zhá]
+  by_reading:
+    zhà:
+      meanings: [物体突然破裂。]
+      words: [{t: 炸药}, {t: 轰炸}, {t: 炸开}, {t: 炸裂}]
+      sentences: [工人用炸药把石头炸开了。, 战争时期，这座城市被轰炸过。]
+    zhá:
+      meanings: [把食物放入热油中。]
+      words: [{t: 炸糕}, {t: 炸鱼}, {t: 油炸}, {t: 炸酱}]
+      sentences: [我正在吃炸鱼。, 妈妈炸了几个鸡蛋。]
+藏:
+  readings: [cáng, zàng]
+  by_reading:
+    cáng:
+      meanings: [隐匿起来。]
+      words: [{t: 收藏}, {t: 珍藏}, {t: 隐藏}, {t: 藏品}]
+      sentences: [他喜欢收藏旧书和邮票。, 这本旧书他珍藏了很多年。]
+    zàng:
+      meanings: [内脏或宝物。]
+      words: [{t: 宝藏, pinyin: "bǎo zàng"}, {t: 西藏, pinyin: "xī zàng"}, {t: 藏历, pinyin: "zàng lì"}]
+      sentences: [他去过西藏。, 山里有很多宝藏。]
+刺:
+  readings: [cì]
+  meanings: [尖的东西扎入。]
+  words: [{t: 刺激}, {t: 冲刺}, {t: 刺眼}, {t: 刺耳}]
+  sentences: [中午的太阳很刺眼，你戴上帽子吧。, 那个声音太刺耳了，我睡不着。]
+扇:
+  readings: [shàn, shān]
+  by_reading:
+    shàn:
+      meanings: [摇动取凉的用具。]
+      words: [{t: 扇子}, {t: 电扇}, {t: 风扇}, {t: 折扇}]
+      sentences: [奶奶夏天总带一把扇子。, 这把漂亮的扇子是我买的。]
+    shān:
+      meanings: [摇动或鼓动。]
+      words: [{t: 扇风, pinyin: "shān fēng"}, {t: 扇动, pinyin: "shān dòng"}, {t: 扇凉, pinyin: "shān liáng"}]
+      sentences: [妈妈给我扇风。, 他轻轻扇动扇子。]

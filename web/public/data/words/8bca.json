@@ -1,1 +1,1 @@
-{"shard":"8bca","words":[{"w":"诊断","p":"zhěnduàn","py":["zhěn","duàn"],"lv":"5","lo":5,"pos":"动","src":"vocab","ex":[]},{"w":"诊所","p":"zhěnsuǒ","py":["zhěn","suǒ"],"lv":"7-9","lo":7,"pos":"名","src":"vocab","ex":[]}]}
+{"shard":"8bca","words":[{"w":"诊断","p":"zhěnduàn","py":["zhěn","duàn"],"lv":"5","lo":5,"pos":"动","src":"vocab","ex":[{"t":"医生很快就诊断出了他的病。","py":["yī","sheng","hěn","kuài","jiù","zhěn","duàn","chū","le","tā","de","bìng",null]}]},{"w":"诊所","p":"zhěnsuǒ","py":["zhěn","suǒ"],"lv":"7-9","lo":7,"pos":"名","src":"vocab","ex":[]}]}

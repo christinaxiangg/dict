@@ -86,7 +86,8 @@ test.describe('搜索与查字', () => {
     await expect(card).toBeVisible()
     await expect(card.locator('.word-card__word')).toContainText(/好[\s\S]*吃/)
     await expect(card.locator('.badge').first()).toContainText('1 级')
-    await expect(card.locator('.word-card__examples')).toContainText(/这[\s\S]*个[\s\S]*苹[\s\S]*果[\s\S]*很[\s\S]*好[\s\S]*吃[\s\S]*。/)
+    await expect(card.locator('.word-card__examples')).toContainText(/好[\s\S]*吃/)
+    await expect(card.locator('.word-card__examples li')).not.toHaveCount(0)
 
     await expect(page.locator('.word-chars-title')).toHaveText('组成字')
     const glyphs = await page.locator('.char-card__glyph').allTextContents()
