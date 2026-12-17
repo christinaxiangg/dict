@@ -994,3 +994,72 @@
       meanings: [不干净。]
       words: [{t: 脏话}, {t: 脏水}, {t: 肮脏}, {t: 弄脏}]
       sentences: [这件衣服很脏。, 不要把水弄脏了。]
+赚:
+  readings: [zhuàn]
+  meanings: [获得利润。]
+  words: [{t: 赚钱}, {t: 赚取}, {t: 赚到}, {t: 净赚}]
+  sentences: [他靠劳动赚钱。, 这家店每天能赚不少钱。]
+弹:
+  readings: [dàn, tán]
+  by_reading:
+    dàn:
+      meanings: [能够发射的武器。]
+      words: [{t: 子弹}, {t: 导弹}, {t: 炮弹}, {t: 弹弓}]
+      sentences: [警察发现了一颗旧子弹。, 这个玩具弹弓不能乱射。]
+    tán:
+      meanings: [用手指拨动或演奏。]
+      words: [{t: 弹性}, {t: 弹琴}, {t: 弹奏}, {t: 动弹}]
+      sentences: [他会弹琴。, 这份工作的时间很有弹性。]
+彩:
+  readings: [cǎi]
+  meanings: [多种颜色。]
+  words: [{t: 精彩}, {t: 彩色}, {t: 色彩}, {t: 彩虹}]
+  sentences: [天空出现了一道彩虹。, 孩子们喜欢彩色铅笔。]
+死:
+  readings: [sǐ]
+  meanings: [失去生命。]
+  words: [{t: 死心}, {t: 生死}, {t: 死活}, {t: 救死扶伤}]
+  sentences: [这是一个关系到生死的重要问题。, 找了很久找不到，他只好死心。]
+氏:
+  readings: [shì]
+  meanings: [姓的名称或流派。]
+  words: [{t: 姓氏}, {t: 摄氏度}, {t: 氏族}, {t: 氏族社会}]
+  sentences: [今天气温是三十摄氏度。, 请在这张表上写下你的姓氏。]
+观:
+  readings: [guān, guàn]
+  by_reading:
+    guān:
+      meanings: [看或看法。]
+      words: [{t: 参观}, {t: 观众}, {t: 观看}, {t: 观点}]
+      sentences: [这个看法太主观了，不一定对。, 我们参观了这个工厂。]
+    guàn:
+      meanings: [宫门外的建筑或楼台。]
+      words: [{t: 道观, pinyin: "dào guàn"}, {t: 楼观, pinyin: "lóu guàn"}, {t: 台观, pinyin: "tái guàn"}]
+      sentences: [山顶有一座道观。, 山上有一座楼观。]
+俩:
+  readings: [liǎ]
+  meanings: [两个人。]
+  words: [{t: 他俩}, {t: 爷俩}, {t: 他们俩}, {t: 俩人}]
+  sentences: [他们俩常一起吃饭。, 他们俩是好朋友。]
+匙:
+  readings: [chí, shi]
+  by_reading:
+    chí:
+      meanings: [小勺子。]
+      words: [{t: 匙子}, {t: 汤匙}, {t: 茶匙}]
+      sentences: [这把匙子是用来喝汤的。, 你用汤匙吃过米饭吗？]
+    shi:
+      meanings: [开锁用的工具。]
+      words: [{t: 钥匙, pinyin: "yào shi"}, {t: 钥匙扣, pinyin: "yào shi kòu"}]
+      sentences: [我把钥匙放在桌上。, 妈妈出门时带了钥匙。]
+弄:
+  readings: [nòng, lòng]
+  by_reading:
+    nòng:
+      meanings: [玩耍或做某种动作。]
+      words: [{t: 玩弄}, {t: 嘲弄}, {t: 弄脏}, {t: 弄错}]
+      sentences: [请不要弄脏衣服。, 他弄错了这个问题。]
+    lòng:
+      meanings: [小巷。]
+      words: [{t: 弄堂, pinyin: "lòng táng"}, {t: 里弄, pinyin: "lǐ lòng"}]
+      sentences: [这条弄堂很窄。, 我们住在里弄里。]

@@ -2357,6 +2357,11 @@
       "representative": "力",
       "file": "audio/li4.mp3"
     },
+    "lia3": {
+      "pinyin": "liǎ",
+      "representative": "俩",
+      "file": "audio/lia3.mp3"
+    },
     "lian2": {
       "pinyin": "lián",
       "representative": "连",
@@ -2481,6 +2486,11 @@
       "pinyin": "lǒng",
       "representative": "拢",
       "file": "audio/long3.mp3"
+    },
+    "long4": {
+      "pinyin": "lòng",
+      "representative": "弄",
+      "file": "audio/long4.mp3"
     },
     "lou2": {
       "pinyin": "lóu",
@@ -3404,7 +3414,7 @@
     },
     "qiang3": {
       "pinyin": "qiǎng",
-      "representative": "抢",
+      "representative": "强",
       "file": "audio/qiang3.mp3"
     },
     "qiao1": {
@@ -3927,6 +3937,11 @@
       "representative": "圣",
       "file": "audio/sheng4.mp3"
     },
+    "shi": {
+      "pinyin": "shi",
+      "representative": "匙",
+      "file": "audio/shi.mp3"
+    },
     "shi1": {
       "pinyin": "shī",
       "representative": "尸",
@@ -3951,11 +3966,6 @@
       "pinyin": "shōu",
       "representative": "收",
       "file": "audio/shou1.mp3"
-    },
-    "shou2": {
-      "pinyin": "shóu",
-      "representative": "熟",
-      "file": "audio/shou2.mp3"
     },
     "shou3": {
       "pinyin": "shǒu",
@@ -5632,11 +5642,9 @@
     "lei1",
     "leng1",
     "li1",
-    "lia3",
     "lie",
     "lie1",
     "lie2",
-    "long4",
     "lou1",
     "luo",
     "men1",
@@ -5655,7 +5663,7 @@
     "qie2",
     "rang1",
     "sang4",
-    "shi",
+    "shou2",
     "shua4",
     "suo4",
     "tiao3",
