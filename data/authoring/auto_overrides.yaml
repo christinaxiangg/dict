@@ -961,3 +961,36 @@
   meanings: [光线被挡后形成的暗像。]
   words: [{t: 电影}, {t: 影子}, {t: 影响}, {t: 身影}]
   sentences: [我们去看电影。, 树上有一个影子。]
+着:
+  readings: [zháo, zhuó, zhāo]
+  by_reading:
+    zhāo:
+      meanings: [下一步棋或一种计策。]
+      words: [{t: 一着, pinyin: "yì zhāo"}, {t: 着数, pinyin: "zhāo shù"}]
+      sentences: [这一着真厉害。, 他先走了一着。]
+绿:
+  readings: [lǜ, lù]
+  by_reading:
+    lù:
+      meanings: [山林之间。]
+      words: [{t: 绿林, pinyin: "lù lín"}, {t: 绿林好汉, pinyin: "lù lín hǎo hàn"}]
+      sentences: [绿林里有很多树。, 山里有绿林好汉。]
+色:
+  readings: [sè, shǎi]
+  by_reading:
+    shǎi:
+      meanings: [游戏用的小方块。]
+      words: [{t: 色子, pinyin: "shǎi zi"}, {t: 玩色子, pinyin: "wán shǎi zi"}]
+      sentences: [这个色子有六个面。, 大家一起玩色子。]
+丢:
+  readings: [diū]
+  meanings: [遗失或扔掉。]
+  words: [{t: 丢失}, {t: 丢脸}, {t: 丢人}, {t: 丢弃}]
+  sentences: [我把钥匙丢了。, 他不小心丢了钱包。]
+脏:
+  readings: [zāng, zàng]
+  by_reading:
+    zāng:
+      meanings: [不干净。]
+      words: [{t: 脏话}, {t: 脏水}, {t: 肮脏}, {t: 弄脏}]
+      sentences: [这件衣服很脏。, 不要把水弄脏了。]

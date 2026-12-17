@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:10:37+00:00",
+  "generatedAt": "2026-12-17T14:47:45+00:00",
   "scope": {
     "chars": null,
     "levels": null,
@@ -9,27 +9,27 @@
     "catalogTotal": 3500,
     "charFiles": 3500,
     "status": {
-      "draft": 3235,
+      "draft": 2840,
       "checked": 0,
-      "published": 265
+      "published": 660
     },
     "scopedStatus": {
-      "draft": 3235,
+      "draft": 2840,
       "checked": 0,
-      "published": 265
+      "published": 660
     },
-    "pendingPlaceholderDrafts": 3235,
+    "pendingPlaceholderDrafts": 2840,
     "issues": {
       "block_build": 0,
-      "block_publish": 3235,
-      "warning": 182
+      "block_publish": 2840,
+      "warning": 332
     },
     "byRule": {
-      "block_publish:draft_incomplete": 3235,
-      "warning:circular_two_hop": 37,
-      "warning:duplicate_content": 2,
-      "warning:strokes_mismatch": 1,
-      "warning:superlevel": 142
+      "block_publish:draft_incomplete": 2840,
+      "warning:circular_two_hop": 77,
+      "warning:duplicate_content": 29,
+      "warning:strokes_mismatch": 2,
+      "warning:superlevel": 224
     },
     "blockingBuild": false,
     "passed": true
@@ -37,20 +37,6 @@
   "issues": [
     {
       "char": "丁",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "万",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "丈",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -85,20 +71,6 @@
       "path": ""
     },
     {
-      "char": "且",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "世",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "丘",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -113,13 +85,6 @@
       "path": ""
     },
     {
-      "char": "业",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "丛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -128,13 +93,6 @@
     },
     {
       "char": "丝",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "丢",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -197,13 +155,6 @@
       "path": ""
     },
     {
-      "char": "主",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "丽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -219,13 +170,6 @@
     },
     {
       "char": "乃",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "久",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -254,13 +198,6 @@
     },
     {
       "char": "乍",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "乎",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -365,13 +302,6 @@
       "path": ""
     },
     {
-      "char": "于",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "亏",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -415,13 +345,6 @@
     },
     {
       "char": "亢",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "交",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -519,21 +442,7 @@
       "path": ""
     },
     {
-      "char": "介",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "仍",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "从",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -701,13 +610,6 @@
       "path": ""
     },
     {
-      "char": "伞",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "伟",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -799,20 +701,6 @@
       "path": ""
     },
     {
-      "char": "但",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "位",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "佐",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -821,13 +709,6 @@
     },
     {
       "char": "佑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "体",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1044,13 +925,6 @@
       "path": ""
     },
     {
-      "char": "信",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "俩",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1128,13 +1002,6 @@
       "path": ""
     },
     {
-      "char": "借",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "倡",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1170,13 +1037,6 @@
       "path": ""
     },
     {
-      "char": "假",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "偎",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1192,13 +1052,6 @@
     },
     {
       "char": "停",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "健",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1262,13 +1115,6 @@
     },
     {
       "char": "傻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "像",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1401,21 +1247,7 @@
       "path": ""
     },
     {
-      "char": "全",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "兰",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "共",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1429,13 +1261,6 @@
       "path": ""
     },
     {
-      "char": "其",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "具",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1443,21 +1268,7 @@
       "path": ""
     },
     {
-      "char": "典",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "兹",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "养",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1513,13 +1324,6 @@
       "path": ""
     },
     {
-      "char": "冒",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "冗",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1562,13 +1366,6 @@
       "path": ""
     },
     {
-      "char": "冬",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "冯",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -1576,21 +1373,7 @@
       "path": ""
     },
     {
-      "char": "冰",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "冲",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "决",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1618,35 +1401,7 @@
       "path": ""
     },
     {
-      "char": "净",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "凄",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "准",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "凉",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "凌",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1821,21 +1576,7 @@
       "path": ""
     },
     {
-      "char": "刚",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "创",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "初",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1870,28 +1611,7 @@
       "path": ""
     },
     {
-      "char": "别",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "刮",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "制",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "刷",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -1913,13 +1633,6 @@
     },
     {
       "char": "刺",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "刻",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2024,21 +1737,7 @@
       "path": ""
     },
     {
-      "char": "力",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "劝",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "办",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2052,42 +1751,7 @@
       "path": ""
     },
     {
-      "char": "加",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "务",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "劣",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "动",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "助",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "努",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2185,13 +1849,6 @@
       "path": ""
     },
     {
-      "char": "勺",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "勾",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2234,20 +1891,6 @@
       "path": ""
     },
     {
-      "char": "化",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "北",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "匙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2277,13 +1920,6 @@
     },
     {
       "char": "匹",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "区",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2353,20 +1989,6 @@
       "path": ""
     },
     {
-      "char": "单",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "南",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "博",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2382,13 +2004,6 @@
     },
     {
       "char": "占",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "卡",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2417,13 +2032,6 @@
     },
     {
       "char": "卧",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "卫",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2501,13 +2109,6 @@
     },
     {
       "char": "厅",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "历",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2598,20 +2199,6 @@
       "path": ""
     },
     {
-      "char": "参",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "又",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "叉",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2626,13 +2213,6 @@
       "path": ""
     },
     {
-      "char": "双",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "反",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2640,28 +2220,7 @@
       "path": ""
     },
     {
-      "char": "叔",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "取",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "受",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "变",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2690,13 +2249,6 @@
     },
     {
       "char": "古",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "句",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -2752,20 +2304,6 @@
       "path": ""
     },
     {
-      "char": "史",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "右",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "叶",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2815,13 +2353,6 @@
       "path": ""
     },
     {
-      "char": "合",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "吉",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -2844,13 +2375,6 @@
     },
     {
       "char": "吐",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "向",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3032,13 +2556,6 @@
       "path": ""
     },
     {
-      "char": "告",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "呐",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3053,13 +2570,6 @@
       "path": ""
     },
     {
-      "char": "员",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "呛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3068,13 +2578,6 @@
     },
     {
       "char": "呜",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "周",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3158,13 +2661,6 @@
       "path": ""
     },
     {
-      "char": "咖",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "咙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3194,13 +2690,6 @@
     },
     {
       "char": "咬",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "咱",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3277,13 +2766,6 @@
       "path": ""
     },
     {
-      "char": "响",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "哎",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3327,13 +2809,6 @@
     },
     {
       "char": "哩",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "哭",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3460,27 +2935,6 @@
     },
     {
       "char": "啄",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "啊",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "啡",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "啤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3669,13 +3123,6 @@
       "path": ""
     },
     {
-      "char": "嘴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "嘶",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3767,13 +3214,6 @@
       "path": ""
     },
     {
-      "char": "因",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "团",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3782,13 +3222,6 @@
     },
     {
       "char": "囤",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "园",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3817,13 +3250,6 @@
     },
     {
       "char": "固",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "图",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -3865,13 +3291,6 @@
       "path": ""
     },
     {
-      "char": "场",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "圾",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -3907,21 +3326,7 @@
       "path": ""
     },
     {
-      "char": "坏",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "坑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "坚",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4089,13 +3494,6 @@
       "path": ""
     },
     {
-      "char": "城",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "域",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4222,13 +3620,6 @@
       "path": ""
     },
     {
-      "char": "境",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "墅",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4306,13 +3697,6 @@
       "path": ""
     },
     {
-      "char": "声",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "壳",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4321,34 +3705,6 @@
     },
     {
       "char": "壹",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "处",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "备",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "复",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "夏",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4370,13 +3726,6 @@
     },
     {
       "char": "够",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "夫",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4411,13 +3760,6 @@
       "path": ""
     },
     {
-      "char": "头",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "夷",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4440,13 +3782,6 @@
     },
     {
       "char": "夺",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "奇",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4544,13 +3879,6 @@
       "path": ""
     },
     {
-      "char": "如",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "妃",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4628,13 +3956,6 @@
       "path": ""
     },
     {
-      "char": "妻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "姆",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4649,21 +3970,7 @@
       "path": ""
     },
     {
-      "char": "始",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "姑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "姓",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4692,13 +3999,6 @@
     },
     {
       "char": "姥",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "姨",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4797,13 +4097,6 @@
     },
     {
       "char": "婉",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "婚",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -4936,13 +4229,6 @@
       "path": ""
     },
     {
-      "char": "季",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "孤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -4992,21 +4278,7 @@
       "path": ""
     },
     {
-      "char": "安",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "宋",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "完",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5041,13 +4313,6 @@
       "path": ""
     },
     {
-      "char": "定",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "宛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5056,13 +4321,6 @@
     },
     {
       "char": "宝",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "实",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5084,13 +4342,6 @@
     },
     {
       "char": "宣",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "室",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5125,13 +4376,6 @@
       "path": ""
     },
     {
-      "char": "害",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "宴",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5146,21 +4390,7 @@
       "path": ""
     },
     {
-      "char": "容",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "宽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "宾",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5307,13 +4537,6 @@
       "path": ""
     },
     {
-      "char": "封",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "射",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5370,13 +4593,6 @@
       "path": ""
     },
     {
-      "char": "尝",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "尤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5392,13 +4608,6 @@
     },
     {
       "char": "尬",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "就",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5468,20 +4677,6 @@
       "path": ""
     },
     {
-      "char": "层",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "居",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "屈",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5503,13 +4698,6 @@
       "path": ""
     },
     {
-      "char": "屋",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "屎",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5525,13 +4713,6 @@
     },
     {
       "char": "屑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "展",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5790,13 +4971,6 @@
       "path": ""
     },
     {
-      "char": "左",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "巧",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5819,27 +4993,6 @@
     },
     {
       "char": "巫",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "差",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "己",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "已",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -5902,13 +5055,6 @@
       "path": ""
     },
     {
-      "char": "希",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "帐",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -5958,21 +5104,7 @@
       "path": ""
     },
     {
-      "char": "带",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "席",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "帮",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6015,20 +5147,6 @@
     },
     {
       "char": "幢",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "干",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "平",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6119,21 +5237,7 @@
       "path": ""
     },
     {
-      "char": "应",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "底",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "店",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6204,13 +5308,6 @@
     },
     {
       "char": "庶",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "康",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6336,13 +5433,6 @@
       "path": ""
     },
     {
-      "char": "张",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "弥",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -6393,13 +5483,6 @@
     },
     {
       "char": "归",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "当",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6477,13 +5560,6 @@
     },
     {
       "char": "彼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "往",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6588,20 +5664,6 @@
       "path": ""
     },
     {
-      "char": "心",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "必",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "忆",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -6630,13 +5692,6 @@
       "path": ""
     },
     {
-      "char": "忘",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "忠",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -6645,13 +5700,6 @@
     },
     {
       "char": "忧",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "快",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6714,13 +5762,6 @@
       "path": ""
     },
     {
-      "char": "怕",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "怖",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -6729,13 +5770,6 @@
     },
     {
       "char": "怜",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "思",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -6756,13 +5790,6 @@
       "path": ""
     },
     {
-      "char": "急",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "性",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -6777,21 +5804,7 @@
       "path": ""
     },
     {
-      "char": "怪",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "怯",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "总",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7008,13 +6021,6 @@
       "path": ""
     },
     {
-      "char": "情",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "惊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7106,13 +6112,6 @@
       "path": ""
     },
     {
-      "char": "惯",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "惰",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7155,13 +6154,6 @@
       "path": ""
     },
     {
-      "char": "意",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "愕",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7170,13 +6162,6 @@
     },
     {
       "char": "愚",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "感",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7198,13 +6183,6 @@
     },
     {
       "char": "愧",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "愿",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7233,13 +6211,6 @@
     },
     {
       "char": "慕",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "慢",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7309,13 +6280,6 @@
       "path": ""
     },
     {
-      "char": "懂",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "懈",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7372,28 +6336,7 @@
       "path": ""
     },
     {
-      "char": "戏",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "成",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "戒",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "或",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7442,13 +6385,6 @@
       "path": ""
     },
     {
-      "char": "所",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "扁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7457,13 +6393,6 @@
     },
     {
       "char": "扇",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "才",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7527,13 +6456,6 @@
     },
     {
       "char": "扩",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "扫",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7624,13 +6546,6 @@
       "path": ""
     },
     {
-      "char": "把",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "抑",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7715,20 +6630,6 @@
       "path": ""
     },
     {
-      "char": "护",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "报",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "披",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7792,13 +6693,6 @@
       "path": ""
     },
     {
-      "char": "担",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "拆",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -7821,13 +6715,6 @@
     },
     {
       "char": "拌",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "拍",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -7960,13 +6847,6 @@
       "path": ""
     },
     {
-      "char": "择",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "括",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -8031,20 +6911,6 @@
     },
     {
       "char": "拾",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "拿",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "持",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -8170,13 +7036,6 @@
       "path": ""
     },
     {
-      "char": "挺",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "挽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -8275,13 +7134,6 @@
       "path": ""
     },
     {
-      "char": "换",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "捣",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -8290,13 +7142,6 @@
     },
     {
       "char": "捧",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "据",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -8408,13 +7253,6 @@
       "path": ""
     },
     {
-      "char": "接",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "控",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -8479,13 +7317,6 @@
     },
     {
       "char": "描",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "提",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -8605,13 +7436,6 @@
     },
     {
       "char": "搞",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "搬",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -8849,13 +7673,6 @@
       "path": ""
     },
     {
-      "char": "收",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "改",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -8870,21 +7687,7 @@
       "path": ""
     },
     {
-      "char": "放",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "政",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "故",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -8961,13 +7764,6 @@
       "path": ""
     },
     {
-      "char": "数",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "敲",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9017,13 +7813,6 @@
       "path": ""
     },
     {
-      "char": "料",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "斜",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9032,13 +7821,6 @@
     },
     {
       "char": "斟",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "斤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9080,28 +7862,7 @@
       "path": ""
     },
     {
-      "char": "方",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "施",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "旁",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "旅",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9144,13 +7905,6 @@
     },
     {
       "char": "旦",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "旧",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9227,13 +7981,6 @@
       "path": ""
     },
     {
-      "char": "易",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "昔",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9242,13 +7989,6 @@
     },
     {
       "char": "映",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "春",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9360,13 +8100,6 @@
       "path": ""
     },
     {
-      "char": "晴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "晶",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9465,13 +8198,6 @@
       "path": ""
     },
     {
-      "char": "更",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "曹",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9500,21 +8226,7 @@
       "path": ""
     },
     {
-      "char": "最",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "朗",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "望",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9549,13 +8261,6 @@
       "path": ""
     },
     {
-      "char": "末",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "术",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9571,13 +8276,6 @@
     },
     {
       "char": "朴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "朵",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9626,13 +8324,6 @@
       "path": ""
     },
     {
-      "char": "李",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "杏",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9668,13 +8359,6 @@
       "path": ""
     },
     {
-      "char": "束",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "杠",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9704,20 +8388,6 @@
     },
     {
       "char": "松",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "板",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "极",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -9878,13 +8548,6 @@
       "path": ""
     },
     {
-      "char": "查",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "柬",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9955,13 +8618,6 @@
       "path": ""
     },
     {
-      "char": "树",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "栓",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -9991,13 +8647,6 @@
     },
     {
       "char": "核",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "根",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10172,13 +8821,6 @@
       "path": ""
     },
     {
-      "char": "梯",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "械",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -10187,13 +8829,6 @@
     },
     {
       "char": "梳",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "检",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10326,28 +8961,7 @@
       "path": ""
     },
     {
-      "char": "楚",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "楷",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "楼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "概",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10515,13 +9129,6 @@
       "path": ""
     },
     {
-      "char": "次",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "欣",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -10579,13 +9186,6 @@
     },
     {
       "char": "此",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "步",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10676,13 +9276,6 @@
       "path": ""
     },
     {
-      "char": "段",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "殷",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -10718,21 +9311,7 @@
       "path": ""
     },
     {
-      "char": "每",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "毒",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "比",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10747,13 +9326,6 @@
     },
     {
       "char": "毙",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "毛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -10858,13 +9430,6 @@
       "path": ""
     },
     {
-      "char": "求",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "汇",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -10949,13 +9514,6 @@
       "path": ""
     },
     {
-      "char": "汽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "沁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -10985,13 +9543,6 @@
     },
     {
       "char": "沐",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "沙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11054,13 +9605,6 @@
       "path": ""
     },
     {
-      "char": "河",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "沸",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -11117,13 +9661,6 @@
       "path": ""
     },
     {
-      "char": "泉",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "泊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -11132,13 +9669,6 @@
     },
     {
       "char": "泌",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "法",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11187,13 +9717,6 @@
       "path": ""
     },
     {
-      "char": "注",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "泪",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -11202,13 +9725,6 @@
     },
     {
       "char": "泰",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "泳",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11264,13 +9780,6 @@
       "path": ""
     },
     {
-      "char": "洗",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "洛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -11300,13 +9809,6 @@
     },
     {
       "char": "洲",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "活",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11440,13 +9942,6 @@
     },
     {
       "char": "浴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "海",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11691,13 +10186,6 @@
       "path": ""
     },
     {
-      "char": "清",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "渊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -11776,20 +10264,6 @@
     },
     {
       "char": "渲",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "渴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "游",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -11950,13 +10424,6 @@
       "path": ""
     },
     {
-      "char": "满",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "滤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12007,13 +10474,6 @@
     },
     {
       "char": "漓",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "演",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12111,21 +10571,7 @@
       "path": ""
     },
     {
-      "char": "澡",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "澳",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "激",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12154,13 +10600,6 @@
     },
     {
       "char": "灭",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "灯",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12286,13 +10725,6 @@
       "path": ""
     },
     {
-      "char": "炼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "烁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12356,13 +10788,6 @@
       "path": ""
     },
     {
-      "char": "烧",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "烫",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12419,13 +10844,6 @@
       "path": ""
     },
     {
-      "char": "然",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "煌",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12454,13 +10872,6 @@
       "path": ""
     },
     {
-      "char": "照",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "煮",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12476,13 +10887,6 @@
     },
     {
       "char": "熄",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "熊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12559,13 +10963,6 @@
       "path": ""
     },
     {
-      "char": "爬",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "爵",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12574,13 +10971,6 @@
     },
     {
       "char": "父",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "爷",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12601,13 +10991,6 @@
       "path": ""
     },
     {
-      "char": "片",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "版",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12616,13 +10999,6 @@
     },
     {
       "char": "牌",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "牙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12650,13 +11026,6 @@
       "path": ""
     },
     {
-      "char": "物",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "牲",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12665,13 +11034,6 @@
     },
     {
       "char": "牵",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "特",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -12944,13 +11306,6 @@
       "path": ""
     },
     {
-      "char": "环",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "玲",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -12993,21 +11348,7 @@
       "path": ""
     },
     {
-      "char": "球",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "琅",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "理",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13098,13 +11439,6 @@
       "path": ""
     },
     {
-      "char": "瓜",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "瓢",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13133,13 +11467,6 @@
       "path": ""
     },
     {
-      "char": "瓶",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "瓷",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13161,21 +11488,7 @@
       "path": ""
     },
     {
-      "char": "甜",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "甥",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "用",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13231,21 +11544,7 @@
       "path": ""
     },
     {
-      "char": "画",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "畅",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "界",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13260,13 +11559,6 @@
     },
     {
       "char": "畔",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "留",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13399,13 +11691,6 @@
       "path": ""
     },
     {
-      "char": "疼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "疾",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13498,13 +11783,6 @@
     },
     {
       "char": "瘤",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "瘦",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13700,13 +11978,6 @@
       "path": ""
     },
     {
-      "char": "盘",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "盛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13721,13 +11992,6 @@
       "path": ""
     },
     {
-      "char": "目",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "盯",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13736,13 +12000,6 @@
     },
     {
       "char": "盲",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "直",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -13819,20 +12076,6 @@
       "path": ""
     },
     {
-      "char": "眼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "着",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "睁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -13841,13 +12084,6 @@
     },
     {
       "char": "睐",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "睛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -14008,20 +12244,6 @@
       "path": ""
     },
     {
-      "char": "短",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "矮",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "石",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14030,20 +12252,6 @@
     },
     {
       "char": "矾",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "矿",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "码",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -14197,13 +12405,6 @@
       "path": ""
     },
     {
-      "char": "碗",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "碘",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14309,13 +12510,6 @@
       "path": ""
     },
     {
-      "char": "礼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "社",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14373,13 +12567,6 @@
     },
     {
       "char": "祥",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "票",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -14449,13 +12636,6 @@
       "path": ""
     },
     {
-      "char": "离",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "禽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14499,13 +12679,6 @@
     },
     {
       "char": "秉",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "秋",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -14708,13 +12881,6 @@
       "path": ""
     },
     {
-      "char": "突",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "窃",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14813,13 +12979,6 @@
       "path": ""
     },
     {
-      "char": "站",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "竞",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14890,20 +13049,6 @@
       "path": ""
     },
     {
-      "char": "笑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "笔",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "笙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -14933,13 +13078,6 @@
     },
     {
       "char": "笼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "等",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -14981,13 +13119,6 @@
       "path": ""
     },
     {
-      "char": "答",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "策",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15009,13 +13140,6 @@
       "path": ""
     },
     {
-      "char": "筷",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "筹",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15030,21 +13154,7 @@
       "path": ""
     },
     {
-      "char": "简",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "箕",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "算",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15079,13 +13189,6 @@
       "path": ""
     },
     {
-      "char": "箱",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "篇",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15101,13 +13204,6 @@
     },
     {
       "char": "篡",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "篮",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15268,20 +13364,6 @@
       "path": ""
     },
     {
-      "char": "糕",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "糖",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "糙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15345,13 +13427,6 @@
       "path": ""
     },
     {
-      "char": "累",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "絮",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15373,13 +13448,6 @@
       "path": ""
     },
     {
-      "char": "红",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "纤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15388,13 +13456,6 @@
     },
     {
       "char": "约",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "级",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15464,13 +13525,6 @@
       "path": ""
     },
     {
-      "char": "纸",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "纹",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15493,13 +13547,6 @@
     },
     {
       "char": "线",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "练",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15534,13 +13581,6 @@
       "path": ""
     },
     {
-      "char": "终",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "绊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15548,21 +13588,7 @@
       "path": ""
     },
     {
-      "char": "绍",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "绎",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "经",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15577,13 +13603,6 @@
     },
     {
       "char": "绒",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "结",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15660,13 +13679,6 @@
       "path": ""
     },
     {
-      "char": "绩",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "绪",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15731,13 +13743,6 @@
     },
     {
       "char": "绽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "绿",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -15891,13 +13896,6 @@
       "path": ""
     },
     {
-      "char": "网",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "罕",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -15954,13 +13952,6 @@
       "path": ""
     },
     {
-      "char": "羊",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "美",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16004,13 +13995,6 @@
     },
     {
       "char": "羹",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "羽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16087,27 +14071,6 @@
       "path": ""
     },
     {
-      "char": "考",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "者",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "而",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "耍",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16144,13 +14107,6 @@
     },
     {
       "char": "耙",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "耳",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16199,13 +14155,6 @@
       "path": ""
     },
     {
-      "char": "聊",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "聋",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16241,13 +14190,6 @@
       "path": ""
     },
     {
-      "char": "聪",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "肃",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16263,13 +14205,6 @@
     },
     {
       "char": "肇",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "肉",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16388,13 +14323,6 @@
       "path": ""
     },
     {
-      "char": "育",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "肴",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16459,13 +14387,6 @@
     },
     {
       "char": "胎",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "胖",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16563,13 +14484,6 @@
       "path": ""
     },
     {
-      "char": "脏",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "脐",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16591,13 +14505,6 @@
       "path": ""
     },
     {
-      "char": "脚",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "脯",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16606,13 +14513,6 @@
     },
     {
       "char": "脱",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "脸",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16710,13 +14610,6 @@
       "path": ""
     },
     {
-      "char": "腿",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "膀",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16794,13 +14687,6 @@
       "path": ""
     },
     {
-      "char": "自",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "臭",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16864,21 +14750,7 @@
       "path": ""
     },
     {
-      "char": "舒",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "舔",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "舞",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16893,13 +14765,6 @@
     },
     {
       "char": "航",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "般",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -16934,13 +14799,6 @@
       "path": ""
     },
     {
-      "char": "船",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "艇",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16969,13 +14827,6 @@
       "path": ""
     },
     {
-      "char": "色",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "艳",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -16991,13 +14842,6 @@
     },
     {
       "char": "艾",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "节",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -17270,13 +15114,6 @@
       "path": ""
     },
     {
-      "char": "草",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "荐",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -17327,13 +15164,6 @@
     },
     {
       "char": "荫",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "药",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -17634,13 +15464,6 @@
       "path": ""
     },
     {
-      "char": "蓝",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "蓬",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -17698,13 +15521,6 @@
     },
     {
       "char": "蔽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "蕉",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -17859,13 +15675,6 @@
     },
     {
       "char": "虹",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "虽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18236,13 +16045,6 @@
       "path": ""
     },
     {
-      "char": "街",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "衙",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -18258,27 +16060,6 @@
     },
     {
       "char": "补",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "表",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "衫",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "衬",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18341,13 +16122,6 @@
       "path": ""
     },
     {
-      "char": "被",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "袭",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -18384,20 +16158,6 @@
     },
     {
       "char": "裕",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "裙",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "裤",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18502,28 +16262,7 @@
       "path": ""
     },
     {
-      "char": "角",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "解",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "触",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "言",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18593,13 +16332,6 @@
       "path": ""
     },
     {
-      "char": "让",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "训",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -18607,28 +16339,7 @@
       "path": ""
     },
     {
-      "char": "议",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "讯",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "记",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "讲",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18726,13 +16437,6 @@
       "path": ""
     },
     {
-      "char": "诉",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "诊",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -18740,21 +16444,7 @@
       "path": ""
     },
     {
-      "char": "词",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "译",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "试",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18790,13 +16480,6 @@
     },
     {
       "char": "询",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "该",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -18867,13 +16550,6 @@
     },
     {
       "char": "诽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "调",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -19384,13 +17060,6 @@
       "path": ""
     },
     {
-      "char": "赛",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "赞",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -19475,13 +17144,6 @@
       "path": ""
     },
     {
-      "char": "越",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "趋",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -19490,20 +17152,6 @@
     },
     {
       "char": "趟",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "趣",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "足",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -19545,13 +17193,6 @@
       "path": ""
     },
     {
-      "char": "跑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "跛",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -19560,13 +17201,6 @@
     },
     {
       "char": "距",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "跟",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -19588,20 +17222,6 @@
     },
     {
       "char": "跪",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "路",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "跳",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -19637,13 +17257,6 @@
     },
     {
       "char": "踏",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "踢",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -19741,13 +17354,6 @@
       "path": ""
     },
     {
-      "char": "身",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "躬",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -19832,13 +17438,6 @@
       "path": ""
     },
     {
-      "char": "轻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "载",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -19853,21 +17452,7 @@
       "path": ""
     },
     {
-      "char": "较",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "辅",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "辆",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20042,13 +17627,6 @@
       "path": ""
     },
     {
-      "char": "过",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "迈",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -20056,42 +17634,7 @@
       "path": ""
     },
     {
-      "char": "迎",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "运",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "近",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "返",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "进",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "远",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20106,13 +17649,6 @@
     },
     {
       "char": "连",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "迟",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20182,20 +17718,6 @@
       "path": ""
     },
     {
-      "char": "送",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "适",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "逃",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -20204,13 +17726,6 @@
     },
     {
       "char": "逆",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "选",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20350,20 +17865,6 @@
       "path": ""
     },
     {
-      "char": "遇",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "遍",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "遏",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -20455,20 +17956,6 @@
       "path": ""
     },
     {
-      "char": "邮",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "邻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "郁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -20540,13 +18027,6 @@
     },
     {
       "char": "配",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "酒",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20812,21 +18292,7 @@
       "path": ""
     },
     {
-      "char": "铁",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "铃",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "铅",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20869,13 +18335,6 @@
     },
     {
       "char": "铲",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "银",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -20959,13 +18418,6 @@
       "path": ""
     },
     {
-      "char": "错",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "锚",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21036,13 +18488,6 @@
       "path": ""
     },
     {
-      "char": "锻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "镀",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21086,13 +18531,6 @@
     },
     {
       "char": "镶",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "门",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21162,13 +18600,6 @@
       "path": ""
     },
     {
-      "char": "闻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "闽",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21232,20 +18663,6 @@
       "path": ""
     },
     {
-      "char": "阳",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "阴",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "阵",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21261,20 +18678,6 @@
     },
     {
       "char": "阻",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "阿",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "附",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21338,13 +18741,6 @@
     },
     {
       "char": "陡",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "除",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21470,13 +18866,6 @@
       "path": ""
     },
     {
-      "char": "难",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "雀",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21568,13 +18957,6 @@
       "path": ""
     },
     {
-      "char": "需",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "霄",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21659,13 +19041,6 @@
       "path": ""
     },
     {
-      "char": "静",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "靠",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21695,13 +19070,6 @@
     },
     {
       "char": "靶",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "鞋",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21750,21 +19118,7 @@
       "path": ""
     },
     {
-      "char": "音",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "韵",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "页",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21799,21 +19153,7 @@
       "path": ""
     },
     {
-      "char": "须",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "顽",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "顾",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21911,13 +19251,6 @@
       "path": ""
     },
     {
-      "char": "颜",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "额",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -21933,13 +19266,6 @@
     },
     {
       "char": "颤",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "风",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -21974,21 +19300,7 @@
       "path": ""
     },
     {
-      "char": "饮",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "饰",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "饱",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22016,21 +19328,7 @@
       "path": ""
     },
     {
-      "char": "饺",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "饼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "饿",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22045,13 +19343,6 @@
     },
     {
       "char": "馅",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "馆",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22100,21 +19391,7 @@
       "path": ""
     },
     {
-      "char": "香",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "馨",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "马",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22240,13 +19517,6 @@
       "path": ""
     },
     {
-      "char": "骑",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "骗",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -22345,13 +19615,6 @@
       "path": ""
     },
     {
-      "char": "鱼",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "鲁",
       "rule": "draft_incomplete",
       "severity": "block_publish",
@@ -22360,13 +19623,6 @@
     },
     {
       "char": "鲍",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "鲜",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22423,13 +19679,6 @@
     },
     {
       "char": "鳞",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "鸟",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22576,21 +19825,7 @@
       "path": ""
     },
     {
-      "char": "黄",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
       "char": "黎",
-      "rule": "draft_incomplete",
-      "severity": "block_publish",
-      "message": "占位草案：尚未撰写释义、词语和例句",
-      "path": ""
-    },
-    {
-      "char": "黑",
       "rule": "draft_incomplete",
       "severity": "block_publish",
       "message": "占位草案：尚未撰写释义、词语和例句",
@@ -22695,10 +19930,24 @@
       "path": "meanings"
     },
     {
+      "char": "上",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“上”的释义含“位”，“位”的释义含“上”",
+      "path": "meanings"
+    },
+    {
       "char": "下",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“下”的释义含“低”，“低”的释义含“下”",
+      "path": "meanings"
+    },
+    {
+      "char": "乐",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“乐”的释义含“声”，“声”的释义含“乐”",
       "path": "meanings"
     },
     {
@@ -22713,6 +19962,34 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“了”的释义含“知”，“知”的释义含“了”",
+      "path": "meanings"
+    },
+    {
+      "char": "交",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“交”的释义含“接”，“接”的释义含“交”",
+      "path": "meanings"
+    },
+    {
+      "char": "交",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“交”的释义含“送”，“送”的释义含“交”",
+      "path": "meanings"
+    },
+    {
+      "char": "介",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“介”的释义含“界”，“界”的释义含“介”",
+      "path": "meanings"
+    },
+    {
+      "char": "以",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“以”的释义含“或”，“或”的释义含“以”",
       "path": "meanings"
     },
     {
@@ -22758,6 +20035,20 @@
       "path": "meanings"
     },
     {
+      "char": "写",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“写”的释义含“笔”，“笔”的释义含“写”",
+      "path": "meanings"
+    },
+    {
+      "char": "分",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“分”的释义含“把”，“把”的释义含“分”",
+      "path": "meanings"
+    },
+    {
       "char": "去",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -22765,10 +20056,31 @@
       "path": "meanings"
     },
     {
+      "char": "又",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“又”的释义含“再”，“再”的释义含“又”",
+      "path": "meanings"
+    },
+    {
+      "char": "变",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“变”的释义含“然”，“然”的释义含“变”",
+      "path": "meanings"
+    },
+    {
       "char": "后",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“后”的释义含“的”，“的”的释义含“后”",
+      "path": "meanings"
+    },
+    {
+      "char": "在",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“在”的释义含“位”，“位”的释义含“在”",
       "path": "meanings"
     },
     {
@@ -22783,6 +20095,27 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“坐”的释义含“椅”，“椅”的释义含“坐”",
+      "path": "meanings"
+    },
+    {
+      "char": "坚",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“坚”的释义含“结”，“结”的释义含“坚”",
+      "path": "meanings"
+    },
+    {
+      "char": "城",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“城”的释义含“都”，“都”的释义含“城”",
+      "path": "meanings"
+    },
+    {
+      "char": "处",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“处”的释义含“的”，“的”的释义含“处”",
       "path": "meanings"
     },
     {
@@ -22821,6 +20154,27 @@
       "path": "meanings"
     },
     {
+      "char": "思",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“思”的释义含“想”，“想”的释义含“思”",
+      "path": "meanings"
+    },
+    {
+      "char": "手",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“手”的释义含“拿”，“拿”的释义含“手”",
+      "path": "meanings"
+    },
+    {
+      "char": "文",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“文”的释义含“记”，“记”的释义含“文”",
+      "path": "meanings"
+    },
+    {
       "char": "时",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -22832,6 +20186,20 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“时”的释义含“钟”，“钟”的释义含“时”",
+      "path": "meanings"
+    },
+    {
+      "char": "明",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“明”的释义含“懂”，“懂”的释义含“明”",
+      "path": "meanings"
+    },
+    {
+      "char": "易",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“易”的释义含“换”，“换”的释义含“易”",
       "path": "meanings"
     },
     {
@@ -22856,10 +20224,52 @@
       "path": "meanings"
     },
     {
+      "char": "果",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“果”的释义含“结”，“结”的释义含“果”",
+      "path": "meanings"
+    },
+    {
+      "char": "步",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“步”的释义含“着”，“着”的释义含“步”",
+      "path": "meanings"
+    },
+    {
       "char": "水",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“水”的释义含“喝”，“喝”的释义含“水”",
+      "path": "meanings"
+    },
+    {
+      "char": "求",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“求”的释义含“请”，“请”的释义含“求”",
+      "path": "meanings"
+    },
+    {
+      "char": "火",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“火”的释义含“烧”，“烧”的释义含“火”",
+      "path": "meanings"
+    },
+    {
+      "char": "片",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“片”的释义含“地”，“地”的释义含“片”",
+      "path": "meanings"
+    },
+    {
+      "char": "环",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“环”的释义含“物”，“物”的释义含“环”",
       "path": "meanings"
     },
     {
@@ -22891,10 +20301,45 @@
       "path": "meanings"
     },
     {
+      "char": "目",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“目”的释义含“眼”，“眼”的释义含“目”",
+      "path": "meanings"
+    },
+    {
+      "char": "目",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“目”的释义含“睛”，“睛”的释义含“目”",
+      "path": "meanings"
+    },
+    {
       "char": "种",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“种”的释义含“样”，“样”的释义含“种”",
+      "path": "meanings"
+    },
+    {
+      "char": "育",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“育”的释义含“养”，“养”的释义含“育”",
+      "path": "meanings"
+    },
+    {
+      "char": "般",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“般”的释义含“搬”，“搬”的释义含“般”",
+      "path": "meanings"
+    },
+    {
+      "char": "节",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“节”的释义含“乐”，“乐”的释义含“节”",
       "path": "meanings"
     },
     {
@@ -22905,6 +20350,13 @@
       "path": "meanings"
     },
     {
+      "char": "行",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“行”的释义含“路”，“路”的释义含“行”",
+      "path": "meanings"
+    },
+    {
       "char": "衣",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -22912,10 +20364,59 @@
       "path": "meanings"
     },
     {
+      "char": "表",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“表”的释义含“的”，“的”的释义含“表”",
+      "path": "meanings"
+    },
+    {
       "char": "认",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“认”的释义含“识”，“识”的释义含“认”",
+      "path": "meanings"
+    },
+    {
+      "char": "议",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“议”的释义含“言”，“言”的释义含“议”",
+      "path": "meanings"
+    },
+    {
+      "char": "记",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“记”的释义含“言”，“言”的释义含“记”",
+      "path": "meanings"
+    },
+    {
+      "char": "说",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“说”的释义含“嘴”，“嘴”的释义含“说”",
+      "path": "meanings"
+    },
+    {
+      "char": "越",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“越”的释义含“超”，“超”的释义含“越”",
+      "path": "meanings"
+    },
+    {
+      "char": "足",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“足”的释义含“脚”，“脚”的释义含“足”",
+      "path": "meanings"
+    },
+    {
+      "char": "进",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“进”的释义含“走”，“走”的释义含“进”",
       "path": "meanings"
     },
     {
@@ -22930,6 +20431,20 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“间”的释义含“空”，“空”的释义含“间”",
+      "path": "meanings"
+    },
+    {
+      "char": "饮",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“饮”的释义含“喝”，“喝”的释义含“饮”",
+      "path": "meanings"
+    },
+    {
+      "char": "马",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“马”的释义含“骑”，“骑”的释义含“马”",
       "path": "meanings"
     },
     {
@@ -22950,8 +20465,204 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
+      "message": "例句跨字重复：你的电话号码是多少？（号、码）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
       "message": "例句跨字重复：公园里有很多人。（人、公）",
       "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：吃太多糖对身体有坏处。（坏、处）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：同学们帮助我学习汉语。（助、帮）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：往来迢递，终始参差。（参、差）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：我们的城市很大。（城、市）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：我们走路去学校。（走、路）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：我的铅笔不见了。（笔、铅）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：火车开前要检票。（检、票）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：爸爸在办公室工作。（办、室）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：电梯坏了，我们走楼梯。（梯、楼）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：老师在黑板上写字。（板、黑）",
+      "path": "sentences"
+    },
+    {
+      "char": null,
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "例句跨字重复：这个国家在中国的西北。（北、西）",
+      "path": "sentences"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊呀",
+      "path": "readings[1].words[0]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊哟",
+      "path": "readings[1].words[1]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊呀",
+      "path": "readings[2].words[0]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊哟",
+      "path": "readings[2].words[1]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊呀",
+      "path": "readings[3].words[0]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊哟",
+      "path": "readings[3].words[1]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊呀",
+      "path": "readings[4].words[0]"
+    },
+    {
+      "char": "啊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：啊哟",
+      "path": "readings[4].words[1]"
+    },
+    {
+      "char": "夫",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：丈夫",
+      "path": "readings[1].words[0]"
+    },
+    {
+      "char": "夫",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：大夫",
+      "path": "readings[1].words[1]"
+    },
+    {
+      "char": "头",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：里头",
+      "path": "readings[1].words[0]"
+    },
+    {
+      "char": "应",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：答应",
+      "path": "readings[1].words[0]"
+    },
+    {
+      "char": "片",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：影片",
+      "path": "readings[1].words[1]"
+    },
+    {
+      "char": "片",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：照片",
+      "path": "readings[1].words[2]"
+    },
+    {
+      "char": "结",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：结果",
+      "path": "readings[1].words[1]"
+    },
+    {
+      "char": "碗",
+      "rule": "strokes_mismatch",
+      "severity": "warning",
+      "message": "strokes=11 与笔顺数据笔画数 13 不一致",
+      "path": ""
     },
     {
       "char": "题",
@@ -22968,10 +20679,24 @@
       "path": "readings[0]"
     },
     {
+      "char": "且",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qiě 的词语和例句超出本级用字 3 个：并况姑",
+      "path": "readings[0]"
+    },
+    {
       "char": "东",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 dōng 的词语和例句超出本级用字 3 个：北南城",
+      "path": "readings[0]"
+    },
+    {
+      "char": "丢",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 diū 的词语和例句超出本级用字 4 个：失弃钥匙",
       "path": "readings[0]"
     },
     {
@@ -23150,6 +20875,20 @@
       "path": "readings[0]"
     },
     {
+      "char": "别",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 biè 的词语和例句超出本级用字 3 个：扭闹项",
+      "path": "readings[1]"
+    },
+    {
+      "char": "刻",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kè 的词语和例句超出本级用字 4 个：深醒母亲",
+      "path": "readings[0]"
+    },
+    {
       "char": "十",
       "rule": "superlevel",
       "severity": "warning",
@@ -23178,6 +20917,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "参",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shēn 的词语和例句超出本级用字 4 个：将陪观厂",
+      "path": "readings[1]"
+    },
+    {
       "char": "友",
       "rule": "superlevel",
       "severity": "warning",
@@ -23196,6 +20942,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 jiào 的词语和例句超出本级用字 5 个：声醒为种绿",
+      "path": "readings[0]"
+    },
+    {
+      "char": "右",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yòu 的词语和例句超出本级用字 4 个：座铭顾盼",
       "path": "readings[0]"
     },
     {
@@ -23234,6 +20987,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "周",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhōu 的词语和例句超出本级用字 4 个：结婚种满",
+      "path": "readings[0]"
+    },
+    {
       "char": "和",
       "rule": "superlevel",
       "severity": "warning",
@@ -23255,6 +21015,20 @@
       "path": "readings[0]"
     },
     {
+      "char": "啊",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 ā 的词语和例句超出本级用字 4 个：呀哟风用",
+      "path": "readings[0]"
+    },
+    {
+      "char": "啊",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 á 的词语和例句超出本级用字 9 个：呀哟风景美窗春光媚",
+      "path": "readings[1]"
+    },
+    {
       "char": "喜",
       "rule": "superlevel",
       "severity": "warning",
@@ -23266,6 +21040,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 hē 的词语和例句超出本级用字 5 个：酒汤运动爷",
+      "path": "readings[0]"
+    },
+    {
+      "char": "嘴",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zuǐ 的词语和例句超出本级用字 4 个：巴咧唇插",
       "path": "readings[0]"
     },
     {
@@ -23283,6 +21064,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "因",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yīn 的词语和例句超出本级用字 3 个：原素基",
+      "path": "readings[0]"
+    },
+    {
       "char": "国",
       "rule": "superlevel",
       "severity": "warning",
@@ -23297,10 +21085,24 @@
       "path": "readings[0]"
     },
     {
+      "char": "坏",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huài 的词语和例句超出本级用字 5 个：处破损毁糖",
+      "path": "readings[0]"
+    },
+    {
       "char": "块",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 kuài 的词语和例句超出本级用字 4 个：石方头地",
+      "path": "readings[0]"
+    },
+    {
+      "char": "夏",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xià 的词语和例句超出本级用字 3 个：盛令营",
       "path": "readings[0]"
     },
     {
@@ -23316,6 +21118,13 @@
       "severity": "warning",
       "message": "读音 tiān 的词语和例句超出本级用字 5 个：空飘着朵云",
       "path": "readings[0]"
+    },
+    {
+      "char": "头",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tou 的词语和例句超出本级用字 5 个：馒木石屋暖",
+      "path": "readings[1]"
     },
     {
       "char": "女",
@@ -23336,6 +21145,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 mèi 的词语和例句超出本级用字 3 个：表讲故",
+      "path": "readings[0]"
+    },
+    {
+      "char": "始",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shǐ 的词语和例句超出本级用字 3 个：终原创",
       "path": "readings[0]"
     },
     {
@@ -23360,6 +21176,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "完",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wán 的词语和例句超出本级用字 6 个：成全掉居图设",
+      "path": "readings[0]"
+    },
+    {
       "char": "宜",
       "rule": "superlevel",
       "severity": "warning",
@@ -23367,10 +21190,24 @@
       "path": "readings[0]"
     },
     {
+      "char": "室",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shì 的词语和例句超出本级用字 3 个：办卧浴",
+      "path": "readings[0]"
+    },
+    {
       "char": "家",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 jiā 的词语和例句超出本级用字 3 个：每走路",
+      "path": "readings[0]"
+    },
+    {
+      "char": "封",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 fēng 的词语和例句超出本级用字 3 个：闭密址",
       "path": "readings[0]"
     },
     {
@@ -23385,6 +21222,27 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 suì 的词语和例句超出本级用字 6 个：数周压满过快",
+      "path": "readings[0]"
+    },
+    {
+      "char": "左",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zuǒ 的词语和例句超出本级用字 3 个：顾盼约",
+      "path": "readings[0]"
+    },
+    {
+      "char": "差",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cī 的词语和例句超出本级用字 3 个：齐迢递",
+      "path": "readings[3]"
+    },
+    {
+      "char": "己",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jǐ 的词语和例句超出本级用字 3 个：由各抒",
       "path": "readings[0]"
     },
     {
@@ -23437,6 +21295,13 @@
       "path": "readings[1]"
     },
     {
+      "char": "忘",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wàng 的词语和例句超出本级用字 4 个：难遗录把",
+      "path": "readings[0]"
+    },
+    {
       "char": "忙",
       "rule": "superlevel",
       "severity": "warning",
@@ -23451,10 +21316,31 @@
       "path": "readings[0]"
     },
     {
+      "char": "惯",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 guàn 的词语和例句超出本级用字 4 个：娇例性替",
+      "path": "readings[0]"
+    },
+    {
       "char": "想",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 xiǎng 的词语和例句超出本级用字 5 个：思念法北京",
+      "path": "readings[0]"
+    },
+    {
+      "char": "慢",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 màn 的词语和例句超出本级用字 4 个：缓傲怠性",
+      "path": "readings[0]"
+    },
+    {
+      "char": "懂",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dǒng 的词语和例句超出本级用字 3 个：务照顾",
       "path": "readings[0]"
     },
     {
@@ -23463,6 +21349,27 @@
       "severity": "warning",
       "message": "读音 zhǎo 的词语和例句超出本级用字 4 个：寻钥匙帮",
       "path": "readings[0]"
+    },
+    {
+      "char": "把",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bǎ 的词语和例句超出本级用字 3 个：握柄份",
+      "path": "readings[0]"
+    },
+    {
+      "char": "把",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bà 的词语和例句超出本级用字 3 个：握掉转",
+      "path": "readings[1]"
+    },
+    {
+      "char": "提",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dī 的词语和例句超出本级用字 7 个：防溜秃卢偷潜危",
+      "path": "readings[1]"
     },
     {
       "char": "教",
@@ -23486,6 +21393,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "旧",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiù 的词语和例句超出本级用字 4 个：依怀破陈",
+      "path": "readings[0]"
+    },
+    {
       "char": "明",
       "rule": "superlevel",
       "severity": "warning",
@@ -23504,6 +21418,20 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 zuó 的词语和例句超出本级用字 4 个：夜特别圆",
+      "path": "readings[0]"
+    },
+    {
+      "char": "晴",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qíng 的词语和例句超出本级用字 3 个：朗乍园",
+      "path": "readings[0]"
+    },
+    {
+      "char": "最",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zuì 的词语和例句超出本级用字 3 个：终决定",
       "path": "readings[0]"
     },
     {
@@ -23535,6 +21463,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "束",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shù 的词语和例句超出本级用字 4 个：约拘缚显",
+      "path": "readings[0]"
+    },
+    {
       "char": "条",
       "rule": "superlevel",
       "severity": "warning",
@@ -23556,6 +21491,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "树",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shù 的词语和例句超出本级用字 3 个：林木立",
+      "path": "readings[0]"
+    },
+    {
       "char": "校",
       "rule": "superlevel",
       "severity": "warning",
@@ -23563,10 +21505,24 @@
       "path": "readings[1]"
     },
     {
+      "char": "根",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 gēn 的词语和例句超出本级用字 3 个：扎基缺",
+      "path": "readings[0]"
+    },
+    {
       "char": "椅",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 yǐ 的词语和例句超出本级用字 5 个：座木靠把舒",
+      "path": "readings[0]"
+    },
+    {
+      "char": "概",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 gài 的词语和例句超出本级用字 3 个：念括率",
       "path": "readings[0]"
     },
     {
@@ -23584,10 +21540,24 @@
       "path": "readings[0]"
     },
     {
+      "char": "比",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bǐ 的词语和例句超出本级用字 3 个：赛途行",
+      "path": "readings[0]"
+    },
+    {
       "char": "水",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 shuǐ 的词语和例句超出本级用字 3 个：平山每",
+      "path": "readings[0]"
+    },
+    {
+      "char": "沙",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shā 的词语和例句超出本级用字 3 个：漠戴罩",
       "path": "readings[0]"
     },
     {
@@ -23596,6 +21566,27 @@
       "severity": "warning",
       "message": "读音 mò 的词语和例句超出本级用字 7 个：淹落洪田地族渐",
       "path": "readings[1]"
+    },
+    {
+      "char": "河",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 hé 的词语和例句超出本级用字 3 个：流畔连",
+      "path": "readings[0]"
+    },
+    {
+      "char": "泉",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 quán 的词语和例句超出本级用字 4 个：喷温源广",
+      "path": "readings[0]"
+    },
+    {
+      "char": "洗",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xǐ 的词语和例句超出本级用字 3 个：澡漱用",
+      "path": "readings[0]"
     },
     {
       "char": "漂",
@@ -23612,10 +21603,45 @@
       "path": "readings[0]"
     },
     {
+      "char": "灯",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dēng 的词语和例句超出本级用字 3 个：台光笼",
+      "path": "readings[0]"
+    },
+    {
+      "char": "炼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 liàn 的词语和例句超出本级用字 3 个：磨植油",
+      "path": "readings[0]"
+    },
+    {
+      "char": "烧",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shāo 的词语和例句超出本级用字 3 个：烤燃毁",
+      "path": "readings[0]"
+    },
+    {
+      "char": "爷",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yé 的词语和例句超出本级用字 3 个：姥园散",
+      "path": "readings[0]"
+    },
+    {
       "char": "爸",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 bà 的词语和例句超出本级用字 3 个：园每送",
+      "path": "readings[0]"
+    },
+    {
+      "char": "牙",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yá 的词语和例句超出本级用字 3 个：膏齿蛀",
       "path": "readings[0]"
     },
     {
@@ -23654,10 +21680,31 @@
       "path": "readings[0]"
     },
     {
+      "char": "甜",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tián 的词语和例句超出本级用字 6 个：品美蜜酸苦辣",
+      "path": "readings[0]"
+    },
+    {
       "char": "生",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 shēng 的词语和例句超出本级用字 3 个：活教室",
+      "path": "readings[0]"
+    },
+    {
+      "char": "疼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 téng 的词语和例句超出本级用字 5 个：痛心伤特孙",
+      "path": "readings[0]"
+    },
+    {
+      "char": "瘦",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shòu 的词语和例句超出本级用字 5 个：肥幅模憔悴",
       "path": "readings[0]"
     },
     {
@@ -23682,6 +21729,27 @@
       "path": "readings[0]"
     },
     {
+      "char": "着",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zháo 的词语和例句超出本级用字 4 个：急凉迷厨",
+      "path": "readings[0]"
+    },
+    {
+      "char": "着",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhāo 的词语和例句超出本级用字 3 个：数厉害",
+      "path": "readings[2]"
+    },
+    {
+      "char": "睛",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jīng 的词语和例句超出本级用字 3 个：龙目转",
+      "path": "readings[0]"
+    },
+    {
       "char": "睡",
       "rule": "superlevel",
       "severity": "warning",
@@ -23693,6 +21761,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 zhī 的词语和例句超出本级用字 4 个：通己答案",
+      "path": "readings[0]"
+    },
+    {
+      "char": "矿",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kuàng 的词语和例句超出本级用字 3 个：产藏采",
       "path": "readings[0]"
     },
     {
@@ -23724,11 +21799,39 @@
       "path": "readings[1]"
     },
     {
+      "char": "累",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 léi 的词语和例句超出本级用字 7 个：赘闹行李反而成",
+      "path": "readings[0]"
+    },
+    {
+      "char": "累",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lěi 的词语和例句超出本级用字 4 个：积拖计台",
+      "path": "readings[1]"
+    },
+    {
       "char": "给",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 jǐ 的词语和例句超出本级用字 8 个：予供自帮助粮食够",
       "path": "readings[1]"
+    },
+    {
+      "char": "绿",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lù 的词语和例句超出本级用字 3 个：林山树",
+      "path": "readings[1]"
+    },
+    {
+      "char": "羊",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yáng 的词语和例句超出本级用字 6 个：亡补牢改及饲",
+      "path": "readings[0]"
     },
     {
       "char": "老",
@@ -23745,10 +21848,38 @@
       "path": "readings[0]"
     },
     {
+      "char": "脏",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zàng 的词语和例句超出本级用字 3 个：内肝乱",
+      "path": "readings[1]"
+    },
+    {
       "char": "脑",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 nǎo 的词语和例句超出本级用字 4 个：头袋聪放",
+      "path": "readings[0]"
+    },
+    {
+      "char": "脚",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiǎo 的词语和例句超出本级用字 4 个：印绊石冻",
+      "path": "readings[0]"
+    },
+    {
+      "char": "脸",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 liǎn 的词语和例句超出本级用字 4 个：颊愁眉苦",
+      "path": "readings[0]"
+    },
+    {
+      "char": "舒",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shū 的词语和例句超出本级用字 3 个：适展畅",
       "path": "readings[0]"
     },
     {
@@ -23770,6 +21901,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 cài 的词语和例句超出本级用字 3 个：蔬炒场",
+      "path": "readings[0]"
+    },
+    {
+      "char": "蓝",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lán 的词语和例句超出本级用字 4 个：蔚领未云",
       "path": "readings[0]"
     },
     {
@@ -23808,6 +21946,41 @@
       "path": "readings[0]"
     },
     {
+      "char": "角",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiǎo 的词语和例句超出本级用字 3 个：度落另",
+      "path": "readings[0]"
+    },
+    {
+      "char": "角",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jué 的词语和例句超出本级用字 3 个：逐配部",
+      "path": "readings[1]"
+    },
+    {
+      "char": "解",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xiè 的词语和例句超出本级用字 3 个：池浑创",
+      "path": "readings[1]"
+    },
+    {
+      "char": "让",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 ràng 的词语和例句超出本级用字 5 个：转退避算把",
+      "path": "readings[0]"
+    },
+    {
+      "char": "词",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cí 的词语和例句超出本级用字 3 个：典汇首",
+      "path": "readings[0]"
+    },
+    {
       "char": "语",
       "rule": "superlevel",
       "severity": "warning",
@@ -23843,10 +22016,52 @@
       "path": "readings[0]"
     },
     {
+      "char": "越",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yuè 的词语和例句超出本级用字 3 个：优断林",
+      "path": "readings[0]"
+    },
+    {
+      "char": "跑",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 pǎo 的词语和例句超出本级用字 5 个：奔逃草员练",
+      "path": "readings[0]"
+    },
+    {
+      "char": "跟",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 gēn 的词语和例句超出本级用字 3 个：踪随直",
+      "path": "readings[0]"
+    },
+    {
+      "char": "踢",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tī 的词语和例句超出本级用字 4 个：挑淋空如",
+      "path": "readings[0]"
+    },
+    {
       "char": "车",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 chē 的词语和例句超出本级用字 3 个：汽站送",
+      "path": "readings[0]"
+    },
+    {
+      "char": "辆",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 liàng 的词语和例句超出本级用字 3 个：兼舆架",
+      "path": "readings[0]"
+    },
+    {
+      "char": "运",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yùn 的词语和例句超出本级用字 3 个：祝又奖",
       "path": "readings[0]"
     },
     {
@@ -23855,6 +22070,27 @@
       "severity": "warning",
       "message": "读音 huán 的词语和例句超出本级用字 6 个：归图馆把借笔",
       "path": "readings[1]"
+    },
+    {
+      "char": "远",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yuǎn 的词语和例句超出本级用字 3 个：村育练",
+      "path": "readings[0]"
+    },
+    {
+      "char": "送",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sòng 的词语和例句超出本级用字 4 个：发赠尽城",
+      "path": "readings[0]"
+    },
+    {
+      "char": "遍",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 biàn 的词语和例句超出本级用字 4 个：普布叶使",
+      "path": "readings[0]"
     },
     {
       "char": "道",
@@ -23913,6 +22149,20 @@
       "path": "readings[1]"
     },
     {
+      "char": "阴",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yīn 的词语和例句超出本级用字 6 个：历性暗深又灯",
+      "path": "readings[0]"
+    },
+    {
+      "char": "阿",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 ē 的词语和例句超出本级用字 5 个：吾何性格值",
+      "path": "readings[1]"
+    },
+    {
       "char": "雨",
       "rule": "superlevel",
       "severity": "warning",
@@ -23941,6 +22191,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "颜",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yán 的词语和例句超出本级用字 3 个：容墙挂",
+      "path": "readings[0]"
+    },
+    {
       "char": "飞",
       "rule": "superlevel",
       "severity": "warning",
@@ -23948,10 +22205,38 @@
       "path": "readings[0]"
     },
     {
+      "char": "饱",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bǎo 的词语和例句超出本级用字 4 个：沧桑福粒",
+      "path": "readings[0]"
+    },
+    {
+      "char": "饺",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiǎo 的词语和例句超出本级用字 3 个：蒸饵馅",
+      "path": "readings[0]"
+    },
+    {
       "char": "高",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 gāo 的词语和例句超出本级用字 4 个：度山长座",
+      "path": "readings[0]"
+    },
+    {
+      "char": "鱼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yú 的词语和例句超出本级用字 5 个：钓鲨鲤鳄河",
+      "path": "readings[0]"
+    },
+    {
+      "char": "鸟",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 niǎo 的词语和例句超出本级用字 3 个：巢石树",
       "path": "readings[0]"
     }
   ]

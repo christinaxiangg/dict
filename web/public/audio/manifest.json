@@ -12,6 +12,21 @@
       "representative": "啊",
       "file": "audio/a1.mp3"
     },
+    "a2": {
+      "pinyin": "á",
+      "representative": "啊",
+      "file": "audio/a2.mp3"
+    },
+    "a3": {
+      "pinyin": "ǎ",
+      "representative": "啊",
+      "file": "audio/a3.mp3"
+    },
+    "a4": {
+      "pinyin": "à",
+      "representative": "啊",
+      "file": "audio/a4.mp3"
+    },
     "ai1": {
       "pinyin": "āi",
       "representative": "哎",
@@ -262,6 +277,11 @@
       "representative": "别",
       "file": "audio/bie2.mp3"
     },
+    "bie4": {
+      "pinyin": "biè",
+      "representative": "别",
+      "file": "audio/bie4.mp3"
+    },
     "bin1": {
       "pinyin": "bīn",
       "representative": "宾",
@@ -392,6 +412,11 @@
       "representative": "册",
       "file": "audio/ce4.mp3"
     },
+    "cen1": {
+      "pinyin": "cēn",
+      "representative": "参",
+      "file": "audio/cen1.mp3"
+    },
     "ceng2": {
       "pinyin": "céng",
       "representative": "层",
@@ -419,7 +444,7 @@
     },
     "chai1": {
       "pinyin": "chāi",
-      "representative": "拆",
+      "representative": "差",
       "file": "audio/chai1.mp3"
     },
     "chai2": {
@@ -682,6 +707,11 @@
       "representative": "绰",
       "file": "audio/chuo4.mp3"
     },
+    "ci1": {
+      "pinyin": "cī",
+      "representative": "差",
+      "file": "audio/ci1.mp3"
+    },
     "ci2": {
       "pinyin": "cí",
       "representative": "词",
@@ -937,6 +967,11 @@
       "representative": "订",
       "file": "audio/ding4.mp3"
     },
+    "diu1": {
+      "pinyin": "diū",
+      "representative": "丢",
+      "file": "audio/diu1.mp3"
+    },
     "dong1": {
       "pinyin": "dōng",
       "representative": "东",
@@ -1046,6 +1081,11 @@
       "pinyin": "duò",
       "representative": "舵",
       "file": "audio/duo4.mp3"
+    },
+    "e1": {
+      "pinyin": "ē",
+      "representative": "阿",
+      "file": "audio/e1.mp3"
     },
     "e2": {
       "pinyin": "é",
@@ -1307,11 +1347,6 @@
       "representative": "阁",
       "file": "audio/ge2.mp3"
     },
-    "ge3": {
-      "pinyin": "gě",
-      "representative": "个",
-      "file": "audio/ge3.mp3"
-    },
     "ge4": {
       "pinyin": "gè",
       "representative": "个",
@@ -1336,6 +1371,11 @@
       "pinyin": "gěng",
       "representative": "埂",
       "file": "audio/geng3.mp3"
+    },
+    "geng4": {
+      "pinyin": "gèng",
+      "representative": "更",
+      "file": "audio/geng4.mp3"
     },
     "gong1": {
       "pinyin": "gōng",
@@ -1971,6 +2011,11 @@
       "pinyin": "kā",
       "representative": "咖",
       "file": "audio/ka1.mp3"
+    },
+    "ka3": {
+      "pinyin": "kǎ",
+      "representative": "卡",
+      "file": "audio/ka3.mp3"
     },
     "kai1": {
       "pinyin": "kāi",
@@ -2831,6 +2876,11 @@
       "pinyin": "nán",
       "representative": "男",
       "file": "audio/nan2.mp3"
+    },
+    "nan4": {
+      "pinyin": "nàn",
+      "representative": "难",
+      "file": "audio/nan4.mp3"
     },
     "nang2": {
       "pinyin": "náng",
@@ -3756,6 +3806,11 @@
       "pinyin": "shāi",
       "representative": "筛",
       "file": "audio/shai1.mp3"
+    },
+    "shai3": {
+      "pinyin": "shǎi",
+      "representative": "色",
+      "file": "audio/shai3.mp3"
     },
     "shan1": {
       "pinyin": "shān",
@@ -5544,28 +5599,21 @@
     }
   },
   "skippedRareSyllables": [
-    "a2",
-    "a3",
-    "a4",
     "ao2",
     "bei",
     "beng3",
     "bie3",
-    "bie4",
     "bo",
-    "cen1",
     "cha3",
     "chong4",
     "chuai1",
     "chuai4",
-    "ci1",
     "da",
     "dei3",
-    "e1",
     "e3",
     "er",
     "ga1",
-    "geng4",
+    "ge3",
     "ha3",
     "ha4",
     "hai1",
@@ -5579,7 +5627,6 @@
     "jie",
     "juan3",
     "jue4",
-    "ka3",
     "la2",
     "le1",
     "lei1",
@@ -5596,7 +5643,6 @@
     "mu2",
     "na1",
     "nai4",
-    "nan4",
     "ne4",
     "ning3",
     "niu4",
@@ -5609,7 +5655,6 @@
     "qie2",
     "rang1",
     "sang4",
-    "shai3",
     "shi",
     "shua4",
     "suo4",

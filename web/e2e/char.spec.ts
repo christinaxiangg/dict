@@ -88,7 +88,8 @@ test.describe('单字页', () => {
     await pop.getByRole('button', { name: '查看详情' }).click()
     await expect(page).toHaveURL(/#\/char\/(%E9%93%B6|银)/)
     await expect(page.locator('.char-hero__glyph')).toHaveText('银')
-    await expect(page.getByText('这个字的内容正在编写中')).toBeVisible()
+    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
+    await expect(page.locator('.notice-card')).toContainText('未经人工审核')
   })
 
   test('正文汉字可用键盘回车/空格打开小卡片', async ({ page }) => {

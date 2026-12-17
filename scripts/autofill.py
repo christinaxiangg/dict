@@ -69,6 +69,7 @@ READING_OVERRIDES = {
     "们": ["men"],
     "么": ["me"],
     "您": ["nín"],
+    "丢": ["diū"],
 }
 
 
@@ -89,7 +90,7 @@ class WordCandidate:
 @dataclass
 class SentenceCandidate:
     text: str
-    py: list[str]
+    py: list[str | None]
     source: str
     words: set[str] = field(default_factory=set)
     score: int = 0
@@ -673,7 +674,9 @@ class Generator:
         if not out:
             for s in self._template_sentences(char, reading, words):
                 text = s.text
-                py = s.py
+                py = self._annotate_with_word(text, words)
+                if len(py) != len(text):
+                    py = annotate_with_overrides(text, {})
                 out.append({"t": text, "py": [str(v) if v is not None else None for v in py]})
                 self.used_sentences.add(text)
                 if len(out) >= 2:
@@ -700,7 +703,7 @@ class Generator:
             if not self._sentence_ok(text):
                 continue
             py = self._annotate_with_word(text, [word])
-            out.append(SentenceCandidate(text=text, py=[str(x) if x else "" for x in py], source="template", words={word.text}, score=1))
+            out.append(SentenceCandidate(text=text, py=[str(x) if x is not None else None for x in py], source="template", words={word.text}, score=1))
         return out[:2]
 
     # ---------- 生成条目 ----------
