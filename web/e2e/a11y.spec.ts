@@ -44,15 +44,15 @@ test.describe('无障碍自动检查（axe-core）', () => {
     await expectNoCriticalAxe(page, '搜索空结果')
   })
 
-  test('单字页：已发布与编写中', async ({ page }) => {
+  test('单字页：人工审核与自动生成', async ({ page }) => {
     await page.goto(`/#/char/${encodeURIComponent('行')}`)
     await expect(page.locator('#reading-panel')).toContainText(/走[\s\S]*路/)
     await expect(page.locator('.stroke-stage__target svg')).toBeVisible({ timeout: 15_000 })
     await expectNoCriticalAxe(page, '单字页 行')
 
     await page.goto(`/#/char/${encodeURIComponent('丁')}`)
-    await expect(page.locator('.notice-card')).toContainText('正在编写中')
-    await expectNoCriticalAxe(page, '单字页 丁（编写中）')
+    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
+    await expectNoCriticalAxe(page, '单字页 丁（自动生成）')
   })
 
   test('分级、部首与收藏页', async ({ page }) => {

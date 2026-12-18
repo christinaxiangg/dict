@@ -1152,3 +1152,439 @@
       meanings: [像胶一样发稠的性质。]
       words: [{t: 粘液, pinyin: "nián yè"}, {t: 粘稠, pinyin: "nián chóu"}, {t: 粘性, pinyin: "nián xìng"}]
       sentences: [这种液体很粘稠。, 糯米有粘性。]
+叼:
+  readings: [diāo]
+  meanings: [用嘴夹住东西。]
+  words: [{t: 叼着, pinyin: "diāo zhe"}, {t: 叼走, pinyin: "diāo zǒu"}, {t: 叼住, pinyin: "diāo zhù"}]
+  sentences: [小鸟叼着树枝飞走了。, 狗叼着一块肉跑开了。]
+茸:
+  readings: [róng]
+  meanings: [草或毛发细软。]
+  words: [{t: 茸毛, pinyin: "róng máo"}, {t: 毛茸茸, pinyin: "máo róng róng"}, {t: 绿茸茸, pinyin: "lǜ róng róng"}]
+  sentences: [草地绿茸茸的。, 小羊身上毛茸茸的。]
+柒:
+  readings: [qī]
+  meanings: [数字七的大写。]
+  words: [{t: 柒元, pinyin: "qī yuán"}, {t: 柒拾, pinyin: "qī shí"}]
+  sentences: [柒是数字七的大写。, 我写了柒和捌。]
+捌:
+  readings: [bā]
+  meanings: [数字八的大写。]
+  words: [{t: 捌元, pinyin: "bā yuán"}, {t: 捌拾, pinyin: "bā shí"}]
+  sentences: [捌是数字八的大写。, 我写了柒和捌。]
+俺:
+  readings: [ǎn]
+  meanings: [方言里指我或我们。]
+  words: [{t: 俺们, pinyin: "ǎn men"}, {t: 俺家, pinyin: "ǎn jiā"}, {t: 俺们村, pinyin: "ǎn men cūn"}]
+  sentences: [俺们村在山脚下。, 这是我俺家的房子。]
+揍:
+  readings: [zòu]
+  meanings: [打人或被打。]
+  words: [{t: 挨揍, pinyin: "ái zòu"}, {t: 揍人, pinyin: "zòu rén"}, {t: 揍了一顿, pinyin: "zòu le yí dùn"}]
+  sentences: [他不小心挨揍了。, 爸爸揍了他一顿。]
+湃:
+  readings: [pài]
+  meanings: [水波相击的样子或声音。]
+  words: [{t: 澎湃, pinyin: "péng pài"}, {t: 汹涌澎湃, pinyin: "xiōng yǒng péng pài"}]
+  sentences: [海浪澎湃地涌向岸边。, 河水汹涌澎湃。]
+馏:
+  readings: [liú]
+  meanings: [加热液体使化成蒸气再冷却。]
+  words: [{t: 蒸馏, pinyin: "zhēng liú"}, {t: 蒸馏水, pinyin: "zhēng liú shuǐ"}, {t: 蒸馏器, pinyin: "zhēng liú qì"}]
+  sentences: [蒸馏可以得到纯水。, 工厂里有很多蒸馏器。]
+嘀:
+  readings: [dí]
+  meanings: [小声说话或抱怨。]
+  words: [{t: 嘀咕, pinyin: "dí gu"}, {t: 嘀咕几句, pinyin: "dí gu jǐ jù"}]
+  sentences: [他俩在角落里嘀咕。, 别在背后嘀咕别人。]
+瞭:
+  readings: [liào]
+  meanings: [从高处向远处看。]
+  words: [{t: 瞭望, pinyin: "liào wàng"}, {t: 瞭望台, pinyin: "liào wàng tái"}]
+  sentences: [他站在山上瞭望远方。, 塔上有一个瞭望台。]
+凶:
+  readings: [xiōng]
+  meanings: [不吉利或残暴。]
+  words: [{t: 凶恶}, {t: 凶手}, {t: 凶残}, {t: 凶狠}]
+  sentences: [那只动物用凶残的方式咬伤了小羊。, 警察很快就找到了那个凶手。]
+咒:
+  readings: [zhòu]
+  meanings: [发誓的话或密语。]
+  words: [{t: 咒语}, {t: 发咒}, {t: 念咒}, {t: 海盟山咒}]
+  sentences: [他在故事里念了一句咒语。, 他们发誓后一起念咒。]
+哼:
+  readings: [hēng]
+  meanings: [发出鼻音或表示不满。]
+  words: [{t: 哼唧}, {t: 哼唱}, {t: 哼声}, {t: 哼哈}]
+  sentences: [爷爷在院子里哼着小曲。, 他哼了一声表示不满。]
+寺:
+  readings: [sì]
+  meanings: [供人礼拜的庙宇。]
+  words: [{t: 寺庙}, {t: 少林寺}, {t: 清真寺}, {t: 寺院}]
+  sentences: [我们参观了这座有名的寺庙。, 每年都有许多外国游客参观少林寺。]
+怖:
+  readings: [bù]
+  meanings: [害怕或惊慌。]
+  words: [{t: 可怖}, {t: 惊怖}, {t: 怖畏}]
+  sentences: [这是很可怖的景象。, 他心中感到惊怖。]
+斩:
+  readings: [zhǎn]
+  meanings: [砍断或坚决除去。]
+  words: [{t: 斩钉截铁}, {t: 斩草除根}, {t: 斩断}, {t: 斩首}]
+  sentences: [为了安全，必须把危险斩草除根。, 他斩钉截铁地答应了。]
+殃:
+  readings: [yāng]
+  meanings: [灾祸或使受祸害。]
+  words: [{t: 遭殃}, {t: 灾殃}, {t: 余殃}, {t: 病国殃民}]
+  sentences: [大雨下了一夜，田里的菜都遭殃了。, 因为他，大家都遭殃了。]
+殴:
+  readings: [ōu]
+  meanings: [打人。]
+  words: [{t: 殴斗}, {t: 斗殴}, {t: 围殴}, {t: 凶殴}]
+  sentences: [囚犯们像疯子一样互相殴斗。, 警察驱散了这场斗殴。]
+烹:
+  readings: [pēng]
+  meanings: [煮食物。]
+  words: [{t: 烹调}, {t: 烹煮}, {t: 烹茶}, {t: 南烹}]
+  sentences: [妈妈很会烹调各种家常菜。, 他非常喜欢研究不同的烹调方法。]
+煞:
+  readings: [shā, shà]
+  by_reading:
+    shā:
+      meanings: [停止或结束。]
+      words: [{t: 煞车, pinyin: "shā chē"}, {t: 煞住, pinyin: "shā zhù"}, {t: 煞尾, pinyin: "shā wěi"}]
+      sentences: [请煞车慢行。, 汤姆猛踩煞车。]
+    shà:
+      meanings: [凶恶的神或表示程度很深。]
+      words: [{t: 凶煞, pinyin: "xiōng shà"}, {t: 恶煞, pinyin: "è shà"}, {t: 煞白, pinyin: "shà bái"}]
+      sentences: [他看起来很凶神恶煞。, 汤姆脸色煞白。]
+诀:
+  readings: [jué]
+  meanings: [巧妙的方法或分别。]
+  words: [{t: 秘诀}, {t: 诀窍}, {t: 诀别}, {t: 临诀}]
+  sentences: [他学汉语的秘诀是多听多说。, 学外语的诀窍是多练习。]
+赌:
+  readings: [dǔ]
+  meanings: [用财物作注比输赢。]
+  words: [{t: 打赌}, {t: 赌气}, {t: 赌注}, {t: 赌钱}]
+  sentences: [我跟你打赌，他一定会来。, 他赌气走了。]
+逝:
+  readings: [shì]
+  meanings: [消失或离开人世。]
+  words: [{t: 流逝}, {t: 逝世}, {t: 转眼即逝}, {t: 逝去}]
+  sentences: [那位老作家去年逝世了。, 时间流逝得真快。]
+
+# 扩展字自然例句补充（替换模板兜底）
+亥:
+  sentences: [亥时是晚上九点到十一点。]
+佃:
+  sentences: [他租田佃给别人。]
+偎:
+  sentences: [孩子偎在妈妈身边。]
+冉:
+  sentences: [太阳冉冉升起。]
+冯:
+  sentences: [他姓冯。]
+凛:
+  sentences: [他的眼神很凛然。]
+刃:
+  sentences: [刀刃很锋利。]
+剿:
+  sentences: [军队剿灭了敌人。]
+匣:
+  sentences: [他把东西放进匣子。]
+匾:
+  sentences: [门上挂着一块匾。]
+叁:
+  sentences: [叁是数字三的大写。]
+吝:
+  sentences: [他一点也不吝惜。]
+哄:
+  sentences: [大家哄堂大笑。, 他哄孩子睡觉。]
+唁:
+  sentences: [我们去唁问家属。]
+嚼:
+  readings: [jiáo]
+  words: [{t: 嚼东西, pinyin: "jiáo dōng xi"}, {t: 嚼碎, pinyin: "jiáo suì"}]
+  sentences: [他慢慢嚼东西。, 他把食物嚼碎了。]
+圃:
+  sentences: [花园里有一个花圃。]
+垛:
+  sentences: [田边有一垛草。]
+埂:
+  sentences: [田埂上长着草。]
+埠:
+  sentences: [这是一个商埠。]
+堰:
+  sentences: [河边修了一道堰。]
+壬:
+  sentences: [壬是天干的第九位。]
+壳:
+  by_reading:
+    ké:
+      words: [{t: 蛋壳, pinyin: "dàn ké"}, {t: 贝壳, pinyin: "bèi ké"}]
+      sentences: [蛋壳很薄。, 海边有很多贝壳。]
+    qiào:
+      words: [{t: 地壳, pinyin: "dì qiào"}, {t: 甲壳, pinyin: "jiǎ qiào"}]
+      sentences: [地壳在运动。, 这种甲壳很坚硬。]
+妃:
+  sentences: [王妃住在宫里。]
+娟:
+  sentences: [她长得很娟秀。]
+娥:
+  sentences: [她是一位宫娥。]
+尉:
+  sentences: [他是一名尉官。]
+尧:
+  sentences: [尧是古代的君主。]
+峦:
+  sentences: [远处山峦起伏。]
+峨:
+  sentences: [山势巍峨。]
+巍:
+  sentences: [高山巍峨。]
+巳:
+  sentences: [巳时是上午九点到十一点。]
+庵:
+  sentences: [山里有一座小庵。]
+彪:
+  sentences: [他长得彪壮。]
+忿:
+  sentences: [他心中忿忿不平。]
+怔:
+  words: [{t: 怔住, pinyin: "zhēng zhù"}, {t: 怔怔, pinyin: "zhēng zhēng"}]
+  sentences: [他怔住了。, 他怔怔地看着门口。]
+愕:
+  sentences: [他愕然地看着我。]
+戊:
+  sentences: [戊是天干的第五位。]
+戌:
+  sentences: [戌是地支的第十一位。]
+拂:
+  sentences: [微风拂面。]
+捻:
+  sentences: [他捻灭了灯。]
+掂:
+  sentences: [他掂了掂这个包。]
+掠:
+  words: [{t: 掠过, pinyin: "lüè guò"}, {t: 掠夺, pinyin: "lüè duó"}]
+  sentences: [微风掠过水面。, 敌人掠夺了村里的粮食。]
+揩:
+  sentences: [他揩了揩桌子。]
+摹:
+  sentences: [他认真摹写。]
+撵:
+  sentences: [他撵走了小猫。]
+斌:
+  sentences: [他叫斌。]
+晌:
+  sentences: [晌午太阳很大。]
+杉:
+  sentences: [山上长着杉树。]
+柑:
+  sentences: [这个柑很甜。]
+栈:
+  sentences: [山边有一家客栈。]
+桐:
+  sentences: [院子里有一棵桐树。]
+梆:
+  sentences: [他敲梆提醒大家。]
+椿:
+  sentences: [院子里有一棵椿树。]
+榆:
+  sentences: [河边有榆树。]
+榔:
+  sentences: [榔头是一种工具。]
+樟:
+  sentences: [这是一棵樟树。]
+檀:
+  sentences: [这是一张檀木桌。]
+殉:
+  sentences: [他为救人而殉职。]
+氮:
+  sentences: [空气里有很多氮。]
+汞:
+  sentences: [汞是液态金属。]
+沁:
+  sentences: [花香沁人心脾。]
+沈:
+  sentences: [他姓沈。]
+沥:
+  sentences: [他把水沥干。]
+沪:
+  sentences: [沪是上海的简称。]
+泵:
+  sentences: [水泵把水抽到田里。]
+涧:
+  sentences: [山涧有水。]
+淑:
+  sentences: [她很淑静。]
+渤:
+  sentences: [渤海在北方。]
+滇:
+  sentences: [滇是云南的简称。]
+熔:
+  sentences: [铁在高温下熔化。]
+犁:
+  sentences: [农民用犁耕地。]
+玷:
+  sentences: [他的名声被玷污了。]
+琅:
+  sentences: [书声琅琅。]
+瑙:
+  sentences: [玛瑙很漂亮。]
+甫:
+  sentences: [甫一见面就熟了。]
+疮:
+  sentences: [他手上长了一个疮。]
+癣:
+  sentences: [他身上长了癣。]
+癸:
+  sentences: [癸是天干的第十位。]
+皓:
+  sentences: [皓月当空。]
+皖:
+  sentences: [皖是安徽的简称。]
+皿:
+  sentences: [碗和杯都是皿。]
+矾:
+  sentences: [明矾可以净水。]
+砚:
+  sentences: [书桌上有一方砚。]
+硅:
+  sentences: [硅是一种元素。]
+碘:
+  sentences: [碘酒可以消毒。]
+碱:
+  sentences: [碱味很重。]
+磷:
+  sentences: [磷可做火柴。]
+祠:
+  sentences: [村里有座祠堂。]
+秸:
+  sentences: [田里有麦秸。]
+窖:
+  sentences: [地窖里存着菜。]
+筏:
+  sentences: [河上有竹筏。]
+箕:
+  sentences: [箕是扫地用的工具。]
+箩:
+  sentences: [箩里装着苹果。]
+篡:
+  sentences: [他篡夺了王位。]
+缎:
+  sentences: [她穿了一件缎衣。]
+耙:
+  sentences: [他用耙子平地。]
+聂:
+  sentences: [他姓聂。]
+肮:
+  sentences: [衣服很肮脏。]
+胰:
+  sentences: [胰能帮助消化。]
+脯:
+  words: [{t: 果脯, pinyin: "guǒ fǔ"}, {t: 肉脯, pinyin: "ròu fǔ"}]
+  sentences: [这是果脯。, 他买了一包肉脯。]
+臼:
+  sentences: [臼里放着米。]
+舀:
+  sentences: [他舀了一碗水。]
+芜:
+  sentences: [这块地荒芜了。]
+苇:
+  sentences: [河边长着芦苇。]
+茧:
+  sentences: [手上磨出了茧。]
+莺:
+  sentences: [树上有一只黄莺。]
+菲:
+  by_reading:
+    fēi:
+      sentences: [花草长得很芳菲。]
+    fěi:
+      words: [{t: 菲薄, pinyin: "fěi bó"}, {t: 菲仪, pinyin: "fěi yí"}]
+      sentences: [他觉得自己才学菲薄。, 这是一份菲仪。]
+蔡:
+  sentences: [他姓蔡。]
+蕊:
+  sentences: [花蕊很小。]
+薇:
+  sentences: [薇草长在山边。]
+蚣:
+  sentences: [蜈蚣有很多脚。]
+蚪:
+  sentences: [小蝌蚪在水里游。]
+蜈:
+  sentences: [蜈蚣爬得很快。]
+蜒:
+  words: [{t: 蜒, pinyin: "yán"}, {t: 蜒虫, pinyin: "yán chóng"}]
+  sentences: [蜒虫在草里爬。]
+蝌:
+  sentences: [蝌蚪在水里游。]
+蝎:
+  sentences: [蝎子有尾刺。]
+蝗:
+  sentences: [田里出现了蝗虫。]
+褂:
+  sentences: [他穿着一件小褂。]
+誊:
+  sentences: [他把作文誊写了一遍。]
+贰:
+  sentences: [贰是数字二的大写。]
+赣:
+  sentences: [赣是江西的简称。]
+赦:
+  sentences: [国王赦免了他。]
+跺:
+  sentences: [他跺了跺脚。]
+踱:
+  sentences: [他在屋里踱来踱去。]
+蹂:
+  sentences: [不要蹂躏花草。]
+躏:
+  sentences: [不要蹂躏草地。]
+轩:
+  sentences: [这座亭子叫轩。]
+邑:
+  sentences: [邑指城镇。]
+鄂:
+  sentences: [鄂是湖北的简称。]
+酉:
+  sentences: [酉是地支的第十位。]
+钾:
+  sentences: [钾是一种元素。]
+铛:
+  sentences: [铃铛挂在门口。]
+铝:
+  sentences: [铝是一种金属。]
+锰:
+  sentences: [锰是一种金属。]
+锹:
+  sentences: [他用铁锹挖土。]
+镐:
+  sentences: [他用镐挖地。]
+闰:
+  sentences: [今年是闰年。]
+闽:
+  sentences: [闽是福建的简称。]
+隋:
+  sentences: [隋朝在唐朝之前。]
+靖:
+  sentences: [边境安靖。]
+颅:
+  sentences: [他的颅骨受伤了。]
+骡:
+  sentences: [骡子在拉车。]
+魏:
+  sentences: [魏是古代的国名。]
+鲫:
+  sentences: [河里有很多鲫鱼。]
+鳍:
+  sentences: [鱼用鳍游泳。]
+鳞:
+  sentences: [鱼身上有鳞。]
+鹊:
+  sentences: [树上飞来一只喜鹊。]
+黯:
+  sentences: [天色黯淡。]

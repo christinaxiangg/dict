@@ -270,14 +270,14 @@ test.describe('单字页', () => {
     expect(await page.evaluate(() => window.localStorage.getItem('hz-favorites'))).toBe('[]')
   })
 
-  test('未发布条目显示“内容编写中”，未收录汉字给出提示', async ({ page }) => {
+  test('自动生成条目显示提示，未收录汉字给出提示', async ({ page }) => {
     await page.goto(`/#/char/${encodeURIComponent('丁')}`)
     await expect(page.locator('.char-hero__glyph')).toHaveText('丁')
-    await expect(page.locator('.notice-card')).toContainText('这个字的内容正在编写中')
-    await expect(page.locator('.notice-card')).toContainText('经过人工审核后会出现在这里')
+    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
+    await expect(page.locator('.notice-card')).toContainText('未经人工审核')
     await expect(page.locator('.char-hero__tags')).toContainText('扩展')
-    await expect(page.getByRole('tablist')).toHaveCount(0)
-    await expect(page.locator('.stroke-card')).toHaveCount(0)
+    await expect(page.locator('#reading-panel')).toBeVisible()
+    await expect(page.locator('.stroke-card')).toHaveCount(1)
 
     await page.goto(`/#/char/${encodeURIComponent('龘')}`)
     await expect(page.locator('.empty-card__title')).toContainText('没有找到')
