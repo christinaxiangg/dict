@@ -102,8 +102,8 @@
         "an1",
         "han4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "厂",
       "radicalStrokes": 2,
@@ -189,8 +189,8 @@
       "pinyinNumeric": [
         "ru4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "入",
       "radicalStrokes": 2,
@@ -331,8 +331,8 @@
       "pinyinNumeric": [
         "li4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "力",
       "radicalStrokes": 2,
@@ -365,8 +365,8 @@
       "pinyinNumeric": [
         "you4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "又",
       "radicalStrokes": 2,
@@ -401,8 +401,8 @@
         "gan1",
         "gan4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "干",
       "radicalStrokes": 3,
@@ -418,8 +418,8 @@
       "pinyinNumeric": [
         "yu2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "二",
       "radicalStrokes": 2,
@@ -469,8 +469,8 @@
       "pinyinNumeric": [
         "tu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "土",
       "radicalStrokes": 3,
@@ -486,8 +486,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "士",
       "radicalStrokes": 3,
@@ -503,8 +503,8 @@
       "pinyinNumeric": [
         "cai2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -575,8 +575,8 @@
       "pinyinNumeric": [
         "zhang4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "一",
       "radicalStrokes": 1,
@@ -596,8 +596,8 @@
         "yu4",
         "yu2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "一",
       "radicalStrokes": 1,
@@ -615,8 +615,8 @@
         "wan4",
         "mo4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "一",
       "radicalStrokes": 1,
@@ -685,8 +685,8 @@
       "pinyinNumeric": [
         "shan1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "山",
       "radicalStrokes": 3,
@@ -910,8 +910,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "又",
       "radicalStrokes": 2,
@@ -929,8 +929,8 @@
         "guang3",
         "an1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "广",
       "radicalStrokes": 3,
@@ -965,8 +965,8 @@
       "pinyinNumeric": [
         "men2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "门",
       "radicalStrokes": 3,
@@ -999,8 +999,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "丶",
       "radicalStrokes": 1,
@@ -1016,8 +1016,8 @@
       "pinyinNumeric": [
         "zhi1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "丶",
       "radicalStrokes": 1,
@@ -1050,8 +1050,8 @@
       "pinyinNumeric": [
         "ji3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "己",
       "radicalStrokes": 3,
@@ -1067,8 +1067,8 @@
       "pinyinNumeric": [
         "yi3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "己",
       "radicalStrokes": 3,
@@ -1171,8 +1171,8 @@
         "nv3",
         "ru3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "女",
       "radicalStrokes": 3,
@@ -1260,8 +1260,8 @@
       "pinyinNumeric": [
         "ma3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "马",
       "radicalStrokes": 3,
@@ -1313,8 +1313,8 @@
         "wang2",
         "wang4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "6",
       "radical": "王",
       "radicalStrokes": 4,
@@ -1383,8 +1383,8 @@
         "fu1",
         "fu2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "大",
       "radicalStrokes": 3,
@@ -1417,8 +1417,8 @@
       "pinyinNumeric": [
         "wu2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "一",
       "radicalStrokes": 1,
@@ -1451,8 +1451,8 @@
       "pinyinNumeric": [
         "zhuan1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "一",
       "radicalStrokes": 1,
@@ -1506,8 +1506,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -1523,8 +1523,8 @@
       "pinyinNumeric": [
         "mu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -1557,8 +1557,8 @@
       "pinyinNumeric": [
         "zhi1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "支",
       "radicalStrokes": 4,
@@ -1646,8 +1646,8 @@
         "qu1",
         "ou1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "匚",
       "radicalStrokes": 2,
@@ -1663,8 +1663,8 @@
       "pinyinNumeric": [
         "li4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "厂",
       "radicalStrokes": 2,
@@ -1697,8 +1697,8 @@
       "pinyinNumeric": [
         "you3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "又",
       "radicalStrokes": 2,
@@ -1767,8 +1767,8 @@
       "pinyinNumeric": [
         "ju4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "工",
       "radicalStrokes": 3,
@@ -1837,8 +1837,8 @@
       "pinyinNumeric": [
         "bi3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "比",
       "radicalStrokes": 4,
@@ -1873,8 +1873,8 @@
         "qie1",
         "qie4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刀",
       "radicalStrokes": 2,
@@ -1909,8 +1909,8 @@
       "pinyinNumeric": [
         "zhi3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "止",
       "radicalStrokes": 4,
@@ -2034,8 +2034,8 @@
         "nei4",
         "na4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "冂",
       "radicalStrokes": 2,
@@ -2087,8 +2087,8 @@
       "pinyinNumeric": [
         "wu3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "十",
       "radicalStrokes": 2,
@@ -2104,8 +2104,8 @@
       "pinyinNumeric": [
         "niu2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "牛",
       "radicalStrokes": 4,
@@ -2155,8 +2155,8 @@
       "pinyinNumeric": [
         "mao2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "毛",
       "radicalStrokes": 4,
@@ -2189,8 +2189,8 @@
       "pinyinNumeric": [
         "sheng1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "十",
       "radicalStrokes": 2,
@@ -2223,8 +2223,8 @@
       "pinyinNumeric": [
         "chang2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "长",
       "radicalStrokes": 4,
@@ -2278,8 +2278,8 @@
         "pian4",
         "pian1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "片",
       "radicalStrokes": 4,
@@ -2316,8 +2316,8 @@
         "hua4",
         "hua1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -2388,8 +2388,8 @@
         "jin3",
         "jin4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -2441,8 +2441,8 @@
       "pinyinNumeric": [
         "fan3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "又",
       "radicalStrokes": 2,
@@ -2458,8 +2458,8 @@
       "pinyinNumeric": [
         "jie4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "人",
       "radicalStrokes": 2,
@@ -2477,8 +2477,8 @@
         "fu4",
         "fu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "父",
       "radicalStrokes": 4,
@@ -2496,8 +2496,8 @@
         "cong2",
         "zong4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "人",
       "radicalStrokes": 2,
@@ -2706,8 +2706,8 @@
         "feng1",
         "feng3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "风",
       "radicalStrokes": 4,
@@ -2740,8 +2740,8 @@
       "pinyinNumeric": [
         "yun2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "勹",
       "radicalStrokes": 2,
@@ -2865,8 +2865,8 @@
       "pinyinNumeric": [
         "fang1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "方",
       "radicalStrokes": 4,
@@ -2901,8 +2901,8 @@
         "wei2",
         "wei4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "丶",
       "radicalStrokes": 1,
@@ -2920,8 +2920,8 @@
         "dou3",
         "dou4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "斗",
       "radicalStrokes": 4,
@@ -2954,8 +2954,8 @@
       "pinyinNumeric": [
         "ji4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -2988,8 +2988,8 @@
       "pinyinNumeric": [
         "hu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "户",
       "radicalStrokes": 4,
@@ -3056,8 +3056,8 @@
       "pinyinNumeric": [
         "xin1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "心",
       "radicalStrokes": 4,
@@ -3092,8 +3092,8 @@
       "pinyinNumeric": [
         "yin3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "弓",
       "radicalStrokes": 3,
@@ -3126,8 +3126,8 @@
       "pinyinNumeric": [
         "ba1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "巳",
       "radicalStrokes": 3,
@@ -3160,8 +3160,8 @@
       "pinyinNumeric": [
         "dui4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -3177,8 +3177,8 @@
       "pinyinNumeric": [
         "ban4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "力",
       "radicalStrokes": 2,
@@ -3366,8 +3366,8 @@
       "pinyinNumeric": [
         "wei4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -3400,8 +3400,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "示",
       "radicalStrokes": 5,
@@ -3542,8 +3542,8 @@
       "pinyinNumeric": [
         "gong1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "力",
       "radicalStrokes": 2,
@@ -3610,8 +3610,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "一",
       "radicalStrokes": 1,
@@ -3646,8 +3646,8 @@
       "pinyinNumeric": [
         "gu3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -3665,8 +3665,8 @@
         "jie2",
         "jie1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -3703,8 +3703,8 @@
         "shu2",
         "zhu2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -3756,8 +3756,8 @@
       "pinyinNumeric": [
         "zuo3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "工",
       "radicalStrokes": 3,
@@ -3792,8 +3792,8 @@
         "shi2",
         "dan4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "石",
       "radicalStrokes": 5,
@@ -3809,8 +3809,8 @@
       "pinyinNumeric": [
         "you4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "口",
       "radicalStrokes": 3,
@@ -3826,8 +3826,8 @@
       "pinyinNumeric": [
         "bu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "巾",
       "radicalStrokes": 3,
@@ -3879,8 +3879,8 @@
       "pinyinNumeric": [
         "long2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "龙",
       "radicalStrokes": 5,
@@ -3896,8 +3896,8 @@
       "pinyinNumeric": [
         "ping2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "干",
       "radicalStrokes": 3,
@@ -3989,8 +3989,8 @@
         "bei3",
         "bei4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "匕",
       "radicalStrokes": 2,
@@ -4059,8 +4059,8 @@
       "pinyinNumeric": [
         "ye4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "业",
       "radicalStrokes": 5,
@@ -4144,8 +4144,8 @@
       "pinyinNumeric": [
         "mu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "目",
       "radicalStrokes": 5,
@@ -4163,8 +4163,8 @@
         "qie3",
         "ju1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "一",
       "radicalStrokes": 1,
@@ -4303,8 +4303,8 @@
       "pinyinNumeric": [
         "you2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "田",
       "radicalStrokes": 5,
@@ -4356,8 +4356,8 @@
       "pinyinNumeric": [
         "shi3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -4649,8 +4649,8 @@
       "pinyinNumeric": [
         "shi1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "大",
       "radicalStrokes": 3,
@@ -4717,8 +4717,8 @@
       "pinyinNumeric": [
         "fu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -4734,8 +4734,8 @@
       "pinyinNumeric": [
         "zhang4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -4751,8 +4751,8 @@
       "pinyinNumeric": [
         "dai4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -4946,8 +4946,8 @@
         "ling3",
         "ling4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "人",
       "radicalStrokes": 2,
@@ -4963,8 +4963,8 @@
       "pinyinNumeric": [
         "yong4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "用",
       "radicalStrokes": 5,
@@ -5014,8 +5014,8 @@
       "pinyinNumeric": [
         "er3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "小",
       "radicalStrokes": 3,
@@ -5120,8 +5120,8 @@
       "pinyinNumeric": [
         "fan4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "犭",
       "radicalStrokes": 3,
@@ -5156,8 +5156,8 @@
         "chu3",
         "chu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "夂",
       "radicalStrokes": 3,
@@ -5190,8 +5190,8 @@
       "pinyinNumeric": [
         "niao3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "鸟",
       "radicalStrokes": 5,
@@ -5207,8 +5207,8 @@
       "pinyinNumeric": [
         "wu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "力",
       "radicalStrokes": 2,
@@ -5258,8 +5258,8 @@
       "pinyinNumeric": [
         "zhu3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "丶",
       "radicalStrokes": 1,
@@ -5292,8 +5292,8 @@
       "pinyinNumeric": [
         "li4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "立",
       "radicalStrokes": 5,
@@ -5362,8 +5362,8 @@
       "pinyinNumeric": [
         "lan2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "丷",
       "radicalStrokes": 2,
@@ -5432,8 +5432,8 @@
         "tou2",
         "tou"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "大",
       "radicalStrokes": 3,
@@ -5449,8 +5449,8 @@
       "pinyinNumeric": [
         "han4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -5519,8 +5519,8 @@
       "pinyinNumeric": [
         "tao3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -5604,8 +5604,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -5621,8 +5621,8 @@
       "pinyinNumeric": [
         "bi4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "心",
       "radicalStrokes": 4,
@@ -5655,8 +5655,8 @@
       "pinyinNumeric": [
         "ji4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -5672,8 +5672,8 @@
       "pinyinNumeric": [
         "yong3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "水",
       "radicalStrokes": 4,
@@ -5689,8 +5689,8 @@
       "pinyinNumeric": [
         "si1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -5723,8 +5723,8 @@
       "pinyinNumeric": [
         "min2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氏",
       "radicalStrokes": 4,
@@ -5808,8 +5808,8 @@
       "pinyinNumeric": [
         "nai3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "女",
       "radicalStrokes": 3,
@@ -5861,8 +5861,8 @@
       "pinyinNumeric": [
         "jia1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "力",
       "radicalStrokes": 2,
@@ -5931,8 +5931,8 @@
         "fa1",
         "fa4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "又",
       "radicalStrokes": 2,
@@ -5984,8 +5984,8 @@
         "tai2",
         "tai1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -6035,8 +6035,8 @@
       "pinyinNumeric": [
         "mu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "母",
       "radicalStrokes": 5,
@@ -6103,8 +6103,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "弋",
       "radicalStrokes": 3,
@@ -6171,8 +6171,8 @@
       "pinyinNumeric": [
         "dong4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "力",
       "radicalStrokes": 2,
@@ -6309,8 +6309,8 @@
       "pinyinNumeric": [
         "gong3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "工",
       "radicalStrokes": 3,
@@ -6398,8 +6398,8 @@
         "di4",
         "de"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "土",
       "radicalStrokes": 3,
@@ -6417,8 +6417,8 @@
         "chang2",
         "chang3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "土",
       "radicalStrokes": 3,
@@ -6487,8 +6487,8 @@
         "gong4",
         "gong1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "八",
       "radicalStrokes": 2,
@@ -6521,8 +6521,8 @@
       "pinyinNumeric": [
         "ya4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "二",
       "radicalStrokes": 2,
@@ -6612,8 +6612,8 @@
       "pinyinNumeric": [
         "quan2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -6631,8 +6631,8 @@
         "guo4",
         "guoguo1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -6699,8 +6699,8 @@
       "pinyinNumeric": [
         "xie2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "十",
       "radicalStrokes": 2,
@@ -6735,8 +6735,8 @@
         "ya1",
         "ya4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "厂",
       "radicalStrokes": 2,
@@ -6839,8 +6839,8 @@
       "pinyinNumeric": [
         "cun2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "子",
       "radicalStrokes": 3,
@@ -6856,8 +6856,8 @@
       "pinyinNumeric": [
         "er2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "而",
       "radicalStrokes": 6,
@@ -6960,8 +6960,8 @@
       "pinyinNumeric": [
         "da2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -6977,8 +6977,8 @@
       "pinyinNumeric": [
         "lie4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -6994,8 +6994,8 @@
       "pinyinNumeric": [
         "si3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "歹",
       "radicalStrokes": 4,
@@ -7011,8 +7011,8 @@
       "pinyinNumeric": [
         "cheng2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "戈",
       "radicalStrokes": 4,
@@ -7129,8 +7129,8 @@
         "hua2",
         "hua4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -7180,8 +7180,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "至",
       "radicalStrokes": 6,
@@ -7197,8 +7197,8 @@
       "pinyinNumeric": [
         "ci3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "止",
       "radicalStrokes": 4,
@@ -7231,8 +7231,8 @@
       "pinyinNumeric": [
         "shi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "巾",
       "radicalStrokes": 3,
@@ -7299,8 +7299,8 @@
       "pinyinNumeric": [
         "guang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "儿",
       "radicalStrokes": 2,
@@ -7318,8 +7318,8 @@
         "dang1",
         "dang4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "彐",
       "radicalStrokes": 3,
@@ -7335,8 +7335,8 @@
       "pinyinNumeric": [
         "zao3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "日",
       "radicalStrokes": 4,
@@ -7428,8 +7428,8 @@
         "qu1",
         "qu3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "曰",
       "radicalStrokes": 4,
@@ -7445,8 +7445,8 @@
       "pinyinNumeric": [
         "tuan2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "囗",
       "radicalStrokes": 3,
@@ -7515,8 +7515,8 @@
       "pinyinNumeric": [
         "chi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -7532,8 +7532,8 @@
       "pinyinNumeric": [
         "yin1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "囗",
       "radicalStrokes": 3,
@@ -7549,8 +7549,8 @@
       "pinyinNumeric": [
         "xi1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -7570,8 +7570,8 @@
         "ma3",
         "ma"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -7638,8 +7638,8 @@
       "pinyinNumeric": [
         "sui4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "山",
       "radicalStrokes": 3,
@@ -7655,8 +7655,8 @@
       "pinyinNumeric": [
         "fan1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "巾",
       "radicalStrokes": 3,
@@ -7708,8 +7708,8 @@
       "pinyinNumeric": [
         "ze2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -7742,8 +7742,8 @@
       "pinyinNumeric": [
         "wang3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "冂",
       "radicalStrokes": 2,
@@ -7759,8 +7759,8 @@
       "pinyinNumeric": [
         "rou4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "肉",
       "radicalStrokes": 6,
@@ -7967,8 +7967,8 @@
         "chuan2",
         "zhuan4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8020,8 +8020,8 @@
         "xiu1",
         "xu4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8071,8 +8071,8 @@
       "pinyinNumeric": [
         "you1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8175,8 +8175,8 @@
         "ren4",
         "ren2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8192,8 +8192,8 @@
       "pinyinNumeric": [
         "shang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8213,8 +8213,8 @@
         "jie4",
         "jie"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8249,8 +8249,8 @@
         "fen4",
         "bin1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8270,8 +8270,8 @@
         "hua4",
         "hua1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "十",
       "radicalStrokes": 2,
@@ -8357,8 +8357,8 @@
       "pinyinNumeric": [
         "zi4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "自",
       "radicalStrokes": 6,
@@ -8410,8 +8410,8 @@
       "pinyinNumeric": [
         "xiang4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -8429,8 +8429,8 @@
         "si4",
         "shi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -8469,8 +8469,8 @@
         "hang4",
         "heng2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -8503,8 +8503,8 @@
       "pinyinNumeric": [
         "quan2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "入",
       "radicalStrokes": 2,
@@ -8539,8 +8539,8 @@
       "pinyinNumeric": [
         "sha1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -8558,8 +8558,8 @@
         "he2",
         "ge3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -8592,8 +8592,8 @@
       "pinyinNumeric": [
         "qi3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "人",
       "radicalStrokes": 2,
@@ -8609,8 +8609,8 @@
       "pinyinNumeric": [
         "zhong4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "人",
       "radicalStrokes": 2,
@@ -8626,8 +8626,8 @@
       "pinyinNumeric": [
         "ye2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "父",
       "radicalStrokes": 4,
@@ -8662,8 +8662,8 @@
         "chuang4",
         "chuang1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -8732,8 +8732,8 @@
       "pinyinNumeric": [
         "za2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -8749,8 +8749,8 @@
       "pinyinNumeric": [
         "wei1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "厄",
       "radicalStrokes": 4,
@@ -8766,8 +8766,8 @@
       "pinyinNumeric": [
         "xun2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "日",
       "radicalStrokes": 4,
@@ -8817,8 +8817,8 @@
       "pinyinNumeric": [
         "fu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -8870,8 +8870,8 @@
         "ge4",
         "ge3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -8904,8 +8904,8 @@
       "pinyinNumeric": [
         "zheng1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刀",
       "radicalStrokes": 2,
@@ -8923,8 +8923,8 @@
         "se4",
         "shai3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "色",
       "radicalStrokes": 6,
@@ -8976,8 +8976,8 @@
       "pinyinNumeric": [
         "zhuang1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -9084,8 +9084,8 @@
         "zi1",
         "zhai1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "齐",
       "radicalStrokes": 6,
@@ -9101,8 +9101,8 @@
       "pinyinNumeric": [
         "jiao1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -9118,8 +9118,8 @@
       "pinyinNumeric": [
         "yi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "衣",
       "radicalStrokes": 6,
@@ -9135,8 +9135,8 @@
       "pinyinNumeric": [
         "ci4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "欠",
       "radicalStrokes": 4,
@@ -9152,8 +9152,8 @@
       "pinyinNumeric": [
         "chan3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -9169,8 +9169,8 @@
       "pinyinNumeric": [
         "jue2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "冫",
       "radicalStrokes": 2,
@@ -9203,8 +9203,8 @@
       "pinyinNumeric": [
         "chong1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -9271,8 +9271,8 @@
       "pinyinNumeric": [
         "chuang3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "门",
       "radicalStrokes": 3,
@@ -9309,8 +9309,8 @@
         "bing4",
         "bing1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "干",
       "radicalStrokes": 3,
@@ -9430,8 +9430,8 @@
       "pinyinNumeric": [
         "jiang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -9500,8 +9500,8 @@
         "tang1",
         "shang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -9517,8 +9517,8 @@
       "pinyinNumeric": [
         "mang2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -9536,8 +9536,8 @@
         "xing1",
         "xing4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "八",
       "radicalStrokes": 2,
@@ -9570,8 +9570,8 @@
       "pinyinNumeric": [
         "shou3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -9587,8 +9587,8 @@
       "pinyinNumeric": [
         "zhai2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -9604,8 +9604,8 @@
       "pinyinNumeric": [
         "zi4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "子",
       "radicalStrokes": 3,
@@ -9621,8 +9621,8 @@
       "pinyinNumeric": [
         "an1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -9672,8 +9672,8 @@
       "pinyinNumeric": [
         "jun1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "冖",
       "radicalStrokes": 2,
@@ -9689,8 +9689,8 @@
       "pinyinNumeric": [
         "ya4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -9708,8 +9708,8 @@
         "xu3",
         "hu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -9744,8 +9744,8 @@
         "lun4",
         "lun2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -9778,8 +9778,8 @@
       "pinyinNumeric": [
         "nong2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "冖",
       "radicalStrokes": 2,
@@ -9812,8 +9812,8 @@
       "pinyinNumeric": [
         "she4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -9829,8 +9829,8 @@
       "pinyinNumeric": [
         "fang3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -9863,8 +9863,8 @@
       "pinyinNumeric": [
         "xun2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "寸",
       "radicalStrokes": 3,
@@ -9922,8 +9922,8 @@
         "jin4",
         "jin3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -9939,8 +9939,8 @@
       "pinyinNumeric": [
         "dao3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "寸",
       "radicalStrokes": 3,
@@ -10043,8 +10043,8 @@
       "pinyinNumeric": [
         "shou1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -10060,8 +10060,8 @@
       "pinyinNumeric": [
         "jie1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -10077,8 +10077,8 @@
       "pinyinNumeric": [
         "yin1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -10094,8 +10094,8 @@
       "pinyinNumeric": [
         "fang2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -10128,8 +10128,8 @@
       "pinyinNumeric": [
         "ru2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "女",
       "radicalStrokes": 3,
@@ -10219,8 +10219,8 @@
       "pinyinNumeric": [
         "ma1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "女",
       "radicalStrokes": 3,
@@ -10274,8 +10274,8 @@
         "guan1",
         "guan4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "见",
       "radicalStrokes": 4,
@@ -10291,8 +10291,8 @@
       "pinyinNumeric": [
         "huan1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "欠",
       "radicalStrokes": 4,
@@ -10308,8 +10308,8 @@
       "pinyinNumeric": [
         "mai3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "乙",
       "radicalStrokes": 1,
@@ -10327,8 +10327,8 @@
         "hong2",
         "gong1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -10399,8 +10399,8 @@
         "yue1",
         "yao1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -10416,8 +10416,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -10590,8 +10590,8 @@
       "pinyinNumeric": [
         "xing2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "彡",
       "radicalStrokes": 3,
@@ -10607,8 +10607,8 @@
       "pinyinNumeric": [
         "jin4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -10641,8 +10641,8 @@
       "pinyinNumeric": [
         "tun1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -10660,8 +10660,8 @@
         "yuan3",
         "yuan4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -10711,8 +10711,8 @@
       "pinyinNumeric": [
         "yun4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -10779,8 +10779,8 @@
       "pinyinNumeric": [
         "ji4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -10802,8 +10802,8 @@
         "pi1",
         "pei2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "土",
       "radicalStrokes": 3,
@@ -10887,8 +10887,8 @@
       "pinyinNumeric": [
         "zhao3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -10955,8 +10955,8 @@
       "pinyinNumeric": [
         "zou3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "走",
       "radicalStrokes": 7,
@@ -10972,8 +10972,8 @@
       "pinyinNumeric": [
         "chao1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11095,8 +11095,8 @@
       "pinyinNumeric": [
         "zhua1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11237,8 +11237,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11271,8 +11271,8 @@
       "pinyinNumeric": [
         "tou2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11411,8 +11411,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "心",
       "radicalStrokes": 4,
@@ -11428,8 +11428,8 @@
       "pinyinNumeric": [
         "kuai4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "土",
       "radicalStrokes": 3,
@@ -11462,8 +11462,8 @@
       "pinyinNumeric": [
         "sheng1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "士",
       "radicalStrokes": 3,
@@ -11481,8 +11481,8 @@
         "ba3",
         "ba4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11498,8 +11498,8 @@
       "pinyinNumeric": [
         "bao4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11515,8 +11515,8 @@
       "pinyinNumeric": [
         "ni3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -11532,8 +11532,8 @@
       "pinyinNumeric": [
         "que4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "卩",
       "radicalStrokes": 2,
@@ -11651,8 +11651,8 @@
       "pinyinNumeric": [
         "hua1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -11755,8 +11755,8 @@
       "pinyinNumeric": [
         "yan2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "一",
       "radicalStrokes": 1,
@@ -11808,8 +11808,8 @@
       "pinyinNumeric": [
         "lao2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "力",
       "radicalStrokes": 2,
@@ -11825,8 +11825,8 @@
       "pinyinNumeric": [
         "ke4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "十",
       "radicalStrokes": 2,
@@ -11950,8 +11950,8 @@
       "pinyinNumeric": [
         "cun1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -12037,8 +12037,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "木",
       "radicalStrokes": 4,
@@ -12088,8 +12088,8 @@
       "pinyinNumeric": [
         "qiu2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "水",
       "radicalStrokes": 4,
@@ -12141,8 +12141,8 @@
         "geng1",
         "geng4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "曰",
       "radicalStrokes": 4,
@@ -12247,8 +12247,8 @@
         "li4",
         "li2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "一",
       "radicalStrokes": 1,
@@ -12264,8 +12264,8 @@
       "pinyinNumeric": [
         "yi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "匚",
       "radicalStrokes": 2,
@@ -12353,8 +12353,8 @@
       "pinyinNumeric": [
         "ga4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "尢",
       "radicalStrokes": 3,
@@ -12404,8 +12404,8 @@
       "pinyinNumeric": [
         "lian2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -12438,8 +12438,8 @@
       "pinyinNumeric": [
         "bu4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "止",
       "radicalStrokes": 4,
@@ -12491,8 +12491,8 @@
         "xiao1",
         "xiao4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "月",
       "radicalStrokes": 4,
@@ -12614,8 +12614,8 @@
         "xian4",
         "xuan2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "厶",
       "radicalStrokes": 2,
@@ -12775,8 +12775,8 @@
         "ya1",
         "ya"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -12809,8 +12809,8 @@
       "pinyinNumeric": [
         "zu2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "足",
       "radicalStrokes": 7,
@@ -12843,8 +12843,8 @@
       "pinyinNumeric": [
         "nan2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "田",
       "radicalStrokes": 5,
@@ -12860,8 +12860,8 @@
       "pinyinNumeric": [
         "kun4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "囗",
       "radicalStrokes": 3,
@@ -12917,8 +12917,8 @@
         "yun2",
         "yun4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -13095,8 +13095,8 @@
         "ba1",
         "ba"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -13167,8 +13167,8 @@
         "bie2",
         "bie4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -13373,8 +13373,8 @@
       "pinyinNumeric": [
         "li4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -13424,8 +13424,8 @@
       "pinyinNumeric": [
         "si1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -13441,8 +13441,8 @@
       "pinyinNumeric": [
         "mei3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "母",
       "radicalStrokes": 5,
@@ -13498,8 +13498,8 @@
         "ti1",
         "ben4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -13519,8 +13519,8 @@
         "he1",
         "he4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -13570,8 +13570,8 @@
       "pinyinNumeric": [
         "dan4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -13699,8 +13699,8 @@
       "pinyinNumeric": [
         "di1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -13750,8 +13750,8 @@
       "pinyinNumeric": [
         "wei4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -13784,8 +13784,8 @@
       "pinyinNumeric": [
         "shen1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "身",
       "radicalStrokes": 7,
@@ -13877,8 +13877,8 @@
       "pinyinNumeric": [
         "jin4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -13962,8 +13962,8 @@
       "pinyinNumeric": [
         "xi1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "巾",
       "radicalStrokes": 3,
@@ -13979,8 +13979,8 @@
       "pinyinNumeric": [
         "zuo4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "土",
       "radicalStrokes": 3,
@@ -14032,8 +14032,8 @@
       "pinyinNumeric": [
         "han2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -14083,8 +14083,8 @@
       "pinyinNumeric": [
         "gan1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -14212,8 +14212,8 @@
       "pinyinNumeric": [
         "mian3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "刀",
       "radicalStrokes": 2,
@@ -14282,8 +14282,8 @@
         "jiao3",
         "jue2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "角",
       "radicalStrokes": 7,
@@ -14439,8 +14439,8 @@
       "pinyinNumeric": [
         "fan4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "饣",
       "radicalStrokes": 3,
@@ -14526,8 +14526,8 @@
       "pinyinNumeric": [
         "zhuang4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "犬",
       "radicalStrokes": 4,
@@ -14560,8 +14560,8 @@
       "pinyinNumeric": [
         "kuang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "冫",
       "radicalStrokes": 2,
@@ -14577,8 +14577,8 @@
       "pinyinNumeric": [
         "chuang2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "广",
       "radicalStrokes": 3,
@@ -14664,8 +14664,8 @@
         "ying1",
         "ying4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "广",
       "radicalStrokes": 3,
@@ -14700,8 +14700,8 @@
       "pinyinNumeric": [
         "leng3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "冫",
       "radicalStrokes": 2,
@@ -14802,8 +14802,8 @@
       "pinyinNumeric": [
         "wang4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "心",
       "radicalStrokes": 4,
@@ -14984,8 +14984,8 @@
         "ti4",
         "tui2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "弓",
       "radicalStrokes": 3,
@@ -15052,8 +15052,8 @@
       "pinyinNumeric": [
         "tai4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -15279,8 +15279,8 @@
       "pinyinNumeric": [
         "chen2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -15364,8 +15364,8 @@
       "pinyinNumeric": [
         "kuai4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -15381,8 +15381,8 @@
       "pinyinNumeric": [
         "wan2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -15449,8 +15449,8 @@
       "pinyinNumeric": [
         "jiu1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "穴",
       "radicalStrokes": 5,
@@ -15500,8 +15500,8 @@
       "pinyinNumeric": [
         "liang2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "艮",
       "radicalStrokes": 6,
@@ -15517,8 +15517,8 @@
       "pinyinNumeric": [
         "zheng4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -15602,8 +15602,8 @@
       "pinyinNumeric": [
         "she4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "礻",
       "radicalStrokes": 4,
@@ -15672,8 +15672,8 @@
       "pinyinNumeric": [
         "su4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -15689,8 +15689,8 @@
       "pinyinNumeric": [
         "han3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "冖",
       "radicalStrokes": 2,
@@ -15723,8 +15723,8 @@
       "pinyinNumeric": [
         "ci2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -15774,8 +15774,8 @@
       "pinyinNumeric": [
         "ling2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "火",
       "radicalStrokes": 4,
@@ -15791,8 +15791,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "卩",
       "radicalStrokes": 2,
@@ -15808,8 +15808,8 @@
       "pinyinNumeric": [
         "ceng2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -15897,8 +15897,8 @@
       "pinyinNumeric": [
         "ju2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -15914,8 +15914,8 @@
       "pinyinNumeric": [
         "gai3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "己",
       "radicalStrokes": 3,
@@ -15931,8 +15931,8 @@
       "pinyinNumeric": [
         "zhang1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "弓",
       "radicalStrokes": 3,
@@ -15965,8 +15965,8 @@
       "pinyinNumeric": [
         "ji4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -16154,8 +16154,8 @@
       "pinyinNumeric": [
         "fang2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -16205,8 +16205,8 @@
       "pinyinNumeric": [
         "ren3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "心",
       "radicalStrokes": 4,
@@ -16258,8 +16258,8 @@
       "pinyinNumeric": [
         "ji1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "鸟",
       "radicalStrokes": 5,
@@ -16534,8 +16534,8 @@
       "pinyinNumeric": [
         "wan2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "王",
       "radicalStrokes": 4,
@@ -16585,8 +16585,8 @@
       "pinyinNumeric": [
         "qing1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "青",
       "radicalStrokes": 8,
@@ -16602,8 +16602,8 @@
       "pinyinNumeric": [
         "ze2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -16636,8 +16636,8 @@
       "pinyinNumeric": [
         "mei2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -16653,8 +16653,8 @@
       "pinyinNumeric": [
         "biao3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "一",
       "radicalStrokes": 1,
@@ -16670,8 +16670,8 @@
       "pinyinNumeric": [
         "gui1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "见",
       "radicalStrokes": 4,
@@ -16973,8 +16973,8 @@
       "pinyinNumeric": [
         "zhe3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "耂",
       "radicalStrokes": 4,
@@ -17007,8 +17007,8 @@
       "pinyinNumeric": [
         "ding3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "页",
       "radicalStrokes": 6,
@@ -17060,8 +17060,8 @@
       "pinyinNumeric": [
         "yong1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -17113,8 +17113,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "力",
       "radicalStrokes": 2,
@@ -17130,8 +17130,8 @@
       "pinyinNumeric": [
         "bao4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -17183,8 +17183,8 @@
         "la1",
         "la2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -17217,8 +17217,8 @@
       "pinyinNumeric": [
         "xing4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "干",
       "radicalStrokes": 3,
@@ -17454,8 +17454,8 @@
         "qi2",
         "ji1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "八",
       "radicalStrokes": 2,
@@ -17471,8 +17471,8 @@
       "pinyinNumeric": [
         "qu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "又",
       "radicalStrokes": 2,
@@ -17505,8 +17505,8 @@
       "pinyinNumeric": [
         "ku3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -17596,8 +17596,8 @@
         "ping2",
         "peng1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -17630,8 +17630,8 @@
       "pinyinNumeric": [
         "ying1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -17715,8 +17715,8 @@
       "pinyinNumeric": [
         "zhi2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "目",
       "radicalStrokes": 5,
@@ -17838,8 +17838,8 @@
       "pinyinNumeric": [
         "lin2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -17874,8 +17874,8 @@
       "pinyinNumeric": [
         "bei1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "木",
       "radicalStrokes": 4,
@@ -18029,8 +18029,8 @@
       "pinyinNumeric": [
         "gou4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -18133,8 +18133,8 @@
       "pinyinNumeric": [
         "huo4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "戈",
       "radicalStrokes": 4,
@@ -18150,8 +18150,8 @@
       "pinyinNumeric": [
         "hua4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "田",
       "radicalStrokes": 5,
@@ -18239,8 +18239,8 @@
         "yu3",
         "yu4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "雨",
       "radicalStrokes": 8,
@@ -18256,8 +18256,8 @@
       "pinyinNumeric": [
         "mai4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "十",
       "radicalStrokes": 2,
@@ -18307,8 +18307,8 @@
       "pinyinNumeric": [
         "kuang4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "石",
       "radicalStrokes": 5,
@@ -18358,8 +18358,8 @@
       "pinyinNumeric": [
         "nai"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "大",
       "radicalStrokes": 3,
@@ -18430,8 +18430,8 @@
       "pinyinNumeric": [
         "tai4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "心",
       "radicalStrokes": 4,
@@ -18500,8 +18500,8 @@
         "qi1",
         "qi4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "女",
       "radicalStrokes": 3,
@@ -18553,8 +18553,8 @@
         "zhuan3",
         "zhuan4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "车",
       "radicalStrokes": 4,
@@ -18689,8 +18689,8 @@
       "pinyinNumeric": [
         "ken3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "月",
       "radicalStrokes": 4,
@@ -18861,8 +18861,8 @@
       "pinyinNumeric": [
         "ju4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "八",
       "radicalStrokes": 2,
@@ -18878,8 +18878,8 @@
       "pinyinNumeric": [
         "wei4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -18946,8 +18946,8 @@
       "pinyinNumeric": [
         "ai1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -19050,8 +19050,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "日",
       "radicalStrokes": 4,
@@ -19294,8 +19294,8 @@
         "ni2",
         "ne"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -19330,8 +19330,8 @@
         "ka1",
         "ga1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "2",
       "radical": "口",
       "radicalStrokes": 3,
@@ -19506,8 +19506,8 @@
       "pinyinNumeric": [
         "zhang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -19591,8 +19591,8 @@
       "pinyinNumeric": [
         "tu2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "囗",
       "radicalStrokes": 3,
@@ -19625,8 +19625,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -19678,8 +19678,8 @@
       "pinyinNumeric": [
         "fen1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "气",
       "radicalStrokes": 4,
@@ -19729,8 +19729,8 @@
       "pinyinNumeric": [
         "wu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "牜",
       "radicalStrokes": 4,
@@ -19841,8 +19841,8 @@
         "wei3",
         "wei1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -19928,8 +19928,8 @@
         "gong1",
         "gong4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -19945,8 +19945,8 @@
       "pinyinNumeric": [
         "shi3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -19962,8 +19962,8 @@
       "pinyinNumeric": [
         "li4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -20032,8 +20032,8 @@
       "pinyinNumeric": [
         "zhi2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -20189,8 +20189,8 @@
       "pinyinNumeric": [
         "yi1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -20263,8 +20263,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -20314,8 +20314,8 @@
       "pinyinNumeric": [
         "wang3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -20382,8 +20382,8 @@
       "pinyinNumeric": [
         "suo3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "户",
       "radicalStrokes": 4,
@@ -20418,8 +20418,8 @@
       "pinyinNumeric": [
         "jin1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "金",
       "radicalStrokes": 8,
@@ -20437,8 +20437,8 @@
         "cha4",
         "sha1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "刂",
       "radicalStrokes": 2,
@@ -20454,8 +20454,8 @@
       "pinyinNumeric": [
         "ming4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -20505,8 +20505,8 @@
       "pinyinNumeric": [
         "ba4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "父",
       "radicalStrokes": 4,
@@ -20524,8 +20524,8 @@
         "cai3",
         "cai4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "采",
       "radicalStrokes": 8,
@@ -20558,8 +20558,8 @@
       "pinyinNumeric": [
         "shou4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "又",
       "radicalStrokes": 2,
@@ -20609,8 +20609,8 @@
       "pinyinNumeric": [
         "nian4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "心",
       "radicalStrokes": 4,
@@ -20711,8 +20711,8 @@
       "pinyinNumeric": [
         "zhong3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -20745,8 +20745,8 @@
       "pinyinNumeric": [
         "peng2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "月",
       "radicalStrokes": 4,
@@ -20796,8 +20796,8 @@
       "pinyinNumeric": [
         "fang2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -20832,8 +20832,8 @@
         "fu2",
         "fu4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "月",
       "radicalStrokes": 4,
@@ -20866,8 +20866,8 @@
       "pinyinNumeric": [
         "zhou1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "口",
       "radicalStrokes": 3,
@@ -20900,8 +20900,8 @@
       "pinyinNumeric": [
         "yu2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "鱼",
       "radicalStrokes": 8,
@@ -20968,8 +20968,8 @@
       "pinyinNumeric": [
         "gou3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "犭",
       "radicalStrokes": 3,
@@ -21002,8 +21002,8 @@
       "pinyinNumeric": [
         "bei4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "夂",
       "radicalStrokes": 3,
@@ -21070,8 +21070,8 @@
       "pinyinNumeric": [
         "bian4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "又",
       "radicalStrokes": 2,
@@ -21087,8 +21087,8 @@
       "pinyinNumeric": [
         "jing1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -21104,8 +21104,8 @@
       "pinyinNumeric": [
         "xiang3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -21121,8 +21121,8 @@
       "pinyinNumeric": [
         "pang2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "广",
       "radicalStrokes": 3,
@@ -21138,8 +21138,8 @@
       "pinyinNumeric": [
         "dian4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "广",
       "radicalStrokes": 3,
@@ -21155,8 +21155,8 @@
       "pinyinNumeric": [
         "ye4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "夕",
       "radicalStrokes": 3,
@@ -21189,8 +21189,8 @@
       "pinyinNumeric": [
         "fu3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "广",
       "radicalStrokes": 3,
@@ -21208,8 +21208,8 @@
         "di3",
         "de"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "广",
       "radicalStrokes": 3,
@@ -21403,8 +21403,8 @@
       "pinyinNumeric": [
         "fang4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -21437,8 +21437,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "月",
       "radicalStrokes": 4,
@@ -21526,8 +21526,8 @@
         "quan4",
         "xuan4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "刀",
       "radicalStrokes": 2,
@@ -21566,8 +21566,8 @@
         "shan4",
         "chan2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "十",
       "radicalStrokes": 2,
@@ -21721,8 +21721,8 @@
       "pinyinNumeric": [
         "fa3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -21844,8 +21844,8 @@
       "pinyinNumeric": [
         "you2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -22003,8 +22003,8 @@
       "pinyinNumeric": [
         "yong3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -22126,8 +22126,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -22194,8 +22194,8 @@
       "pinyinNumeric": [
         "xing4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -22296,8 +22296,8 @@
       "pinyinNumeric": [
         "bao3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -22330,8 +22330,8 @@
       "pinyinNumeric": [
         "ding4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -22347,8 +22347,8 @@
       "pinyinNumeric": [
         "chong3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -22364,8 +22364,8 @@
       "pinyinNumeric": [
         "yi2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -22436,8 +22436,8 @@
         "kong4",
         "kong3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "穴",
       "radicalStrokes": 5,
@@ -22489,8 +22489,8 @@
       "pinyinNumeric": [
         "shi2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -22576,8 +22576,8 @@
       "pinyinNumeric": [
         "fang2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "户",
       "radicalStrokes": 4,
@@ -22644,8 +22644,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "见",
       "radicalStrokes": 4,
@@ -22746,8 +22746,8 @@
       "pinyinNumeric": [
         "gai1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -22782,8 +22782,8 @@
       "pinyinNumeric": [
         "jian4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "廴",
       "radicalStrokes": 2,
@@ -22816,8 +22816,8 @@
       "pinyinNumeric": [
         "lu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "彐",
       "radicalStrokes": 3,
@@ -22975,8 +22975,8 @@
         "mi2",
         "mi3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "弓",
       "radicalStrokes": 3,
@@ -23009,8 +23009,8 @@
       "pinyinNumeric": [
         "cheng2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "手",
       "radicalStrokes": 4,
@@ -23060,8 +23060,8 @@
       "pinyinNumeric": [
         "mo4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -23145,8 +23145,8 @@
       "pinyinNumeric": [
         "xian4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -23162,8 +23162,8 @@
       "pinyinNumeric": [
         "mei4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "女",
       "radicalStrokes": 3,
@@ -23196,8 +23196,8 @@
       "pinyinNumeric": [
         "jie3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "女",
       "radicalStrokes": 3,
@@ -23213,8 +23213,8 @@
       "pinyinNumeric": [
         "xing4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "女",
       "radicalStrokes": 3,
@@ -23247,8 +23247,8 @@
       "pinyinNumeric": [
         "shi3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "女",
       "radicalStrokes": 3,
@@ -23338,8 +23338,8 @@
         "cen1",
         "san1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "厶",
       "radicalStrokes": 2,
@@ -23372,8 +23372,8 @@
       "pinyinNumeric": [
         "xian4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23406,8 +23406,8 @@
       "pinyinNumeric": [
         "zu3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23440,8 +23440,8 @@
       "pinyinNumeric": [
         "xi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23476,8 +23476,8 @@
         "zhi1",
         "zhi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23578,8 +23578,8 @@
       "pinyinNumeric": [
         "shao4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23612,8 +23612,8 @@
       "pinyinNumeric": [
         "jing1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -23752,8 +23752,8 @@
       "pinyinNumeric": [
         "zhen1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "王",
       "radicalStrokes": 4,
@@ -23839,8 +23839,8 @@
       "pinyinNumeric": [
         "xing2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "土",
       "radicalStrokes": 3,
@@ -23907,8 +23907,8 @@
       "pinyinNumeric": [
         "chi2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -23958,8 +23958,8 @@
       "pinyinNumeric": [
         "xiang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "工",
       "radicalStrokes": 3,
@@ -24064,8 +24064,8 @@
       "pinyinNumeric": [
         "zheng4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -24263,8 +24263,8 @@
         "tiao1",
         "tiao3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -24299,8 +24299,8 @@
       "pinyinNumeric": [
         "zhi3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -24403,8 +24403,8 @@
       "pinyinNumeric": [
         "an4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -24490,8 +24490,8 @@
         "shen4",
         "shen2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "甘",
       "radicalStrokes": 5,
@@ -24543,8 +24543,8 @@
         "ge2",
         "ji2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "革",
       "radicalStrokes": 9,
@@ -24613,8 +24613,8 @@
       "pinyinNumeric": [
         "dai4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "巾",
       "radicalStrokes": 3,
@@ -24681,8 +24681,8 @@
       "pinyinNumeric": [
         "cha2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -24872,8 +24872,8 @@
         "nan2",
         "na1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "十",
       "radicalStrokes": 2,
@@ -24889,8 +24889,8 @@
       "pinyinNumeric": [
         "yao4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -24906,8 +24906,8 @@
       "pinyinNumeric": [
         "biao1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -25010,8 +25010,8 @@
         "xiang1",
         "xiang4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "目",
       "radicalStrokes": 5,
@@ -25029,8 +25029,8 @@
         "cha2",
         "zha1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "木",
       "radicalStrokes": 4,
@@ -25264,8 +25264,8 @@
       "pinyinNumeric": [
         "wei1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "女",
       "radicalStrokes": 3,
@@ -25281,8 +25281,8 @@
       "pinyinNumeric": [
         "wai1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "止",
       "radicalStrokes": 4,
@@ -25300,8 +25300,8 @@
         "yan2",
         "yan4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "石",
       "radicalStrokes": 5,
@@ -25317,8 +25317,8 @@
       "pinyinNumeric": [
         "zhuan1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "石",
       "radicalStrokes": 5,
@@ -25438,8 +25438,8 @@
       "pinyinNumeric": [
         "kan3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "石",
       "radicalStrokes": 5,
@@ -25680,8 +25680,8 @@
       "pinyinNumeric": [
         "zhan4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "戈",
       "radicalStrokes": 4,
@@ -25731,8 +25731,8 @@
       "pinyinNumeric": [
         "lin2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "丨",
       "radicalStrokes": 1,
@@ -25765,8 +25765,8 @@
       "pinyinNumeric": [
         "shu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "立",
       "radicalStrokes": 5,
@@ -25784,8 +25784,8 @@
         "sheng3",
         "xing3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "目",
       "radicalStrokes": 5,
@@ -25888,8 +25888,8 @@
       "pinyinNumeric": [
         "pan4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "目",
       "radicalStrokes": 5,
@@ -25924,8 +25924,8 @@
         "wa1",
         "wa"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -25981,8 +25981,8 @@
       "pinyinNumeric": [
         "xian3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "日",
       "radicalStrokes": 4,
@@ -26034,8 +26034,8 @@
       "pinyinNumeric": [
         "xing1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "日",
       "radicalStrokes": 4,
@@ -26051,8 +26051,8 @@
       "pinyinNumeric": [
         "zuo2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "日",
       "radicalStrokes": 4,
@@ -26159,8 +26159,8 @@
       "pinyinNumeric": [
         "gui4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -26176,8 +26176,8 @@
       "pinyinNumeric": [
         "jie4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "田",
       "radicalStrokes": 5,
@@ -26195,8 +26195,8 @@
         "hong2",
         "jiang4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "虫",
       "radicalStrokes": 6,
@@ -26231,8 +26231,8 @@
       "pinyinNumeric": [
         "yi3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "虫",
       "radicalStrokes": 6,
@@ -26250,8 +26250,8 @@
         "si1",
         "sai1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "心",
       "radicalStrokes": 4,
@@ -26271,8 +26271,8 @@
         "ma1",
         "ma4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "虫",
       "radicalStrokes": 6,
@@ -26288,8 +26288,8 @@
       "pinyinNumeric": [
         "sui1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "虫",
       "radicalStrokes": 6,
@@ -26305,8 +26305,8 @@
       "pinyinNumeric": [
         "pin3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "口",
       "radicalStrokes": 3,
@@ -26417,8 +26417,8 @@
       "pinyinNumeric": [
         "xiang3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -26529,8 +26529,8 @@
         "nei3",
         "nbne2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -26686,8 +26686,8 @@
       "pinyinNumeric": [
         "you1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "幺",
       "radicalStrokes": 3,
@@ -26754,8 +26754,8 @@
       "pinyinNumeric": [
         "zhong1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "钅",
       "radicalStrokes": 5,
@@ -27015,8 +27015,8 @@
       "pinyinNumeric": [
         "zen3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "心",
       "radicalStrokes": 4,
@@ -27049,8 +27049,8 @@
       "pinyinNumeric": [
         "xuan3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -27066,8 +27066,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -27121,8 +27121,8 @@
         "zhong4",
         "chong2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -27155,8 +27155,8 @@
       "pinyinNumeric": [
         "ke1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -27174,8 +27174,8 @@
         "zhong4",
         "chong2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "里",
       "radicalStrokes": 7,
@@ -27191,8 +27191,8 @@
       "pinyinNumeric": [
         "fu4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "夂",
       "radicalStrokes": 3,
@@ -27225,8 +27225,8 @@
       "pinyinNumeric": [
         "duan4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "殳",
       "radicalStrokes": 4,
@@ -27280,8 +27280,8 @@
       "pinyinNumeric": [
         "dai4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -27314,8 +27314,8 @@
       "pinyinNumeric": [
         "xiu1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -27350,8 +27350,8 @@
       "pinyinNumeric": [
         "bao3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -27452,8 +27452,8 @@
       "pinyinNumeric": [
         "su2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -27488,8 +27488,8 @@
         "xin4",
         "shen1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -27611,8 +27611,8 @@
         "zhui1",
         "dui1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -27664,8 +27664,8 @@
         "dai4",
         "dai1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -27715,8 +27715,8 @@
       "pinyinNumeric": [
         "lv4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -27749,8 +27749,8 @@
       "pinyinNumeric": [
         "xu1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "页",
       "radicalStrokes": 6,
@@ -27766,8 +27766,8 @@
       "pinyinNumeric": [
         "xu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "又",
       "radicalStrokes": 2,
@@ -27821,8 +27821,8 @@
         "si4",
         "yi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "飠",
       "radicalStrokes": 8,
@@ -27906,8 +27906,8 @@
       "pinyinNumeric": [
         "sheng4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "月",
       "radicalStrokes": 4,
@@ -27997,8 +27997,8 @@
       "pinyinNumeric": [
         "mian3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "力",
       "radicalStrokes": 2,
@@ -28048,8 +28048,8 @@
       "pinyinNumeric": [
         "du2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "犭",
       "radicalStrokes": 3,
@@ -28116,8 +28116,8 @@
       "pinyinNumeric": [
         "hen3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "犭",
       "radicalStrokes": 3,
@@ -28305,8 +28305,8 @@
         "jiang1",
         "jiang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "寸",
       "radicalStrokes": 3,
@@ -28373,8 +28373,8 @@
       "pinyinNumeric": [
         "liang4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -28392,8 +28392,8 @@
         "du4",
         "duo2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "广",
       "radicalStrokes": 3,
@@ -28511,8 +28511,8 @@
       "pinyinNumeric": [
         "zi1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -28547,8 +28547,8 @@
         "qin1",
         "qing4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亠",
       "radicalStrokes": 2,
@@ -28564,8 +28564,8 @@
       "pinyinNumeric": [
         "yin1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "音",
       "radicalStrokes": 9,
@@ -28598,8 +28598,8 @@
       "pinyinNumeric": [
         "shi1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "方",
       "radicalStrokes": 4,
@@ -28723,8 +28723,8 @@
       "pinyinNumeric": [
         "yang3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "丷",
       "radicalStrokes": 2,
@@ -28740,8 +28740,8 @@
       "pinyinNumeric": [
         "mei3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "八",
       "radicalStrokes": 2,
@@ -28791,8 +28791,8 @@
       "pinyinNumeric": [
         "song4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -28808,8 +28808,8 @@
       "pinyinNumeric": [
         "lei4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "米",
       "radicalStrokes": 6,
@@ -28893,8 +28893,8 @@
       "pinyinNumeric": [
         "shou3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "首",
       "radicalStrokes": 9,
@@ -28946,8 +28946,8 @@
       "pinyinNumeric": [
         "zong3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "心",
       "radicalStrokes": 4,
@@ -29226,8 +29226,8 @@
       "pinyinNumeric": [
         "ce4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29245,8 +29245,8 @@
         "xi3",
         "xian3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29262,8 +29262,8 @@
       "pinyinNumeric": [
         "huo2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29279,8 +29279,8 @@
       "pinyinNumeric": [
         "pai"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29347,8 +29347,8 @@
       "pinyinNumeric": [
         "liu2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29366,8 +29366,8 @@
         "ji4",
         "ji3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -29621,8 +29621,8 @@
       "pinyinNumeric": [
         "ju3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "丶",
       "radicalStrokes": 1,
@@ -29640,8 +29640,8 @@
         "jue2",
         "jiao4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "见",
       "radicalStrokes": 4,
@@ -29691,8 +29691,8 @@
       "pinyinNumeric": [
         "shi4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -29759,8 +29759,8 @@
       "pinyinNumeric": [
         "chuan1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "穴",
       "radicalStrokes": 5,
@@ -29793,8 +29793,8 @@
       "pinyinNumeric": [
         "ke4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -29865,8 +29865,8 @@
         "yu3",
         "yu4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -29935,8 +29935,8 @@
       "pinyinNumeric": [
         "shen2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "礻",
       "radicalStrokes": 4,
@@ -29986,8 +29986,8 @@
       "pinyinNumeric": [
         "wu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -30092,8 +30092,8 @@
       "pinyinNumeric": [
         "tui4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -30162,8 +30162,8 @@
         "ping2",
         "bing3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -30196,8 +30196,8 @@
       "pinyinNumeric": [
         "fei4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -30264,8 +30264,8 @@
       "pinyinNumeric": [
         "hai2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "子",
       "radicalStrokes": 3,
@@ -30298,8 +30298,8 @@
       "pinyinNumeric": [
         "chu2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -30315,8 +30315,8 @@
       "pinyinNumeric": [
         "xian3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -30489,8 +30489,8 @@
       "pinyinNumeric": [
         "jia4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -30659,8 +30659,8 @@
       "pinyinNumeric": [
         "rong2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -30678,8 +30678,8 @@
         "jie2",
         "jie1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -30818,8 +30818,8 @@
       "pinyinNumeric": [
         "jue2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -30869,8 +30869,8 @@
       "pinyinNumeric": [
         "tong3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -30956,8 +30956,8 @@
       "pinyinNumeric": [
         "yan4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "色",
       "radicalStrokes": 6,
@@ -31024,8 +31024,8 @@
       "pinyinNumeric": [
         "ban1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "王",
       "radicalStrokes": 4,
@@ -31041,8 +31041,8 @@
       "pinyinNumeric": [
         "su4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "糸",
       "radicalStrokes": 6,
@@ -31559,8 +31559,8 @@
       "pinyinNumeric": [
         "cuo4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -31782,8 +31782,8 @@
       "pinyinNumeric": [
         "dan1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "耳",
       "radicalStrokes": 6,
@@ -31937,8 +31937,8 @@
       "pinyinNumeric": [
         "huo4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -31977,8 +31977,8 @@
         "e3",
         "wu1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "心",
       "radicalStrokes": 4,
@@ -32168,8 +32168,8 @@
       "pinyinNumeric": [
         "zhu1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -32253,8 +32253,8 @@
       "pinyinNumeric": [
         "ge2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -32289,8 +32289,8 @@
         "xiao4",
         "jiao4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "木",
       "radicalStrokes": 4,
@@ -32342,8 +32342,8 @@
       "pinyinNumeric": [
         "gen1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "木",
       "radicalStrokes": 4,
@@ -32376,8 +32376,8 @@
       "pinyinNumeric": [
         "ge1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -32393,8 +32393,8 @@
       "pinyinNumeric": [
         "su4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -32478,8 +32478,8 @@
       "pinyinNumeric": [
         "pei4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "酉",
       "radicalStrokes": 7,
@@ -32631,8 +32631,8 @@
       "pinyinNumeric": [
         "po4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "石",
       "radicalStrokes": 5,
@@ -32648,8 +32648,8 @@
       "pinyinNumeric": [
         "yuan2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "厂",
       "radicalStrokes": 2,
@@ -32699,8 +32699,8 @@
       "pinyinNumeric": [
         "lie4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "灬",
       "radicalStrokes": 4,
@@ -32784,8 +32784,8 @@
       "pinyinNumeric": [
         "jiao4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "车",
       "radicalStrokes": 4,
@@ -32801,8 +32801,8 @@
       "pinyinNumeric": [
         "dun4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "页",
       "radicalStrokes": 6,
@@ -32835,8 +32835,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "至",
       "radicalStrokes": 6,
@@ -32869,8 +32869,8 @@
       "pinyinNumeric": [
         "zhuo1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "木",
       "radicalStrokes": 4,
@@ -32922,8 +32922,8 @@
       "pinyinNumeric": [
         "jin3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "糸",
       "radicalStrokes": 6,
@@ -32939,8 +32939,8 @@
       "pinyinNumeric": [
         "dang3"
       ],
-      "level": "ext",
-      "levelOrder": 7,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "7-9",
       "radical": "儿",
       "radicalStrokes": 2,
@@ -33348,8 +33348,8 @@
         "o4",
         "e2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -33477,8 +33477,8 @@
         "a4",
         "a"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "口",
       "radicalStrokes": 3,
@@ -33600,8 +33600,8 @@
       "pinyinNumeric": [
         "yuan2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "囗",
       "radicalStrokes": 3,
@@ -33702,8 +33702,8 @@
       "pinyinNumeric": [
         "qian2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "钅",
       "radicalStrokes": 5,
@@ -33772,8 +33772,8 @@
       "pinyinNumeric": [
         "tie3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "钅",
       "radicalStrokes": 5,
@@ -33825,8 +33825,8 @@
       "pinyinNumeric": [
         "que1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "缶",
       "radicalStrokes": 6,
@@ -33876,8 +33876,8 @@
       "pinyinNumeric": [
         "te4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "牜",
       "radicalStrokes": 4,
@@ -33910,8 +33910,8 @@
       "pinyinNumeric": [
         "zao4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -33980,8 +33980,8 @@
       "pinyinNumeric": [
         "zu1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -33997,8 +33997,8 @@
       "pinyinNumeric": [
         "ji1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -34052,8 +34052,8 @@
         "chen4",
         "cheng4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -34071,8 +34071,8 @@
         "mi4",
         "bi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -34105,8 +34105,8 @@
       "pinyinNumeric": [
         "bi3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "毛",
       "radicalStrokes": 4,
@@ -34122,8 +34122,8 @@
       "pinyinNumeric": [
         "xiao4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -34190,8 +34190,8 @@
       "pinyinNumeric": [
         "zhi2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -34260,8 +34260,8 @@
         "dao3",
         "dao4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -34491,8 +34491,8 @@
       "pinyinNumeric": [
         "xi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "心",
       "radicalStrokes": 4,
@@ -34616,8 +34616,8 @@
       "pinyinNumeric": [
         "ban1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "舟",
       "radicalStrokes": 6,
@@ -34667,8 +34667,8 @@
       "pinyinNumeric": [
         "na2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "手",
       "radicalStrokes": 4,
@@ -34735,8 +34735,8 @@
       "pinyinNumeric": [
         "ai4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "爫",
       "radicalStrokes": 4,
@@ -34871,8 +34871,8 @@
       "pinyinNumeric": [
         "zhi1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -34977,8 +34977,8 @@
       "pinyinNumeric": [
         "nao3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "月",
       "radicalStrokes": 4,
@@ -35011,8 +35011,8 @@
       "pinyinNumeric": [
         "guang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -35113,8 +35113,8 @@
       "pinyinNumeric": [
         "liu2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "田",
       "radicalStrokes": 5,
@@ -35198,8 +35198,8 @@
       "pinyinNumeric": [
         "ling2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "3",
       "radical": "冫",
       "radicalStrokes": 2,
@@ -35370,8 +35370,8 @@
       "pinyinNumeric": [
         "zhun3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "冫",
       "radicalStrokes": 2,
@@ -35387,8 +35387,8 @@
       "pinyinNumeric": [
         "zuo4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "广",
       "radicalStrokes": 3,
@@ -35423,8 +35423,8 @@
       "pinyinNumeric": [
         "bing4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "疒",
       "radicalStrokes": 5,
@@ -35491,8 +35491,8 @@
       "pinyinNumeric": [
         "teng2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "疒",
       "radicalStrokes": 5,
@@ -35542,8 +35542,8 @@
       "pinyinNumeric": [
         "xiao4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -35559,8 +35559,8 @@
       "pinyinNumeric": [
         "li2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -35610,8 +35610,8 @@
       "pinyinNumeric": [
         "ci2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "瓦",
       "radicalStrokes": 4,
@@ -35627,8 +35627,8 @@
       "pinyinNumeric": [
         "zi1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -35663,8 +35663,8 @@
       "pinyinNumeric": [
         "zhan4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "立",
       "radicalStrokes": 5,
@@ -35714,8 +35714,8 @@
       "pinyinNumeric": [
         "bu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -35733,8 +35733,8 @@
         "pang2",
         "bang4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "方",
       "radicalStrokes": 4,
@@ -35750,8 +35750,8 @@
       "pinyinNumeric": [
         "lv3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "方",
       "radicalStrokes": 4,
@@ -35888,8 +35888,8 @@
       "pinyinNumeric": [
         "liao4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "斗",
       "radicalStrokes": 4,
@@ -35905,8 +35905,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "皿",
       "radicalStrokes": 5,
@@ -35973,8 +35973,8 @@
       "pinyinNumeric": [
         "fan2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "火",
       "radicalStrokes": 4,
@@ -36024,8 +36024,8 @@
       "pinyinNumeric": [
         "yan1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "火",
       "radicalStrokes": 4,
@@ -36145,8 +36145,8 @@
       "pinyinNumeric": [
         "jiu3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "酉",
       "radicalStrokes": 7,
@@ -36179,8 +36179,8 @@
       "pinyinNumeric": [
         "xiao1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -36232,8 +36232,8 @@
       "pinyinNumeric": [
         "hai3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -36334,8 +36334,8 @@
       "pinyinNumeric": [
         "liu2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -36767,8 +36767,8 @@
       "pinyinNumeric": [
         "rong2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -36801,8 +36801,8 @@
       "pinyinNumeric": [
         "an4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -36818,8 +36818,8 @@
       "pinyinNumeric": [
         "qing3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -36869,8 +36869,8 @@
       "pinyinNumeric": [
         "nuo4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -36888,8 +36888,8 @@
         "du2",
         "dou4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -36994,8 +36994,8 @@
         "bei4",
         "pi1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "衤",
       "radicalStrokes": 5,
@@ -37028,8 +37028,8 @@
       "pinyinNumeric": [
         "ke4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -37062,8 +37062,8 @@
       "pinyinNumeric": [
         "shui2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -37083,8 +37083,8 @@
         "diao4",
         "zhou1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -37151,8 +37151,8 @@
       "pinyinNumeric": [
         "tan2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -37221,8 +37221,8 @@
       "pinyinNumeric": [
         "zhan3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -37461,8 +37461,8 @@
         "tong1",
         "tong4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -37501,8 +37501,8 @@
         "nan4",
         "nuo2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "隹",
       "radicalStrokes": 8,
@@ -37518,8 +37518,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "页",
       "radicalStrokes": 6,
@@ -37586,8 +37586,8 @@
       "pinyinNumeric": [
         "yan4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "马",
       "radicalStrokes": 3,
@@ -37671,8 +37671,8 @@
       "pinyinNumeric": [
         "li3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "王",
       "radicalStrokes": 4,
@@ -37722,8 +37722,8 @@
       "pinyinNumeric": [
         "peng3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -37756,8 +37756,8 @@
       "pinyinNumeric": [
         "cuo4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -37790,8 +37790,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "土",
       "radicalStrokes": 3,
@@ -37860,8 +37860,8 @@
         "pai2",
         "pai3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -37894,8 +37894,8 @@
       "pinyinNumeric": [
         "diao4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -37962,8 +37962,8 @@
       "pinyinNumeric": [
         "tui1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -38051,8 +38051,8 @@
         "jiao1",
         "jiao4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -38068,8 +38068,8 @@
       "pinyinNumeric": [
         "tao1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -38153,8 +38153,8 @@
       "pinyinNumeric": [
         "jie1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -38187,8 +38187,8 @@
       "pinyinNumeric": [
         "kong4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -38223,8 +38223,8 @@
         "ju4",
         "ju1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -38280,8 +38280,8 @@
       "pinyinNumeric": [
         "zhi2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "耳",
       "radicalStrokes": 6,
@@ -38297,8 +38297,8 @@
       "pinyinNumeric": [
         "ji1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "土",
       "radicalStrokes": 3,
@@ -38348,8 +38348,8 @@
       "pinyinNumeric": [
         "liao2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "3",
       "radical": "耳",
       "radicalStrokes": 6,
@@ -38365,8 +38365,8 @@
       "pinyinNumeric": [
         "qu3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -38386,8 +38386,8 @@
         "zhe",
         "zhuo2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -38511,8 +38511,8 @@
         "jun1",
         "jun4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -38545,8 +38545,8 @@
       "pinyinNumeric": [
         "cai4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -38579,8 +38579,8 @@
       "pinyinNumeric": [
         "ju2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -38664,8 +38664,8 @@
       "pinyinNumeric": [
         "ying2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -38751,8 +38751,8 @@
       "pinyinNumeric": [
         "xie4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -38785,8 +38785,8 @@
       "pinyinNumeric": [
         "meng4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "木",
       "radicalStrokes": 4,
@@ -38972,8 +38972,8 @@
       "pinyinNumeric": [
         "jiu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -39025,8 +39025,8 @@
       "pinyinNumeric": [
         "piao4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "示",
       "radicalStrokes": 5,
@@ -39076,8 +39076,8 @@
       "pinyinNumeric": [
         "xiang1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "厂",
       "radicalStrokes": 2,
@@ -39127,8 +39127,8 @@
       "pinyinNumeric": [
         "shuo4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "石",
       "radicalStrokes": 5,
@@ -39263,8 +39263,8 @@
       "pinyinNumeric": [
         "xue3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "雨",
       "radicalStrokes": 8,
@@ -39473,8 +39473,8 @@
       "pinyinNumeric": [
         "zheng1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "目",
       "radicalStrokes": 5,
@@ -39509,8 +39509,8 @@
       "pinyinNumeric": [
         "yan3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "目",
       "radicalStrokes": 5,
@@ -39628,8 +39628,8 @@
       "pinyinNumeric": [
         "wan3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "日",
       "radicalStrokes": 4,
@@ -39662,8 +39662,8 @@
       "pinyinNumeric": [
         "fei1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "2",
       "radical": "口",
       "radicalStrokes": 3,
@@ -39840,8 +39840,8 @@
         "lei3",
         "lei4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "糸",
       "radicalStrokes": 6,
@@ -39874,8 +39874,8 @@
       "pinyinNumeric": [
         "chang4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -39963,8 +39963,8 @@
       "pinyinNumeric": [
         "pi2"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "3",
       "radical": "口",
       "radicalStrokes": 3,
@@ -40050,8 +40050,8 @@
         "zhan3",
         "chan2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "山",
       "radicalStrokes": 3,
@@ -40067,8 +40067,8 @@
       "pinyinNumeric": [
         "luo2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -40169,8 +40169,8 @@
       "pinyinNumeric": [
         "ying1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -40670,8 +40670,8 @@
       "pinyinNumeric": [
         "tou1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -40687,8 +40687,8 @@
       "pinyinNumeric": [
         "ni2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "心",
       "radicalStrokes": 4,
@@ -40721,8 +40721,8 @@
       "pinyinNumeric": [
         "ting2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "亻",
       "radicalStrokes": 2,
@@ -41084,8 +41084,8 @@
       "pinyinNumeric": [
         "ling3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "页",
       "radicalStrokes": 6,
@@ -41120,8 +41120,8 @@
       "pinyinNumeric": [
         "bo2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -41207,8 +41207,8 @@
       "pinyinNumeric": [
         "xiang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "豕",
       "radicalStrokes": 7,
@@ -41224,8 +41224,8 @@
       "pinyinNumeric": [
         "gou4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "夕",
       "radicalStrokes": 3,
@@ -41311,8 +41311,8 @@
         "mao1",
         "mao2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "犭",
       "radicalStrokes": 3,
@@ -41413,8 +41413,8 @@
       "pinyinNumeric": [
         "guan3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "饣",
       "radicalStrokes": 3,
@@ -41736,8 +41736,8 @@
       "pinyinNumeric": [
         "zu2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "方",
       "radicalStrokes": 4,
@@ -41789,8 +41789,8 @@
       "pinyinNumeric": [
         "lv4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "玄",
       "radicalStrokes": 5,
@@ -41844,8 +41844,8 @@
         "zhuo2",
         "zhao1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "目",
       "radicalStrokes": 5,
@@ -41914,8 +41914,8 @@
         "zhan1",
         "nian2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "米",
       "radicalStrokes": 6,
@@ -41965,8 +41965,8 @@
       "pinyinNumeric": [
         "duan4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "斤",
       "radicalStrokes": 4,
@@ -42050,8 +42050,8 @@
       "pinyinNumeric": [
         "qing1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "3",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -42156,8 +42156,8 @@
         "qu2",
         "ju4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -42436,8 +42436,8 @@
       "pinyinNumeric": [
         "shen1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -42470,8 +42470,8 @@
       "pinyinNumeric": [
         "han2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -42538,8 +42538,8 @@
       "pinyinNumeric": [
         "qing2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -42657,8 +42657,8 @@
       "pinyinNumeric": [
         "jing1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -42810,8 +42810,8 @@
       "pinyinNumeric": [
         "ji4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -42882,8 +42882,8 @@
       "pinyinNumeric": [
         "mi4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -42950,8 +42950,8 @@
       "pinyinNumeric": [
         "xie2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -43018,8 +43018,8 @@
       "pinyinNumeric": [
         "wei4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -43198,8 +43198,8 @@
       "pinyinNumeric": [
         "sui2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "阝",
       "radicalStrokes": 2,
@@ -43215,8 +43215,8 @@
       "pinyinNumeric": [
         "dan4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "虫",
       "radicalStrokes": 6,
@@ -43355,8 +43355,8 @@
         "jing3",
         "geng3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "页",
       "radicalStrokes": 6,
@@ -43406,8 +43406,8 @@
       "pinyinNumeric": [
         "xu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -43476,8 +43476,8 @@
       "pinyinNumeric": [
         "wei2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -43550,8 +43550,8 @@
         "zong1",
         "zeng4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -43586,8 +43586,8 @@
         "lv4",
         "lu4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "纟",
       "radicalStrokes": 3,
@@ -43758,8 +43758,8 @@
       "pinyinNumeric": [
         "kuan3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "欠",
       "radicalStrokes": 4,
@@ -43860,8 +43860,8 @@
       "pinyinNumeric": [
         "yue4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "走",
       "radicalStrokes": 7,
@@ -43913,8 +43913,8 @@
       "pinyinNumeric": [
         "chao1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "走",
       "radicalStrokes": 7,
@@ -43968,8 +43968,8 @@
         "di1",
         "di3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -44021,8 +44021,8 @@
       "pinyinNumeric": [
         "xi3"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -44341,8 +44341,8 @@
       "pinyinNumeric": [
         "si1"
       ],
-      "level": "ext",
-      "levelOrder": 7,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": null,
       "radical": "斤",
       "radicalStrokes": 4,
@@ -44394,8 +44394,8 @@
       "pinyinNumeric": [
         "lian2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "耳",
       "radicalStrokes": 6,
@@ -44623,8 +44623,8 @@
         "lao4",
         "la4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -44835,8 +44835,8 @@
         "yi3",
         "yi1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "木",
       "radicalStrokes": 4,
@@ -44888,8 +44888,8 @@
         "gun4",
         "hun4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -44907,8 +44907,8 @@
         "zhui1",
         "chui2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -44924,8 +44924,8 @@
       "pinyinNumeric": [
         "mian2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -44958,8 +44958,8 @@
       "pinyinNumeric": [
         "zong1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -45215,8 +45215,8 @@
       "pinyinNumeric": [
         "que4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "石",
       "radicalStrokes": 5,
@@ -45561,8 +45561,8 @@
       "pinyinNumeric": [
         "qing2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "日",
       "radicalStrokes": 4,
@@ -45612,8 +45612,8 @@
       "pinyinNumeric": [
         "zui4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "曰",
       "radicalStrokes": 4,
@@ -45629,8 +45629,8 @@
       "pinyinNumeric": [
         "xi1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "日",
       "radicalStrokes": 4,
@@ -45648,8 +45648,8 @@
         "liang2",
         "liang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "里",
       "radicalStrokes": 7,
@@ -45805,8 +45805,8 @@
       "pinyinNumeric": [
         "liang4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "日",
       "radicalStrokes": 4,
@@ -45824,8 +45824,8 @@
         "jing3",
         "ying3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "日",
       "radicalStrokes": 4,
@@ -45911,8 +45911,8 @@
         "pao3",
         "pao2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "足",
       "radicalStrokes": 7,
@@ -45947,8 +45947,8 @@
         "wei4",
         "yi2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -46055,8 +46055,8 @@
         "he4",
         "ye4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -46089,8 +46089,8 @@
       "pinyinNumeric": [
         "wei4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "口",
       "radicalStrokes": 3,
@@ -46140,8 +46140,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -46244,8 +46244,8 @@
       "pinyinNumeric": [
         "fu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "贝",
       "radicalStrokes": 4,
@@ -46329,8 +46329,8 @@
       "pinyinNumeric": [
         "hei1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "黑",
       "radicalStrokes": 12,
@@ -46535,8 +46535,8 @@
       "pinyinNumeric": [
         "sheng1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "生",
       "radicalStrokes": 5,
@@ -46707,8 +46707,8 @@
       "pinyinNumeric": [
         "cheng2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -46775,8 +46775,8 @@
       "pinyinNumeric": [
         "deng3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -46794,8 +46794,8 @@
         "zhu4",
         "zhu2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -46828,8 +46828,8 @@
       "pinyinNumeric": [
         "shai1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -46845,8 +46845,8 @@
       "pinyinNumeric": [
         "tong3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -47004,8 +47004,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "隹",
       "radicalStrokes": 8,
@@ -47227,8 +47227,8 @@
       "pinyinNumeric": [
         "shu1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "舌",
       "radicalStrokes": 6,
@@ -47365,8 +47365,8 @@
       "pinyinNumeric": [
         "qiang1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "月",
       "radicalStrokes": 4,
@@ -47501,8 +47501,8 @@
       "pinyinNumeric": [
         "ran2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "灬",
       "radicalStrokes": 4,
@@ -47518,8 +47518,8 @@
       "pinyinNumeric": [
         "kui4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "饣",
       "radicalStrokes": 3,
@@ -47552,8 +47552,8 @@
       "pinyinNumeric": [
         "zhuang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "衣",
       "radicalStrokes": 6,
@@ -47586,8 +47586,8 @@
       "pinyinNumeric": [
         "jiu4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "尢",
       "radicalStrokes": 3,
@@ -47758,8 +47758,8 @@
       "pinyinNumeric": [
         "shan4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -47915,8 +47915,8 @@
         "zeng1",
         "ceng2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "曰",
       "radicalStrokes": 4,
@@ -48087,8 +48087,8 @@
       "pinyinNumeric": [
         "wen1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -48244,8 +48244,8 @@
       "pinyinNumeric": [
         "you2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -48501,8 +48501,8 @@
       "pinyinNumeric": [
         "fu4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -48518,8 +48518,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -48586,8 +48586,8 @@
       "pinyinNumeric": [
         "chuang1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "穴",
       "radicalStrokes": 5,
@@ -48654,8 +48654,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "衤",
       "radicalStrokes": 5,
@@ -48671,8 +48671,8 @@
       "pinyinNumeric": [
         "ku4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "衤",
       "radicalStrokes": 5,
@@ -48741,8 +48741,8 @@
       "pinyinNumeric": [
         "xie4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "讠",
       "radicalStrokes": 2,
@@ -48828,8 +48828,8 @@
         "shu3",
         "zhu3"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -48866,8 +48866,8 @@
         "qiang3",
         "jiang4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "弓",
       "radicalStrokes": 3,
@@ -48885,8 +48885,8 @@
         "zhou1",
         "yu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "米",
       "radicalStrokes": 6,
@@ -48970,8 +48970,8 @@
       "pinyinNumeric": [
         "mei2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "女",
       "radicalStrokes": 3,
@@ -49314,8 +49314,8 @@
       "pinyinNumeric": [
         "gui1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "王",
       "radicalStrokes": 4,
@@ -49607,8 +49607,8 @@
       "pinyinNumeric": [
         "pin4"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "耳",
       "radicalStrokes": 6,
@@ -50040,8 +50040,8 @@
       "pinyinNumeric": [
         "lou2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "木",
       "radicalStrokes": 4,
@@ -50125,8 +50125,8 @@
       "pinyinNumeric": [
         "gan3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "心",
       "radicalStrokes": 4,
@@ -50263,8 +50263,8 @@
       "pinyinNumeric": [
         "gan1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "尢",
       "radicalStrokes": 3,
@@ -50297,8 +50297,8 @@
       "pinyinNumeric": [
         "ling2"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "雨",
       "radicalStrokes": 8,
@@ -50365,8 +50365,8 @@
       "pinyinNumeric": [
         "ji2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "车",
       "radicalStrokes": 4,
@@ -50418,8 +50418,8 @@
         "pin2",
         "bin1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "4",
       "radical": "页",
       "radicalStrokes": 6,
@@ -50469,8 +50469,8 @@
       "pinyinNumeric": [
         "jing1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "目",
       "radicalStrokes": 5,
@@ -50554,8 +50554,8 @@
       "pinyinNumeric": [
         "shui4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "目",
       "radicalStrokes": 5,
@@ -50690,8 +50690,8 @@
       "pinyinNumeric": [
         "xie1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "欠",
       "radicalStrokes": 4,
@@ -50741,8 +50741,8 @@
       "pinyinNumeric": [
         "zhao4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "灬",
       "radicalStrokes": 4,
@@ -50811,8 +50811,8 @@
         "tiao4",
         "tao2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "足",
       "radicalStrokes": 7,
@@ -50845,8 +50845,8 @@
       "pinyinNumeric": [
         "gui4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "足",
       "radicalStrokes": 7,
@@ -50862,8 +50862,8 @@
       "pinyinNumeric": [
         "lu4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "足",
       "radicalStrokes": 7,
@@ -51085,8 +51085,8 @@
       "pinyinNumeric": [
         "zhi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "罒",
       "radicalStrokes": 5,
@@ -51170,8 +51170,8 @@
       "pinyinNumeric": [
         "cuo4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "钅",
       "radicalStrokes": 5,
@@ -51493,8 +51493,8 @@
       "pinyinNumeric": [
         "kuai4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "3",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -51663,8 +51663,8 @@
       "pinyinNumeric": [
         "wei1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -51901,8 +51901,8 @@
       "pinyinNumeric": [
         "ying3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "页",
       "radicalStrokes": 6,
@@ -51939,8 +51939,8 @@
         "jie4",
         "xie4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "角",
       "radicalStrokes": 7,
@@ -52198,8 +52198,8 @@
       "pinyinNumeric": [
         "yi4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "2",
       "radical": "心",
       "radicalStrokes": 4,
@@ -52253,8 +52253,8 @@
         "shu3",
         "shuo4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -52355,8 +52355,8 @@
       "pinyinNumeric": [
         "man3"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -52406,8 +52406,8 @@
       "pinyinNumeric": [
         "yuan2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -52720,8 +52720,8 @@
       "pinyinNumeric": [
         "mo4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -52873,8 +52873,8 @@
       "pinyinNumeric": [
         "qun2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "羊",
       "radicalStrokes": 6,
@@ -52943,8 +52943,8 @@
       "pinyinNumeric": [
         "xi2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "女",
       "radicalStrokes": 3,
@@ -53187,8 +53187,8 @@
         "ao1",
         "ao2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "灬",
       "radicalStrokes": 4,
@@ -53204,8 +53204,8 @@
       "pinyinNumeric": [
         "qiang2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "土",
       "radicalStrokes": 3,
@@ -53618,8 +53618,8 @@
         "mo2",
         "mu2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -53673,8 +53673,8 @@
         "bang3",
         "bang4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "木",
       "radicalStrokes": 4,
@@ -53724,8 +53724,8 @@
       "pinyinNumeric": [
         "ge1"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "欠",
       "radicalStrokes": 4,
@@ -53809,8 +53809,8 @@
       "pinyinNumeric": [
         "suan1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "酉",
       "radicalStrokes": 7,
@@ -53860,8 +53860,8 @@
       "pinyinNumeric": [
         "tan4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "石",
       "radicalStrokes": 5,
@@ -53911,8 +53911,8 @@
       "pinyinNumeric": [
         "xu1"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "雨",
       "radicalStrokes": 8,
@@ -54000,8 +54000,8 @@
       "pinyinNumeric": [
         "ke1"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "页",
       "radicalStrokes": 6,
@@ -54172,8 +54172,8 @@
         "ma2",
         "ma"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -54274,8 +54274,8 @@
       "pinyinNumeric": [
         "wu3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "夕",
       "radicalStrokes": 3,
@@ -54361,8 +54361,8 @@
       "pinyinNumeric": [
         "suan4"
       ],
-      "level": "3",
-      "levelOrder": 3,
+      "level": "1",
+      "levelOrder": 1,
       "hskBand": "3",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -54395,8 +54395,8 @@
       "pinyinNumeric": [
         "guan3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -54514,8 +54514,8 @@
       "pinyinNumeric": [
         "mei4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "鬼",
       "radicalStrokes": 9,
@@ -54917,8 +54917,8 @@
       "pinyinNumeric": [
         "jing1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "米",
       "radicalStrokes": 6,
@@ -55070,8 +55070,8 @@
       "pinyinNumeric": [
         "shu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -55091,8 +55091,8 @@
         "piao3",
         "piao4"
       ],
-      "level": "1",
-      "levelOrder": 1,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "1",
       "radical": "氵",
       "radicalStrokes": 3,
@@ -55193,8 +55193,8 @@
       "pinyinNumeric": [
         "man4"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -55278,8 +55278,8 @@
       "pinyinNumeric": [
         "cha2"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "宀",
       "radicalStrokes": 3,
@@ -55802,8 +55802,8 @@
       "pinyinNumeric": [
         "zeng1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "土",
       "radicalStrokes": 3,
@@ -56110,8 +56110,8 @@
       "pinyinNumeric": [
         "cu4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "酉",
       "radicalStrokes": 7,
@@ -56390,8 +56390,8 @@
         "chao2",
         "zhao1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -56441,8 +56441,8 @@
       "pinyinNumeric": [
         "ti1"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "足",
       "radicalStrokes": 7,
@@ -56477,8 +56477,8 @@
       "pinyinNumeric": [
         "cai3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "足",
       "radicalStrokes": 7,
@@ -56632,8 +56632,8 @@
         "hei1",
         "mo4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -56753,8 +56753,8 @@
       "pinyinNumeric": [
         "kao4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "非",
       "radicalStrokes": 8,
@@ -56789,8 +56789,8 @@
       "pinyinNumeric": [
         "dao4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -56840,8 +56840,8 @@
       "pinyinNumeric": [
         "jia4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "禾",
       "radicalStrokes": 5,
@@ -56976,8 +56976,8 @@
       "pinyinNumeric": [
         "de2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "5",
+      "levelOrder": 5,
       "hskBand": "6",
       "radical": "彳",
       "radicalStrokes": 3,
@@ -57203,8 +57203,8 @@
       "pinyinNumeric": [
         "yan2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "页",
       "radicalStrokes": 6,
@@ -57360,8 +57360,8 @@
       "pinyinNumeric": [
         "sha1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "鱼",
       "radicalStrokes": 8,
@@ -57464,8 +57464,8 @@
       "pinyinNumeric": [
         "dong3"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -57670,8 +57670,8 @@
       "pinyinNumeric": [
         "lv3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "尸",
       "radicalStrokes": 3,
@@ -57687,8 +57687,8 @@
       "pinyinNumeric": [
         "yu4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "豕",
       "radicalStrokes": 7,
@@ -57774,8 +57774,8 @@
       "pinyinNumeric": [
         "shan4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "扌",
       "radicalStrokes": 3,
@@ -58001,8 +58001,8 @@
       "pinyinNumeric": [
         "cheng2"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "木",
       "radicalStrokes": 4,
@@ -58035,8 +58035,8 @@
       "pinyinNumeric": [
         "zheng3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "4",
       "radical": "攵",
       "radicalStrokes": 4,
@@ -58171,8 +58171,8 @@
       "pinyinNumeric": [
         "can1"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "飠",
       "radicalStrokes": 8,
@@ -58292,8 +58292,8 @@
       "pinyinNumeric": [
         "qi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "2",
+      "levelOrder": 2,
       "hskBand": "5",
       "radical": "口",
       "radicalStrokes": 3,
@@ -58309,8 +58309,8 @@
       "pinyinNumeric": [
         "zao4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "口",
       "radicalStrokes": 3,
@@ -58445,8 +58445,8 @@
       "pinyinNumeric": [
         "lan2"
       ],
-      "level": "2",
-      "levelOrder": 2,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "2",
       "radical": "竹",
       "radicalStrokes": 6,
@@ -58855,8 +58855,8 @@
       "pinyinNumeric": [
         "han4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "5",
       "radical": "忄",
       "radicalStrokes": 3,
@@ -58923,8 +58923,8 @@
       "pinyinNumeric": [
         "bi4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "辶",
       "radicalStrokes": 3,
@@ -59048,8 +59048,8 @@
         "cang2",
         "zang4"
       ],
-      "level": "5",
-      "levelOrder": 5,
+      "level": "4",
+      "levelOrder": 4,
       "hskBand": "5",
       "radical": "艹",
       "radicalStrokes": 3,
@@ -59218,8 +59218,8 @@
       "pinyinNumeric": [
         "qiao2"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "目",
       "radicalStrokes": 5,
@@ -59235,8 +59235,8 @@
       "pinyinNumeric": [
         "shun4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "目",
       "radicalStrokes": 5,
@@ -59800,8 +59800,8 @@
       "pinyinNumeric": [
         "zhou4"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "马",
       "radicalStrokes": 3,
@@ -60091,8 +60091,8 @@
       "pinyinNumeric": [
         "jing3"
       ],
-      "level": "4",
-      "levelOrder": 4,
+      "level": "3",
+      "levelOrder": 3,
       "hskBand": "4",
       "radical": "言",
       "radicalStrokes": 7,
@@ -60178,8 +60178,8 @@
       "pinyinNumeric": [
         "dun1"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "足",
       "radicalStrokes": 7,
@@ -60460,8 +60460,8 @@
       "pinyinNumeric": [
         "rang3"
       ],
-      "level": "6",
-      "levelOrder": 6,
+      "level": "ext",
+      "levelOrder": 7,
       "hskBand": "6",
       "radical": "土",
       "radicalStrokes": 3,

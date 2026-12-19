@@ -14,8 +14,8 @@ test.describe('分级浏览', () => {
     await page.goto('/#/level/1')
     await expect(page.locator('.page-title')).toContainText('1 级')
     await expect(page.locator('.level-progress__num')).toContainText('0')
-    await expect(page.locator('.level-progress__num')).toContainText('246')
-    await expect(page.locator('.result-count')).toContainText('本级共 246 字')
+    await expect(page.locator('.level-progress__num')).toContainText('300')
+    await expect(page.locator('.result-count')).toContainText('本级共 300 字')
     await expect(page.locator('.level-progress')).toContainText('还没有查看过这一级的字')
 
     const hao = tile(page, '好')
@@ -35,38 +35,38 @@ test.describe('分级浏览', () => {
     // 回到 1 级：进度 +1，好字显示对勾
     await page.goto('/#/level/1')
     await expect(page.locator('.level-progress__num')).toContainText('1')
-    await expect(page.locator('.result-count')).toContainText('本级共 246 字')
+    await expect(page.locator('.result-count')).toContainText('本级共 300 字')
     await expect(tile(page, '好')).toHaveClass(/is-viewed/)
     await expect(tile(page, '好').locator('.char-tile__check')).toBeVisible()
     await expect(tile(page, '明')).not.toHaveClass(/is-viewed/)
-    await expect(page.locator('.level-progress')).toContainText('还有 245 个字没看过')
+    await expect(page.locator('.level-progress')).toContainText('还有 299 个字没看过')
     const now = await page.locator('.level-progress .progress').getAttribute('aria-valuenow')
     expect(Number(now)).toBe(1)
   })
 
   test('只看未查看：隐藏已查看的字，全部看过时给出空状态', async ({ page, request }) => {
     const chars = await levelChars(request, '1')
-    expect(chars.length).toBe(246)
+    expect(chars.length).toBe(300)
 
     await page.goto('/')
     await page.evaluate((list) => window.localStorage.setItem('hz-viewed', JSON.stringify(list)), ['好'])
     await page.goto('/#/level/1')
     await page.reload()
-    await expect(page.locator('.result-count')).toContainText('本级共 246 字')
+    await expect(page.locator('.result-count')).toContainText('本级共 300 字')
 
     const toggle = page.getByRole('switch', { name: '只看未查看' })
     await expect(toggle).not.toBeChecked()
     await expect(tile(page, '好')).toBeVisible()
     await toggle.check()
-    await expect(page.locator('.result-count')).toContainText('未查看 245 字')
+    await expect(page.locator('.result-count')).toContainText('未查看 299 字')
     await expect(tile(page, '好')).toHaveCount(0)
     await expect(tile(page, '明')).toBeVisible()
-    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(245)
+    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(299)
 
     // 模拟这一级全部看过
     await page.evaluate((list) => window.localStorage.setItem('hz-viewed', JSON.stringify(list)), chars)
     await page.reload()
-    await expect(page.locator('.level-progress__num')).toContainText('246')
+    await expect(page.locator('.level-progress__num')).toContainText('300')
     await expect(page.locator('.level-progress')).toContainText('这一级的字都看过了，真棒！')
     const toggle2 = page.getByRole('switch', { name: '只看未查看' })
     await toggle2.check()
@@ -76,7 +76,7 @@ test.describe('分级浏览', () => {
     // 点“显示全部”恢复完整列表
     await page.getByRole('button', { name: '显示全部' }).click()
     await expect(toggle2).not.toBeChecked()
-    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(246)
+    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(300)
   })
 
   test('右键快速收藏与取消收藏：不跳转页面，写入本地存储并显示标记', async ({ page }) => {
@@ -108,23 +108,23 @@ test.describe('分级浏览', () => {
 
   test('切换级别与无效级别提示', async ({ page }) => {
     await page.goto('/#/level/1')
-    await expect(page.locator('.char-tile')).toHaveCount(246)
+    await expect(page.locator('.char-tile')).toHaveCount(300)
 
     await page.getByRole('link', { name: '2 级', exact: true }).click()
     await expect(page).toHaveURL(/#\/level\/2$/)
     await expect(page.locator('.page-title')).toContainText('2 级')
-    await expect(page.locator('.result-count')).toContainText('本级共 125 字')
+    await expect(page.locator('.result-count')).toContainText('本级共 300 字')
     await expect(page.getByRole('link', { name: '2 级', exact: true })).toHaveAttribute('aria-current', 'page')
 
     await page.goto('/#/level/ext')
     await expect(page.locator('.page-title')).toContainText('扩展')
-    await expect(page.locator('.result-count')).toContainText('1562 字')
+    await expect(page.locator('.result-count')).toContainText('1700 字')
 
     await page.goto('/#/level/9')
     await expect(page.locator('.empty-card__title')).toContainText('没有这个级别')
     await page.getByRole('link', { name: '去 1 级' }).click()
     await expect(page).toHaveURL(/#\/level\/1$/)
-    await expect(page.locator('.result-count')).toContainText('本级共 246 字')
+    await expect(page.locator('.result-count')).toContainText('本级共 300 字')
   })
 })
 
@@ -151,7 +151,7 @@ test.describe('部首浏览', () => {
     await expect(group3.locator('.tile-section__count')).toContainText('1 字')
     const xing = group3.locator('.char-tile[aria-label^="行，"]')
     await expect(xing).toBeVisible()
-    await expect(xing).toHaveClass(/lv-3/)
+    await expect(xing).toHaveClass(/lv-1/)
     await expect(xing).toHaveAttribute('href', /\/char\/(%E8%A1%8C|行)\?from=radical$/)
     const group8 = page.locator('.tile-section', { has: page.locator('.tile-section__title', { hasText: '余 8 画' }) })
     await expect(group8.locator('.tile-section__count')).toContainText('3 字')

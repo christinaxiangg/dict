@@ -90,7 +90,7 @@ test.describe('手机端（360×740）布局与触控', () => {
 
     await page.goto('/#/level/1')
     await expect(page.locator('.tile-grid .char-tile').first()).toBeVisible()
-    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(246)
+    await expect(page.locator('.tile-grid .char-tile')).toHaveCount(300)
     await expectNoOverflow(page, '手机 1 级')
     await expectTargets(page.locator('.tile-grid .char-tile').first(), '字块')
     await expectTargets(page.locator('.filter-row .switch'), '只看未查看开关')

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:13:10+00:00",
+  "generatedAt": "2026-12-19T15:56:13+00:00",
   "scope": {
     "chars": null,
     "levels": null,
@@ -22,13 +22,13 @@
     "issues": {
       "block_build": 0,
       "block_publish": 0,
-      "warning": 574
+      "warning": 708
     },
     "byRule": {
       "warning:circular_two_hop": 247,
       "warning:duplicate_content": 89,
       "warning:strokes_mismatch": 4,
-      "warning:superlevel": 234
+      "warning:superlevel": 368
     },
     "blockingBuild": false,
     "passed": true
@@ -2418,196 +2418,371 @@
       "char": "七",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qī 的词语和例句超出本级用字 3 个：彩每海",
+      "message": "读音 qī 的词语和例句超出本级用字 3 个：彩早床",
       "path": "readings[0]"
     },
     {
-      "char": "丈",
+      "char": "万",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhàng 的词语和例句超出本级用字 3 个：落北京",
+      "message": "读音 wàn 的词语和例句超出本级用字 3 个：码告诉",
       "path": "readings[0]"
+    },
+    {
+      "char": "三",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sān 的词语和例句超出本级用字 3 个：角桌苹",
+      "path": "readings[0]"
+    },
+    {
+      "char": "上",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shàng 的词语和例句超出本级用字 3 个：课早桌",
+      "path": "readings[0]"
+    },
+    {
+      "char": "下",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xià 的词语和例句超出本级用字 5 个：雨午课操玩",
+      "path": "readings[0]"
+    },
+    {
+      "char": "与",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǔ 的词语和例句超出本级用字 4 个：否俱功努",
+      "path": "readings[0]"
+    },
+    {
+      "char": "与",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yù 的词语和例句超出本级用字 3 个：迎项赛",
+      "path": "readings[1]"
     },
     {
       "char": "且",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qiě 的词语和例句超出本级用字 3 个：并况姑",
+      "message": "读音 qiě 的词语和例句超出本级用字 4 个：姑聪努远",
+      "path": "readings[0]"
+    },
+    {
+      "char": "世",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shì 的词语和例句超出本级用字 4 个：故语言奶",
       "path": "readings[0]"
     },
     {
       "char": "东",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dōng 的词语和例句超出本级用字 3 个：北南城",
+      "message": "读音 dōng 的词语和例句超出本级用字 7 个：房北南校城超宜",
       "path": "readings[0]"
     },
     {
       "char": "丢",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 diū 的词语和例句超出本级用字 4 个：失弃钥匙",
+      "message": "读音 diū 的词语和例句超出本级用字 3 个：弃钥匙",
+      "path": "readings[0]"
+    },
+    {
+      "char": "两",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 liǎng 的词语和例句超出本级用字 3 个：岁旁苹",
+      "path": "readings[0]"
+    },
+    {
+      "char": "严",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yán 的词语和例句超出本级用字 4 个：厉寒冬乎",
+      "path": "readings[0]"
+    },
+    {
+      "char": "个",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 gè 的词语和例句超出本级用字 3 个：各谁杯",
       "path": "readings[0]"
     },
     {
       "char": "中",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhōng 的词语和例句超出本级用字 5 个：心教室食堂",
+      "message": "读音 zhōng 的词语和例句超出本级用字 7 个：午坐室食堂吃饭",
       "path": "readings[0]"
     },
     {
-      "char": "为",
+      "char": "中",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wéi 的词语和例句超出本级用字 4 个：成行办法",
-      "path": "readings[0]"
-    },
-    {
-      "char": "为",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 wèi 的词语和例句超出本级用字 3 个：园健康",
+      "message": "读音 zhòng 的词语和例句超出本级用字 5 个：奖猜哥爸兴",
       "path": "readings[1]"
+    },
+    {
+      "char": "为",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wèi 的词语和例句超出本级用字 5 个：雨园健康跑",
+      "path": "readings[1]"
+    },
+    {
+      "char": "么",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 me 的词语和例句超出本级用字 3 个：怎冷字",
+      "path": "readings[0]"
+    },
+    {
+      "char": "义",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yì 的词语和例句超出本级用字 5 个：含顾父母旅",
+      "path": "readings[0]"
     },
     {
       "char": "乐",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yuè 的词语和例句超出本级用字 8 个：音器队曲全弹钢琴",
+      "message": "读音 yuè 的词语和例句超出本级用字 4 个：曲弹钢琴",
       "path": "readings[1]"
+    },
+    {
+      "char": "九",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiǔ 的词语和例句超出本级用字 4 个：牛毛睡觉",
+      "path": "readings[0]"
     },
     {
       "char": "习",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xí 的词语和例句超出本级用字 4 个：惯复练每",
+      "message": "读音 xí 的词语和例句超出本级用字 6 个：惯复练汉语课",
       "path": "readings[0]"
     },
     {
-      "char": "书",
+      "char": "了",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shū 的词语和例句超出本级用字 6 个：图店每放意思",
+      "message": "读音 le 的词语和例句超出本级用字 6 个：吃买早饭昨校",
       "path": "readings[0]"
     },
     {
-      "char": "事",
+      "char": "于",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shì 的词语和例句超出本级用字 3 个：情故讲",
+      "message": "读音 yú 的词语和例句超出本级用字 3 个：医温昨",
       "path": "readings[0]"
     },
     {
       "char": "五",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wǔ 的词语和例句超出本级用字 7 个：官颜色湖海端从",
+      "message": "读音 wǔ 的词语和例句超出本级用字 6 个：官颜湖端朋友",
       "path": "readings[0]"
     },
     {
       "char": "些",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiē 的词语和例句超出本级用字 3 个：自南方",
+      "message": "读音 xiē 的词语和例句超出本级用字 3 个：买苹南",
       "path": "readings[0]"
     },
     {
-      "char": "亮",
+      "char": "京",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 liàng 的词语和例句超出本级用字 4 个：光长教室",
+      "message": "读音 jīng 的词语和例句超出本级用字 4 个：剧网购票",
+      "path": "readings[0]"
+    },
+    {
+      "char": "亲",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qīn 的词语和例句超出本级用字 4 个：戚母父假",
       "path": "readings[0]"
     },
     {
       "char": "什",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shí 的词语和例句超出本级用字 6 个：物锦放墙角糖",
+      "message": "读音 shí 的词语和例句超出本级用字 4 个：锦墙角糖",
       "path": "readings[0]"
     },
     {
-      "char": "今",
+      "char": "什",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jīn 的词语和例句超出本级用字 4 个：如夏特别",
-      "path": "readings[0]"
-    },
-    {
-      "char": "休",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 xiū 的词语和例句超出本级用字 3 个：假闲养",
-      "path": "readings[0]"
-    },
-    {
-      "char": "会",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 huì 的词语和例句超出本级用字 5 个：议讨论游泳",
-      "path": "readings[0]"
-    },
-    {
-      "char": "会",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 kuài 的词语和例句超出本级用字 3 个：计算账",
+      "message": "读音 shén 的词语和例句超出本级用字 5 个：汉语晚饭吃",
       "path": "readings[1]"
+    },
+    {
+      "char": "从",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cóng 的词语和例句超出本级用字 5 个：服喜欢唱歌",
+      "path": "readings[0]"
+    },
+    {
+      "char": "他",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tā 的词语和例句超出本级用字 3 个：哥篮球",
+      "path": "readings[0]"
+    },
+    {
+      "char": "代",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dài 的词语和例句超出本级用字 3 个：替古轻",
+      "path": "readings[0]"
+    },
+    {
+      "char": "令",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 líng 的词语和例句超出本级用字 3 个：狐滑稽",
+      "path": "readings[0]"
+    },
+    {
+      "char": "以",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǐ 的词语和例句超出本级用字 6 个：喜欢吃鱼坐吗",
+      "path": "readings[0]"
+    },
+    {
+      "char": "件",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiàn 的词语和例句超出本级用字 3 个：邮衣服",
+      "path": "readings[0]"
+    },
+    {
+      "char": "会",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huì 的词语和例句超出本级用字 4 个：讨论游泳",
+      "path": "readings[0]"
+    },
+    {
+      "char": "会",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kuài 的词语和例句超出本级用字 3 个：计师账",
+      "path": "readings[1]"
+    },
+    {
+      "char": "传",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chuán 的词语和例句超出本级用字 3 个：播网络",
+      "path": "readings[0]"
+    },
+    {
+      "char": "但",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dàn 的词语和例句超出本级用字 5 个：愿饭衣服贵",
+      "path": "readings[0]"
+    },
+    {
+      "char": "位",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wèi 的词语和例句超出本级用字 3 个：司坐吗",
+      "path": "readings[0]"
+    },
+    {
+      "char": "低",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dī 的词语和例句超出本级用字 3 个：降室冬",
+      "path": "readings[0]"
     },
     {
       "char": "住",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhù 的词语和例句超出本级用字 5 个：处记站附近",
+      "message": "读音 zhù 的词语和例句超出本级用字 6 个：房站校附请字",
       "path": "readings[0]"
     },
     {
-      "char": "作",
+      "char": "何",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zuō 的词语和例句超出本级用字 5 个：坊弄干活别",
-      "path": "readings[1]"
+      "message": "读音 hé 的词语和例句超出本级用字 3 个：止排注",
+      "path": "readings[0]"
     },
     {
       "char": "便",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 biàn 的词语和例句超出本级用字 5 个：方利随交通",
+      "message": "读音 biàn 的词语和例句超出本级用字 5 个：利随请坐通",
+      "path": "readings[0]"
+    },
+    {
+      "char": "便",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 pián 的词语和例句超出本级用字 5 个：宜货衣服苹",
+      "path": "readings[1]"
+    },
+    {
+      "char": "信",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xìn 的词语和例句超出本级用字 3 个：息汉语",
+      "path": "readings[0]"
+    },
+    {
+      "char": "做",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zuò 的词语和例句超出本级用字 3 个：饭客妈",
       "path": "readings[0]"
     },
     {
       "char": "儿",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ér 的词语和例句超出本级用字 5 个：童节表演目",
+      "message": "读音 ér 的词语和例句超出本级用字 4 个：女童歌演",
       "path": "readings[0]"
     },
     {
       "char": "元",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yuán 的词语和例句超出本级用字 5 个：旦全聚城化",
+      "message": "读音 yuán 的词语和例句超出本级用字 3 个：旦聚城",
       "path": "readings[0]"
     },
     {
-      "char": "八",
+      "char": "光",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bā 的词语和例句超出本级用字 4 个：方卦从赶",
+      "message": "读音 guāng 的词语和例句超出本级用字 4 个：阳灯舞台",
       "path": "readings[0]"
     },
     {
-      "char": "关",
+      "char": "公",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 guān 的词语和例句超出本级用字 6 个：门心离教室灯",
+      "message": "读音 gōng 的词语和例句超出本级用字 3 个：司园共",
       "path": "readings[0]"
     },
     {
       "char": "兴",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xīng 的词语和例句超出本级用字 4 个：奋复旺渐",
+      "message": "读音 xīng 的词语和例句超出本级用字 3 个：奋旺渐",
       "path": "readings[0]"
     },
     {
@@ -2618,150 +2793,346 @@
       "path": "readings[1]"
     },
     {
-      "char": "凌",
+      "char": "军",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 líng 的词语和例句超出本级用字 3 个：晨盛厉",
+      "message": "读音 jūn 的词语和例句超出本级用字 5 个：冠亚赛训练",
+      "path": "readings[0]"
+    },
+    {
+      "char": "况",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kuàng 的词语和例句超出本级用字 3 个：概介绍",
+      "path": "readings[0]"
+    },
+    {
+      "char": "几",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jī 的词语和例句超出本级用字 4 个：茶乎率杯",
       "path": "readings[0]"
     },
     {
       "char": "分",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 fēn 的词语和例句超出本级用字 3 个：数把糕",
+      "message": "读音 fēn 的词语和例句超出本级用字 4 个：钟妈蛋糕",
       "path": "readings[0]"
     },
     {
       "char": "切",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qiē 的词语和例句超出本级用字 3 个：割肿瘤",
+      "message": "读音 qiē 的词语和例句超出本级用字 5 个：换割频肿瘤",
+      "path": "readings[0]"
+    },
+    {
+      "char": "划",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huá 的词语和例句超出本级用字 6 个：船网票站跑远",
+      "path": "readings[0]"
+    },
+    {
+      "char": "列",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 liè 的词语和例句超出本级用字 3 个：排迎推",
       "path": "readings[0]"
     },
     {
       "char": "别",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 biè 的词语和例句超出本级用字 4 个：扭项闹脾",
+      "message": "读音 bié 的词语和例句超出本级用字 3 个：告朋友",
+      "path": "readings[0]"
+    },
+    {
+      "char": "别",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 biè 的词语和例句超出本级用字 5 个：扭项闹觉脾",
       "path": "readings[1]"
     },
     {
-      "char": "刻",
+      "char": "到",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kè 的词语和例句超出本级用字 3 个：醒母亲",
+      "message": "读音 dào 的词语和例句超出本级用字 4 个：达昨晚春",
+      "path": "readings[0]"
+    },
+    {
+      "char": "力",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lì 的词语和例句超出本级用字 3 个：努汉语",
+      "path": "readings[0]"
+    },
+    {
+      "char": "加",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiā 的词语和例句超出本级用字 4 个：班汉语赛",
+      "path": "readings[0]"
+    },
+    {
+      "char": "务",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wù 的词语和例句超出本级用字 4 个：服末帮妈",
+      "path": "readings[0]"
+    },
+    {
+      "char": "劳",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 láo 的词语和例句超出本级用字 3 个：勤功供",
+      "path": "readings[0]"
+    },
+    {
+      "char": "包",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bāo 的词语和例句超出本级用字 3 个：背早吃",
+      "path": "readings[0]"
+    },
+    {
+      "char": "化",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huà 的词语和例句超出本级用字 4 个：简兴趣城",
       "path": "readings[0]"
     },
     {
       "char": "十",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shí 的词语和例句超出本级用字 4 个：足路首长",
+      "message": "读音 shí 的词语和例句超出本级用字 6 个：足字喜欢首歌",
       "path": "readings[0]"
     },
     {
       "char": "千",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qiān 的词语和例句超出本级用字 5 个：万克成忘记",
+      "message": "读音 qiān 的词语和例句超出本级用字 4 个：克忘买苹",
       "path": "readings[0]"
     },
     {
-      "char": "卖",
+      "char": "半",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 mài 的词语和例句超出本级用字 3 个：售场店",
+      "message": "读音 bàn 的词语和例句超出本级用字 3 个：夜吃饭",
+      "path": "readings[0]"
+    },
+    {
+      "char": "华",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huá 的词语和例句超出本级用字 4 个：升丽裙故",
+      "path": "readings[0]"
+    },
+    {
+      "char": "单",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dān 的词语和例句超出本级用字 3 个：简菜请",
+      "path": "readings[0]"
+    },
+    {
+      "char": "南",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 nán 的词语和例句超出本级用字 3 个：瓜城冬",
+      "path": "readings[0]"
+    },
+    {
+      "char": "即",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jí 的词语和例句超出本级用字 3 个：跑填签",
+      "path": "readings[0]"
+    },
+    {
+      "char": "却",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 què 的词语和例句超出本级用字 5 个：退忘汤烫困",
+      "path": "readings[0]"
+    },
+    {
+      "char": "原",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yuán 的词语和例句超出本级用字 3 个：谅迟堵",
       "path": "readings[0]"
     },
     {
       "char": "去",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qù 的词语和例句超出本级用字 5 个：过周末园始",
+      "message": "读音 qù 的词语和例句超出本级用字 5 个：末园玩汉语",
+      "path": "readings[0]"
+    },
+    {
+      "char": "县",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xiàn 的词语和例句超出本级用字 6 个：厅赏修功台沿",
       "path": "readings[0]"
     },
     {
       "char": "参",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shēn 的词语和例句超出本级用字 4 个：将陪观厂",
+      "message": "读音 cān 的词语和例句超出本级用字 3 个：赛考论",
+      "path": "readings[0]"
+    },
+    {
+      "char": "参",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shēn 的词语和例句超出本级用字 6 个：将赛陪客观厂",
       "path": "readings[1]"
     },
     {
-      "char": "友",
+      "char": "参",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yǒu 的词语和例句超出本级用字 4 个：网之相处",
+      "message": "读音 cēn 的词语和例句超出本级用字 5 个：终差错迢递",
+      "path": "readings[2]"
+    },
+    {
+      "char": "又",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yòu 的词语和例句超出本级用字 9 个：坏哭笑春像复冷奶疼",
       "path": "readings[0]"
     },
     {
-      "char": "口",
+      "char": "发",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kǒu 的词语和例句超出本级用字 3 个：门等城",
+      "message": "读音 fā 的词语和例句超出本级用字 4 个：言窗雪早",
       "path": "readings[0]"
+    },
+    {
+      "char": "发",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 fà 的词语和例句超出本级用字 6 个：型姐剪爷像雪",
+      "path": "readings[1]"
+    },
+    {
+      "char": "取",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qǔ 的词语和例句超出本级用字 3 个：获赛绩",
+      "path": "readings[0]"
+    },
+    {
+      "char": "受",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shòu 的词语和例句超出本级用字 4 个：努欢迎旅",
+      "path": "readings[0]"
+    },
+    {
+      "char": "变",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 biàn 的词语和例句超出本级用字 4 个：换城价格",
+      "path": "readings[0]"
+    },
+    {
+      "char": "只",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhǐ 的词语和例句超出本级用字 3 个：朋友笑",
+      "path": "readings[0]"
+    },
+    {
+      "char": "只",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhī 的词语和例句超出本级用字 3 个：树鸟猫",
+      "path": "readings[1]"
     },
     {
       "char": "叫",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiào 的词语和例句超出本级用字 5 个：声醒为种绿",
+      "message": "读音 jiào 的词语和例句超出本级用字 3 个：醒茶绿",
       "path": "readings[0]"
     },
     {
-      "char": "号",
+      "char": "史",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 háo 的词语和例句超出本级用字 4 个：哭急声风",
-      "path": "readings[1]"
+      "message": "读音 shǐ 的词语和例句超出本级用字 3 个：密讲故",
+      "path": "readings[0]"
     },
     {
-      "char": "司",
+      "char": "各",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 sī 的词语和例句超出本级用字 3 个：令带路",
+      "message": "读音 gè 的词语和例句超出本级用字 3 个：城闹游",
+      "path": "readings[0]"
+    },
+    {
+      "char": "合",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 hé 的词语和例句超出本级用字 3 个：适衣服",
       "path": "readings[0]"
     },
     {
       "char": "同",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tòng 的词语和例句超出本级用字 5 个：胡死店安静",
+      "message": "读音 tóng 的词语和例句超出本级用字 3 个：吃饭友",
+      "path": "readings[0]"
+    },
+    {
+      "char": "同",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tòng 的词语和例句超出本级用字 4 个：胡死店静",
       "path": "readings[1]"
     },
     {
-      "char": "吧",
+      "char": "名",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ba 的词语和例句超出本级用字 3 个：行走意",
+      "message": "读音 míng 的词语和例句超出本级用字 3 个：字词医",
+      "path": "readings[0]"
+    },
+    {
+      "char": "吐",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tǔ 的词语和例句超出本级用字 3 个：吞槽瞒",
       "path": "readings[0]"
     },
     {
       "char": "听",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tīng 的词语和例句超出本级用字 5 个：讲门声音故",
+      "message": "读音 tīng 的词语和例句超出本级用字 4 个：讲妹师故",
       "path": "readings[0]"
     },
     {
-      "char": "周",
+      "char": "员",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhōu 的词语和例句超出本级用字 4 个：结婚种满",
+      "message": "读音 yuán 的词语和例句超出本级用字 4 个：演篮球店",
       "path": "readings[0]"
     },
     {
       "char": "和",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 hé 的词语和例句超出本级用字 3 个：平温园",
-      "path": "readings[0]"
-    },
-    {
-      "char": "哥",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 gē 的词语和例句超出本级用字 4 个：表篮球地",
+      "message": "读音 hé 的词语和例句超出本级用字 4 个：温朋友园",
       "path": "readings[0]"
     },
     {
@@ -2775,77 +3146,98 @@
       "char": "啊",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ā 的词语和例句超出本级用字 4 个：呀哟风用",
-      "path": "readings[0]"
-    },
-    {
-      "char": "啊",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 á 的词语和例句超出本级用字 9 个：呀哟风景美窗春光媚",
+      "message": "读音 á 的词语和例句超出本级用字 3 个：呀哟媚",
       "path": "readings[1]"
-    },
-    {
-      "char": "喜",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 xǐ 的词语和例句超出本级用字 3 个：恭音乐",
-      "path": "readings[0]"
     },
     {
       "char": "喝",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 hē 的词语和例句超出本级用字 5 个：酒汤运动爷",
-      "path": "readings[0]"
-    },
-    {
-      "char": "嘴",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zuǐ 的词语和例句超出本级用字 3 个：巴咧唇",
+      "message": "读音 hē 的词语和例句超出本级用字 3 个：酒汤爷",
       "path": "readings[0]"
     },
     {
       "char": "四",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 sì 的词语和例句超出本级用字 4 个：季周处方",
+      "message": "读音 sì 的词语和例句超出本级用字 4 个：季猫找吃",
       "path": "readings[0]"
     },
     {
       "char": "回",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huí 的词语和例句超出本级用字 4 个：答放走路",
+      "message": "读音 huí 的词语和例句超出本级用字 3 个：答请师",
+      "path": "readings[0]"
+    },
+    {
+      "char": "因",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yīn 的词语和例句超出本级用字 5 个：原素雨跑师",
       "path": "readings[0]"
     },
     {
       "char": "国",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 guó 的词语和例句超出本级用字 3 个：旗参观",
+      "message": "读音 guó 的词语和例句超出本级用字 5 个：旗朋友观校",
       "path": "readings[0]"
     },
     {
       "char": "地",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dì 的词语和例句超出本级用字 5 个：方土图种河",
+      "message": "读音 de 的词语和例句超出本级用字 4 个：慢轻兴室",
+      "path": "readings[1]"
+    },
+    {
+      "char": "场",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cháng 的词语和例句超出本级用字 7 个：登瑞雪乐午阵雨",
       "path": "readings[0]"
     },
     {
       "char": "场",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 cháng 的词语和例句超出本级用字 3 个：登瑞阵",
+      "message": "读音 chǎng 的词语和例句超出本级用字 5 个：球买衣服校",
+      "path": "readings[1]"
+    },
+    {
+      "char": "塞",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sài 的词语和例句超出本级用字 3 个：翁鲁尔",
+      "path": "readings[1]"
+    },
+    {
+      "char": "声",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shēng 的词语和例句超出本级用字 6 个：歌响调字读错",
       "path": "readings[0]"
     },
     {
-      "char": "块",
+      "char": "处",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kuài 的词语和例句超出本级用字 4 个：石方头地",
+      "message": "读音 chù 的词语和例句超出本级用字 6 个：坏短吃糖锻炼",
+      "path": "readings[1]"
+    },
+    {
+      "char": "备",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bèi 的词语和例句超出本级用字 5 个：课考试师晚",
+      "path": "readings[0]"
+    },
+    {
+      "char": "复",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 fù 的词语和例句超出本级用字 3 个：康爷慢",
       "path": "readings[0]"
     },
     {
@@ -2859,21 +3251,21 @@
       "char": "大",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dà 的词语和例句超出本级用字 3 个：长北京",
+      "message": "读音 dà 的词语和例句超出本级用字 4 个：苹姐北京",
       "path": "readings[0]"
     },
     {
       "char": "天",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tiān 的词语和例句超出本级用字 5 个：空飘着朵云",
+      "message": "读音 tiān 的词语和例句超出本级用字 3 个：飘朵云",
       "path": "readings[0]"
     },
     {
       "char": "头",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tou 的词语和例句超出本级用字 5 个：馒木石屋暖",
+      "message": "读音 tou 的词语和例句超出本级用字 8 个：馒木石早饭吃屋暖",
       "path": "readings[1]"
     },
     {
@@ -2891,87 +3283,115 @@
       "path": "readings[0]"
     },
     {
-      "char": "女",
+      "char": "好",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 nǚ 的词语和例句超出本级用字 3 个：位亲切",
+      "message": "读音 hǎo 的词语和例句超出本级用字 5 个：吃朋友妈饭",
       "path": "readings[0]"
     },
     {
-      "char": "她",
+      "char": "如",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tā 的词语和例句超出本级用字 6 个：进行教育场所",
-      "path": "readings[0]"
-    },
-    {
-      "char": "妹",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 mèi 的词语和例句超出本级用字 3 个：表讲故",
+      "message": "读音 rú 的词语和例句超出本级用字 5 个：喜欢吃苹骑",
       "path": "readings[0]"
     },
     {
       "char": "始",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shǐ 的词语和例句超出本级用字 3 个：终原创",
+      "message": "读音 shǐ 的词语和例句超出本级用字 5 个：终原创课司",
       "path": "readings[0]"
     },
     {
-      "char": "姐",
+      "char": "委",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiě 的词语和例句超出本级用字 3 个：表最画",
+      "message": "读音 wěi 的词语和例句超出本级用字 6 个：屈托评哭久顾",
       "path": "readings[0]"
     },
     {
       "char": "子",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zǐ 的词语和例句超出本级用字 8 个：孙独父母希望健康",
+      "message": "读音 zǐ 的词语和例句超出本级用字 10 个：女孙弟独父母希望健康",
+      "path": "readings[0]"
+    },
+    {
+      "char": "学",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xué 的词语和例句超出本级用字 4 个：校汉语室",
       "path": "readings[0]"
     },
     {
       "char": "它",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tā 的词语和例句超出本级用字 4 个：其园讲故",
+      "message": "读音 tā 的词语和例句超出本级用字 4 个：园玩讲故",
+      "path": "readings[0]"
+    },
+    {
+      "char": "安",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 ān 的词语和例句超出本级用字 7 个：静检晚坐妈跟孩",
       "path": "readings[0]"
     },
     {
       "char": "完",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wán 的词语和例句超出本级用字 5 个：成掉居图设",
+      "message": "读音 wán 的词语和例句超出本级用字 6 个：卖杯掉居馆设",
       "path": "readings[0]"
     },
     {
-      "char": "宜",
+      "char": "定",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yí 的词语和例句超出本级用字 5 个：适权办法店",
-      "path": "readings[0]"
-    },
-    {
-      "char": "室",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 shì 的词语和例句超出本级用字 3 个：办卧浴",
+      "message": "读音 dìng 的词语和例句超出本级用字 5 个：坚健房锻炼",
       "path": "readings[0]"
     },
     {
       "char": "家",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiā 的词语和例句超出本级用字 3 个：每走路",
+      "message": "读音 jiā 的词语和例句超出本级用字 3 个：吃饭哥",
       "path": "readings[0]"
+    },
+    {
+      "char": "容",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 róng 的词语和例句超出本级用字 5 个：易笑遇急紧",
+      "path": "readings[0]"
+    },
+    {
+      "char": "对",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 duì 的词语和例句超出本级用字 3 个：晚课段",
+      "path": "readings[0]"
+    },
+    {
+      "char": "导",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dǎo 的词语和例句超出本级用字 3 个：游演项",
+      "path": "readings[0]"
+    },
+    {
+      "char": "将",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiàng 的词语和例句超出本级用字 6 个：麻健末爷邻居",
+      "path": "readings[1]"
     },
     {
       "char": "少",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shào 的词语和例句超出本级用字 3 个：跑快就",
+      "message": "读音 shào 的词语和例句超出本级用字 5 个：女跑喜欢读",
       "path": "readings[1]"
     },
     {
@@ -2982,10 +3402,17 @@
       "path": "readings[1]"
     },
     {
-      "char": "岁",
+      "char": "山",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 suì 的词语和例句超出本级用字 6 个：数周压满过快",
+      "message": "读音 shān 的词语和例句超出本级用字 5 个：羊远座末爬",
+      "path": "readings[0]"
+    },
+    {
+      "char": "工",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 gōng 的词语和例句超出本级用字 4 个：厂休息爸",
       "path": "readings[0]"
     },
     {
@@ -2996,80 +3423,192 @@
       "path": "readings[3]"
     },
     {
+      "char": "已",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǐ 的词语和例句超出本级用字 5 个：早孙考奶兴",
+      "path": "readings[0]"
+    },
+    {
+      "char": "市",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shì 的词语和例句超出本级用字 3 个：超城宜",
+      "path": "readings[0]"
+    },
+    {
       "char": "师",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shī 的词语和例句超出本级用字 8 个：教傅耐心地答长当",
+      "message": "读音 shī 的词语和例句超出本级用字 3 个：傅耐答",
       "path": "readings[0]"
     },
     {
-      "char": "常",
+      "char": "帮",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 cháng 的词语和例句超出本级用字 4 个：经平图馆",
+      "message": "读音 bāng 的词语和例句超出本级用字 3 个：助坏搬",
       "path": "readings[0]"
     },
     {
-      "char": "床",
+      "char": "干",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 chuáng 的词语和例句超出本级用字 3 个：铺头每",
+      "message": "读音 gān 的词语和例句超出本级用字 5 个：净杯饼扰房",
+      "path": "readings[0]"
+    },
+    {
+      "char": "平",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 píng 的词语和例句超出本级用字 4 个：早床汉语",
+      "path": "readings[0]"
+    },
+    {
+      "char": "应",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yīng 的词语和例句超出本级用字 6 个：答帮忙早睡觉",
+      "path": "readings[0]"
+    },
+    {
+      "char": "应",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yìng 的词语和例句超出本级用字 6 个：答适校遇冷静",
+      "path": "readings[1]"
+    },
+    {
+      "char": "度",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dù 的词语和例句超出本级用字 5 个：假态摄氏夏",
+      "path": "readings[0]"
+    },
+    {
+      "char": "度",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 duó 的词语和例句超出本级用字 6 个：揣猜随势失赛",
+      "path": "readings[1]"
+    },
+    {
+      "char": "建",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiàn 的词语和例句超出本级用字 4 个：修村座桥",
       "path": "readings[0]"
     },
     {
       "char": "开",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kāi 的词语和例句超出本级用字 5 个：门始窗户每",
+      "message": "读音 kāi 的词语和例句超出本级用字 5 个：请窗户爸班",
+      "path": "readings[0]"
+    },
+    {
+      "char": "引",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǐn 的词语和例句超出本级用字 3 个：吸讨演",
+      "path": "readings[0]"
+    },
+    {
+      "char": "张",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhāng 的词语和例句超出本级用字 6 个：早睡觉楼饭馆",
       "path": "readings[0]"
     },
     {
       "char": "弹",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dàn 的词语和例句超出本级用字 4 个：炮弓颗射",
+      "message": "读音 dàn 的词语和例句超出本级用字 3 个：炮弓射",
       "path": "readings[0]"
     },
     {
       "char": "强",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiàng 的词语和例句超出本级用字 3 个：倔拗舌",
+      "message": "读音 jiàng 的词语和例句超出本级用字 6 个：倔嘴拗舌像父",
       "path": "readings[2]"
     },
     {
-      "char": "影",
+      "char": "当",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yǐng 的词语和例句超出本级用字 3 个：响身树",
+      "message": "读音 dāng 的词语和例句超出本级用字 6 个：早告诉妈室桌",
       "path": "readings[0]"
     },
     {
-      "char": "得",
+      "char": "当",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dé 的词语和例句超出本级用字 8 个：取心次考试满表扬",
-      "path": "readings[0]"
-    },
-    {
-      "char": "得",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 de 的词语和例句超出本级用字 4 个：跑快长画",
+      "message": "读音 dàng 的词语和例句超出本级用字 6 个：适休息帮助易",
       "path": "readings[1]"
     },
     {
-      "char": "忘",
+      "char": "形",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wàng 的词语和例句超出本级用字 3 个：难带伞",
+      "message": "读音 xíng 的词语和例句超出本级用字 5 个：势幸福庆祝",
+      "path": "readings[0]"
+    },
+    {
+      "char": "得",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dé 的词语和例句超出本级用字 5 个：取考试师扬",
+      "path": "readings[0]"
+    },
+    {
+      "char": "得",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 de 的词语和例句超出本级用字 3 个：跑妹画",
+      "path": "readings[1]"
+    },
+    {
+      "char": "心",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xīn 的词语和例句超出本级用字 3 个：孩玩师",
+      "path": "readings[0]"
+    },
+    {
+      "char": "志",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhì 的词语和例句超出本级用字 4 个：杂愿励末",
       "path": "readings[0]"
     },
     {
       "char": "忙",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 máng 的词语和例句超出本级用字 4 个：碌帮急繁",
+      "message": "读音 máng 的词语和例句超出本级用字 3 个：碌急繁",
+      "path": "readings[0]"
+    },
+    {
+      "char": "快",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kuài 的词语和例句超出本级用字 7 个：乐凉欢孩唱歌室",
+      "path": "readings[0]"
+    },
+    {
+      "char": "思",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sī 的词语和例句超出本级用字 3 个：考词遇",
+      "path": "readings[0]"
+    },
+    {
+      "char": "总",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zǒng 的词语和例句超出本级用字 3 个：超末验",
       "path": "readings[0]"
     },
     {
@@ -3080,45 +3619,73 @@
       "path": "readings[0]"
     },
     {
-      "char": "息",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 xī 的词语和例句超出本级用字 3 个：消叹利",
-      "path": "readings[0]"
-    },
-    {
-      "char": "惯",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 guàn 的词语和例句超出本级用字 3 个：娇例按",
-      "path": "readings[0]"
-    },
-    {
       "char": "想",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiǎng 的词语和例句超出本级用字 5 个：思念法北京",
+      "message": "读音 xiǎng 的词语和例句超出本级用字 3 个：念北京",
       "path": "readings[0]"
     },
     {
-      "char": "懂",
+      "char": "感",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dǒng 的词语和例句超出本级用字 3 个：务照顾",
+      "message": "读音 gǎn 的词语和例句超出本级用字 3 个：冒让累",
       "path": "readings[0]"
+    },
+    {
+      "char": "成",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chéng 的词语和例句超出本级用字 4 个：绩养读惯",
+      "path": "readings[0]"
+    },
+    {
+      "char": "或",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huò 的词语和例句超出本级用字 3 个：园咖啡",
+      "path": "readings[0]"
+    },
+    {
+      "char": "战",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhàn 的词语和例句超出本级用字 6 个：挑胜爷终害怕",
+      "path": "readings[0]"
+    },
+    {
+      "char": "才",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cái 的词语和例句超出本级用字 4 个：刚雨晴乐",
+      "path": "readings[0]"
+    },
+    {
+      "char": "打",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dá 的词语和例句超出本级用字 4 个：苏喝杯像",
+      "path": "readings[1]"
     },
     {
       "char": "找",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhǎo 的词语和例句超出本级用字 4 个：寻钥匙帮",
+      "message": "读音 zhǎo 的词语和例句超出本级用字 3 个：寻钥匙",
       "path": "readings[0]"
     },
     {
       "char": "把",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bà 的词语和例句超出本级用字 4 个：刀握掉转",
+      "message": "读音 bǎ 的词语和例句超出本级用字 4 个：坏换份告",
+      "path": "readings[0]"
+    },
+    {
+      "char": "把",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bà 的词语和例句超出本级用字 6 个：刀换握掉慢转",
       "path": "readings[1]"
     },
     {
@@ -3129,10 +3696,38 @@
       "path": "readings[2]"
     },
     {
-      "char": "授",
+      "char": "报",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shòu 的词语和例句超出本级用字 3 个：传予权",
+      "message": "读音 bào 的词语和例句超出本级用字 4 个：纸考赛束",
+      "path": "readings[0]"
+    },
+    {
+      "char": "抱",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 bào 的词语和例句超出本级用字 3 个：歉怀怨",
+      "path": "readings[0]"
+    },
+    {
+      "char": "拉",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lā 的词语和例句超出本级用字 4 个：沙拢旅游",
+      "path": "readings[0]"
+    },
+    {
+      "char": "持",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chí 的词语和例句超出本级用字 6 个：坚久晚司股票",
+      "path": "readings[0]"
+    },
+    {
+      "char": "接",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiē 的词语和例句超出本级用字 3 个：洗吃饭",
       "path": "readings[0]"
     },
     {
@@ -3143,24 +3738,94 @@
       "path": "readings[1]"
     },
     {
-      "char": "教",
+      "char": "支",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiào 的词语和例句超出本级用字 3 个：育李向",
-      "path": "readings[1]"
-    },
-    {
-      "char": "文",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 wén 的词语和例句超出本级用字 4 个：化篇意思",
+      "message": "读音 zhī 的词语和例句超出本级用字 4 个：付父母留",
       "path": "readings[0]"
     },
     {
-      "char": "新",
+      "char": "改",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xīn 的词语和例句超出本级用字 3 个：鲜全快",
+      "message": "读音 gǎi 的词语和例句超出本级用字 3 个：修章仔",
+      "path": "readings[0]"
+    },
+    {
+      "char": "放",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 fàng 的词语和例句超出本级用字 3 个：假孩午",
+      "path": "readings[0]"
+    },
+    {
+      "char": "教",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiāo 的词语和例句超出本级用字 6 个：课王师语姐画",
+      "path": "readings[0]"
+    },
+    {
+      "char": "教",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiào 的词语和例句超出本级用字 6 个：师室育请李课",
+      "path": "readings[1]"
+    },
+    {
+      "char": "数",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shù 的词语和例句超出本级用字 3 个：赛考试",
+      "path": "readings[0]"
+    },
+    {
+      "char": "数",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shǔ 的词语和例句超出本级用字 5 个：岁倒慢绩班",
+      "path": "readings[1]"
+    },
+    {
+      "char": "整",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhěng 的词语和例句超出本级用字 4 个：城庆祝错",
+      "path": "readings[0]"
+    },
+    {
+      "char": "斗",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dǒu 的词语和例句超出本级用字 5 个：泰尊敬授域",
+      "path": "readings[0]"
+    },
+    {
+      "char": "斗",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dòu 的词语和例句超出本级用字 4 个：奋输赛仍",
+      "path": "readings[1]"
+    },
+    {
+      "char": "斯",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sī 的词语和例句超出本级用字 7 个：俄罗密托穆寺故",
+      "path": "readings[0]"
+    },
+    {
+      "char": "方",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 fāng 的词语和例句超出本级用字 5 个：北南城玩静",
+      "path": "readings[0]"
+    },
+    {
+      "char": "旁",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 páng 的词语和例句超出本级用字 3 个：偏咖啡",
       "path": "readings[0]"
     },
     {
@@ -3171,150 +3836,164 @@
       "path": "readings[0]"
     },
     {
+      "char": "无",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wú 的词语和例句超出本级用字 3 个：聊末答",
+      "path": "readings[0]"
+    },
+    {
+      "char": "时",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shí 的词语和例句超出本级用字 4 个：吃午饭婆",
+      "path": "readings[0]"
+    },
+    {
       "char": "明",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 míng 的词语和例句超出本级用字 5 个：聪园教室灯",
+      "message": "读音 míng 的词语和例句超出本级用字 5 个：亮聪园室灯",
       "path": "readings[0]"
     },
     {
-      "char": "星",
+      "char": "更",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xīng 的词语和例句超出本级用字 4 个：空夜许园",
-      "path": "readings[0]"
-    },
-    {
-      "char": "昨",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zuó 的词语和例句超出本级用字 4 个：夜特别圆",
+      "message": "读音 gēng 的词语和例句超出本级用字 6 个：换请注告错误",
       "path": "readings[0]"
     },
     {
       "char": "月",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yuè 的词语和例句超出本级用字 4 个：光饼又圆",
-      "path": "readings[0]"
-    },
-    {
-      "char": "服",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 fú 的词语和例句超出本级用字 5 个：舒从务安排",
+      "message": "读音 yuè 的词语和例句超出本级用字 4 个：亮光饼圆",
       "path": "readings[0]"
     },
     {
       "char": "期",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qī 的词语和例句超出本级用字 5 个：待已经确定",
+      "message": "读音 qī 的词语和例句超出本级用字 4 个：星待课确",
       "path": "readings[0]"
     },
     {
       "char": "机",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jī 的词语和例句超出本级用字 3 个：放台器",
+      "message": "读音 jī 的词语和例句超出本级用字 4 个：司桌台器",
+      "path": "readings[0]"
+    },
+    {
+      "char": "杀",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shā 的词语和例句超出本级用字 3 个：毒屠抹",
       "path": "readings[0]"
     },
     {
       "char": "束",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shù 的词语和例句超出本级用字 4 个：约拘缚显",
+      "message": "读音 shù 的词语和例句超出本级用字 3 个：拘缚显",
       "path": "readings[0]"
     },
     {
       "char": "条",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tiáo 的词语和例句超出本级用字 4 个：理碗毛巾",
+      "message": "读音 tiáo 的词语和例句超出本级用字 5 个：吃碗桌毛巾",
       "path": "readings[0]"
     },
     {
       "char": "来",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lái 的词语和例句超出本级用字 3 个：未春暖",
+      "message": "读音 lái 的词语和例句超出本级用字 5 个：未爸校春暖",
+      "path": "readings[0]"
+    },
+    {
+      "char": "极",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jí 的词语和例句超出本级用字 3 个：终爷园",
+      "path": "readings[0]"
+    },
+    {
+      "char": "林",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lín 的词语和例句超出本级用字 4 个：树森园丛",
       "path": "readings[0]"
     },
     {
       "char": "果",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 guǒ 的词语和例句超出本级用字 5 个：结园树种实",
+      "message": "读音 guǒ 的词语和例句超出本级用字 4 个：苹园树吃",
       "path": "readings[0]"
-    },
-    {
-      "char": "树",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 shù 的词语和例句超出本级用字 4 个：林棵粗抱",
-      "path": "readings[0]"
-    },
-    {
-      "char": "校",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jiào 的词语和例句超出本级用字 4 个：篇章数需",
-      "path": "readings[1]"
     },
     {
       "char": "椅",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yǐ 的词语和例句超出本级用字 5 个：座木靠把舒",
+      "message": "读音 yǐ 的词语和例句超出本级用字 4 个：座木靠舒",
       "path": "readings[0]"
     },
     {
-      "char": "楼",
+      "char": "横",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lóu 的词语和例句超出本级用字 3 个：梯灯心",
-      "path": "readings[0]"
-    },
-    {
-      "char": "概",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 gài 的词语和例句超出本级用字 3 个：念括率",
+      "message": "读音 héng 的词语和例句超出本级用字 3 个：纵滨竖",
       "path": "readings[0]"
     },
     {
       "char": "次",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 cì 的词语和例句超出本级用字 3 个：发赛取",
+      "message": "读音 cì 的词语和例句超出本级用字 4 个：晚早赛取",
       "path": "readings[0]"
     },
     {
-      "char": "欢",
+      "char": "步",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huān 的词语和例句超出本级用字 3 个：迎乐笑",
+      "message": "读音 bù 的词语和例句超出本级用字 4 个：跑早汉语",
       "path": "readings[0]"
     },
     {
-      "char": "歌",
+      "char": "每",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 gē 的词语和例句超出本级用字 4 个：曲民声首",
+      "message": "读音 měi 的词语和例句超出本级用字 5 个：早买菜游客",
       "path": "readings[0]"
     },
     {
       "char": "比",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bǐ 的词语和例句超出本级用字 3 个：赛途行",
+      "message": "读音 bǐ 的词语和例句超出本级用字 3 个：赛途旅",
+      "path": "readings[0]"
+    },
+    {
+      "char": "毛",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 máo 的词语和例句超出本级用字 3 个：羽笔末",
       "path": "readings[0]"
     },
     {
       "char": "水",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shuǐ 的词语和例句超出本级用字 3 个：平山每",
+      "message": "读音 shuǐ 的词语和例句超出本级用字 4 个：喝喜欢吃",
+      "path": "readings[0]"
+    },
+    {
+      "char": "求",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qiú 的词语和例句超出本级用字 5 个：请助师顾客",
       "path": "readings[0]"
     },
     {
@@ -3325,10 +4004,17 @@
       "path": "readings[1]"
     },
     {
+      "char": "江",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiāng 的词语和例句超出本级用字 8 个：户像幅画景秀吸游",
+      "path": "readings[0]"
+    },
+    {
       "char": "汤",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tāng 的词语和例句超出本级用字 3 个：圆姆宵",
+      "message": "读音 tāng 的词语和例句超出本级用字 3 个：匙姆宵",
       "path": "readings[0]"
     },
     {
@@ -3342,14 +4028,28 @@
       "char": "没",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 mò 的词语和例句超出本级用字 7 个：淹落洪田地族渐",
+      "message": "读音 mò 的词语和例句超出本级用字 6 个：淹落洪田族渐",
       "path": "readings[1]"
     },
     {
-      "char": "泉",
+      "char": "油",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 quán 的词语和例句超出本级用字 4 个：喷温源广",
+      "message": "读音 yóu 的词语和例句超出本级用字 3 个：站汽停",
+      "path": "readings[0]"
+    },
+    {
+      "char": "治",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhì 的词语和例句超出本级用字 5 个：疗防救夜河",
+      "path": "readings[0]"
+    },
+    {
+      "char": "活",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huó 的词语和例句超出本级用字 3 个：城校课",
       "path": "readings[0]"
     },
     {
@@ -3363,28 +4063,63 @@
       "char": "济",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jǐ 的词语和例句超出本级用字 4 个：彬龙卧藏",
+      "message": "读音 jǐ 的词语和例句超出本级用字 8 个：堂彬材优盘卧虎藏",
       "path": "readings[1]"
+    },
+    {
+      "char": "浴",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yù 的词语和例句超出本级用字 3 个：沐缸棉",
+      "path": "readings[0]"
+    },
+    {
+      "char": "海",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 hǎi 的词语和例句超出本级用字 5 个：鲜饭馆朋友",
+      "path": "readings[0]"
+    },
+    {
+      "char": "深",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shēn 的词语和例句超出本级用字 5 个：刻厚言留印",
+      "path": "readings[0]"
+    },
+    {
+      "char": "清",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qīng 的词语和例句超出本级用字 4 个：楚扫洗遍",
+      "path": "readings[0]"
+    },
+    {
+      "char": "满",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 mǎn 的词语和例句超出本级用字 3 个：足爸绩",
+      "path": "readings[0]"
     },
     {
       "char": "漂",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 piāo 的词语和例句超出本级用字 8 个：浮流船向远方树叶",
+      "message": "读音 piāo 的词语和例句超出本级用字 5 个：浮船远树叶",
       "path": "readings[0]"
     },
     {
       "char": "火",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huǒ 的词语和例句超出本级用字 8 个：花着慢地走夏阳像",
+      "message": "读音 huǒ 的词语和例句超出本级用字 4 个：慢夏阳像",
       "path": "readings[0]"
     },
     {
-      "char": "炼",
+      "char": "烦",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 liàn 的词语和例句超出本级用字 3 个：磨植油",
+      "message": "读音 fán 的词语和例句超出本级用字 3 个：恼麻厌",
       "path": "readings[0]"
     },
     {
@@ -3395,6 +4130,27 @@
       "path": "readings[0]"
     },
     {
+      "char": "热",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 rè 的词语和例句超出本级用字 4 个：闹爱喝杯",
+      "path": "readings[0]"
+    },
+    {
+      "char": "然",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 rán 的词语和例句超出本级用字 3 个：喜欢赶",
+      "path": "readings[0]"
+    },
+    {
+      "char": "照",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhào 的词语和例句超出本级用字 3 个：护拍园",
+      "path": "readings[0]"
+    },
+    {
       "char": "父",
       "rule": "superlevel",
       "severity": "warning",
@@ -3402,73 +4158,122 @@
       "path": "readings[1]"
     },
     {
-      "char": "爷",
+      "char": "片",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yé 的词语和例句超出本级用字 3 个：姥园散",
-      "path": "readings[0]"
-    },
-    {
-      "char": "爸",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 bà 的词语和例句超出本级用字 3 个：园每送",
-      "path": "readings[0]"
+      "message": "读音 piān 的词语和例句超出本级用字 4 个：部吧觉怎",
+      "path": "readings[1]"
     },
     {
       "char": "牛",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 niú 的词语和例句超出本级用字 4 个：肉吹田头",
+      "message": "读音 niú 的词语和例句超出本级用字 3 个：肉吹田",
+      "path": "readings[0]"
+    },
+    {
+      "char": "物",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 wù 的词语和例句超出本级用字 5 个：礼园喜欢猫",
+      "path": "readings[0]"
+    },
+    {
+      "char": "特",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tè 的词语和例句超出本级用字 4 个：熊猫菜吃",
+      "path": "readings[0]"
+    },
+    {
+      "char": "状",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhuàng 的词语和例句超出本级用字 3 个：态奇怪",
       "path": "readings[0]"
     },
     {
       "char": "狗",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 gǒu 的词语和例句超出本级用字 4 个：猎熊跑最",
+      "message": "读音 gǒu 的词语和例句超出本级用字 3 个：猎熊跑",
+      "path": "readings[0]"
+    },
+    {
+      "char": "狼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 láng 的词语和例句超出本级用字 3 个：狈吞咽",
       "path": "readings[0]"
     },
     {
       "char": "猫",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 māo 的词语和例句超出本级用字 5 个：咪熊花沙发",
+      "message": "读音 māo 的词语和例句超出本级用字 3 个：咪熊沙",
+      "path": "readings[0]"
+    },
+    {
+      "char": "率",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lǜ 的词语和例句超出本级用字 4 个：汇概频排",
       "path": "readings[0]"
     },
     {
       "char": "玩",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wán 的词语和例句超出本级用字 5 个：耍具园游戏",
+      "message": "读音 wán 的词语和例句超出本级用字 4 个：耍园游戏",
       "path": "readings[0]"
     },
     {
       "char": "现",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiàn 的词语和例句超出本级用字 4 个：实表彩虹",
+      "message": "读音 xiàn 的词语和例句超出本级用字 3 个：彩虹忙",
       "path": "readings[0]"
     },
     {
-      "char": "生",
+      "char": "球",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shēng 的词语和例句超出本级用字 3 个：活教室",
+      "message": "读音 qiú 的词语和例句超出本级用字 3 个：篮足网",
       "path": "readings[0]"
     },
     {
-      "char": "疼",
+      "char": "理",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 téng 的词语和例句超出本级用字 5 个：痛心伤特孙",
+      "message": "读音 lǐ 的词语和例句超出本级用字 3 个：医银卡",
+      "path": "readings[0]"
+    },
+    {
+      "char": "用",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yòng 的词语和例句超出本级用字 3 个：卡锻炼",
+      "path": "readings[0]"
+    },
+    {
+      "char": "电",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 diàn 的词语和例句超出本级用字 4 个：视脑晚妈",
+      "path": "readings[0]"
+    },
+    {
+      "char": "界",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiè 的词语和例句超出本级用字 4 个：境村消息",
       "path": "readings[0]"
     },
     {
       "char": "百",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bǎi 的词语和例句超出本级用字 3 个：姓货越",
+      "message": "读音 bǎi 的词语和例句超出本级用字 3 个：姓货校",
       "path": "readings[0]"
     },
     {
@@ -3482,56 +4287,63 @@
       "char": "相",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiāng 的词语和例句超出本级用字 3 个：似互之",
+      "message": "读音 xiāng 的词语和例句超出本级用字 7 个：似互朋友之帮助",
+      "path": "readings[0]"
+    },
+    {
+      "char": "省",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shěng 的词语和例句超出本级用字 4 个：份城网店",
       "path": "readings[0]"
     },
     {
       "char": "看",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kàn 的词语和例句超出本级用字 5 个：观图画鸟走",
+      "message": "读音 kàn 的词语和例句超出本级用字 6 个：观妹喜欢画鸟",
+      "path": "readings[0]"
+    },
+    {
+      "char": "眼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǎn 的词语和例句超出本级用字 4 个：睛字雨吧",
       "path": "readings[0]"
     },
     {
       "char": "着",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zháo 的词语和例句超出本级用字 3 个：急凉厨",
+      "message": "读音 zháo 的词语和例句超出本级用字 7 个：急睡凉厨房孩床",
       "path": "readings[0]"
     },
     {
       "char": "着",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhāo 的词语和例句超出本级用字 3 个：数厉害",
-      "path": "readings[2]"
-    },
-    {
-      "char": "睡",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 shuì 的词语和例句超出本级用字 4 个：着入眠每",
-      "path": "readings[0]"
+      "message": "读音 zhuó 的词语和例句超出本级用字 4 个：穿考试未",
+      "path": "readings[1]"
     },
     {
       "char": "知",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhī 的词语和例句超出本级用字 4 个：通己答案",
+      "message": "读音 zhī 的词语和例句超出本级用字 3 个：通答案",
       "path": "readings[0]"
     },
     {
-      "char": "矿",
+      "char": "石",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kuàng 的词语和例句超出本级用字 3 个：产藏采",
+      "message": "读音 shí 的词语和例句超出本级用字 5 个：宝博馆古河",
       "path": "readings[0]"
     },
     {
-      "char": "础",
+      "char": "离",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 chǔ 的词语和例句超出本级用字 5 个：设施薄弱构",
+      "message": "读音 lí 的词语和例句超出本级用字 4 个：远距留舍",
       "path": "readings[0]"
     },
     {
@@ -3542,11 +4354,39 @@
       "path": "readings[0]"
     },
     {
-      "char": "穿",
+      "char": "种",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 chuān 的词语和例句超出本级用字 3 个：过着套",
+      "message": "读音 zhòng 的词语和例句超出本级用字 5 个：树菜爷喜欢",
+      "path": "readings[1]"
+    },
+    {
+      "char": "称",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chēng 的词语和例句超出本级用字 6 个：赞座楼黄河母",
       "path": "readings[0]"
+    },
+    {
+      "char": "称",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chèn 的词语和例句超出本级用字 5 个：职份画左右",
+      "path": "readings[1]"
+    },
+    {
+      "char": "空",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kōng 的词语和例句超出本级用字 3 个：朵云鲜",
+      "path": "readings[0]"
+    },
+    {
+      "char": "空",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kòng 的词语和例句超出本级用字 6 个：闲填午踢足球",
+      "path": "readings[1]"
     },
     {
       "char": "竹",
@@ -3563,6 +4403,27 @@
       "path": "readings[1]"
     },
     {
+      "char": "算",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 suàn 的词语和例句超出本级用字 3 个：盘旅买",
+      "path": "readings[0]"
+    },
+    {
+      "char": "管",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 guǎn 的词语和例句超出本级用字 5 个：吸顺负责店",
+      "path": "readings[0]"
+    },
+    {
+      "char": "米",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 mǐ 的词语和例句超出本级用字 3 个：饭午吃",
+      "path": "readings[0]"
+    },
+    {
       "char": "粗",
       "rule": "superlevel",
       "severity": "warning",
@@ -3570,32 +4431,39 @@
       "path": "readings[0]"
     },
     {
-      "char": "系",
+      "char": "精",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xì 的词语和例句超出本级用字 4 个：联统列数",
+      "message": "读音 jīng 的词语和例句超出本级用字 6 个：彩答案错误顿",
       "path": "readings[0]"
     },
     {
       "char": "系",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jì 的词语和例句超出本级用字 5 个：鞋带紧安全",
-      "path": "readings[1]"
-    },
-    {
-      "char": "累",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 léi 的词语和例句超出本级用字 7 个：赘闹行李反而成",
+      "message": "读音 xì 的词语和例句超出本级用字 3 个：联统列",
       "path": "readings[0]"
     },
     {
-      "char": "累",
+      "char": "系",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lěi 的词语和例句超出本级用字 4 个：积拖计台",
+      "message": "读音 jì 的词语和例句超出本级用字 3 个：鞋紧请",
       "path": "readings[1]"
+    },
+    {
+      "char": "素",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sù 的词语和例句超出本级用字 3 个：礼貌赛",
+      "path": "readings[0]"
+    },
+    {
+      "char": "红",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 hóng 的词语和例句超出本级用字 5 个：茶喜欢喝孩",
+      "path": "readings[0]"
     },
     {
       "char": "纷",
@@ -3605,24 +4473,66 @@
       "path": "readings[0]"
     },
     {
+      "char": "细",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xì 的词语和例句超出本级用字 4 个：仔详护注",
+      "path": "readings[0]"
+    },
+    {
+      "char": "织",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhī 的词语和例句超出本级用字 5 个：纺编担末园",
+      "path": "readings[0]"
+    },
+    {
+      "char": "经",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jīng 的词语和例句超出本级用字 3 个：店校超",
+      "path": "readings[0]"
+    },
+    {
+      "char": "结",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jié 的词语和例句超出本级用字 5 个：婚束赛让兴",
+      "path": "readings[0]"
+    },
+    {
+      "char": "结",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiē 的词语和例句超出本级用字 5 个：巴练赛箱装",
+      "path": "readings[1]"
+    },
+    {
       "char": "给",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jǐ 的词语和例句超出本级用字 8 个：予供自帮助粮食够",
+      "message": "读音 gěi 的词语和例句超出本级用字 4 个：钱送妈饭",
+      "path": "readings[0]"
+    },
+    {
+      "char": "给",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jǐ 的词语和例句超出本级用字 7 个：予供帮助粮食够",
       "path": "readings[1]"
     },
     {
-      "char": "绿",
+      "char": "维",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lù 的词语和例句超出本级用字 3 个：林山树",
-      "path": "readings[1]"
+      "message": "读音 wéi 的词语和例句超出本级用字 3 个：修码扫",
+      "path": "readings[0]"
     },
     {
-      "char": "罕",
+      "char": "美",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 hǎn 的词语和例句超出本级用字 3 个：稀伯穆",
+      "message": "读音 měi 的词语和例句超出本级用字 4 个：丽景食梦",
       "path": "readings[0]"
     },
     {
@@ -3636,21 +4546,28 @@
       "char": "老",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lǎo 的词语和例句超出本级用字 6 个：古板位每园教",
+      "message": "读音 lǎo 的词语和例句超出本级用字 7 个：师古板早园读字",
       "path": "readings[0]"
     },
     {
-      "char": "肉",
+      "char": "而",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ròu 的词语和例句超出本级用字 3 个：肌猪餐",
+      "message": "读音 ér 的词语和例句超出本级用字 5 个：且努绩玩笑",
       "path": "readings[0]"
     },
     {
-      "char": "胖",
+      "char": "联",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 pàng 的词语和例句超出本级用字 3 个：肥导致",
+      "message": "读音 lián 的词语和例句超出本级用字 4 个：互网举赛",
+      "path": "readings[0]"
+    },
+    {
+      "char": "胁",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 xié 的词语和例句超出本级用字 3 个：吓凌诱",
       "path": "readings[0]"
     },
     {
@@ -3664,14 +4581,7 @@
       "char": "能",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 néng 的词语和例句超出本级用字 5 个：够力干强帮",
-      "path": "readings[0]"
-    },
-    {
-      "char": "脑",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 nǎo 的词语和例句超出本级用字 4 个：头袋聪放",
+      "message": "读音 néng 的词语和例句超出本级用字 3 个：够强帮",
       "path": "readings[0]"
     },
     {
@@ -3682,31 +4592,31 @@
       "path": "readings[0]"
     },
     {
-      "char": "舒",
+      "char": "自",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shū 的词语和例句超出本级用字 3 个：适展畅",
+      "message": "读音 zì 的词语和例句超出本级用字 3 个：留喜欢",
+      "path": "readings[0]"
+    },
+    {
+      "char": "色",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 sè 的词语和例句超出本级用字 6 个：绿颜喜欢衣服",
+      "path": "readings[0]"
+    },
+    {
+      "char": "节",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jié 的词语和例句超出本级用字 4 个：季喜欢春",
       "path": "readings[0]"
     },
     {
       "char": "花",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huā 的词语和例句超出本级用字 4 个：园鲜春桃",
-      "path": "readings[0]"
-    },
-    {
-      "char": "苹",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 píng 的词语和例句超出本级用字 3 个：树结满",
-      "path": "readings[0]"
-    },
-    {
-      "char": "菜",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 cài 的词语和例句超出本级用字 3 个：蔬炒场",
+      "message": "读音 huā 的词语和例句超出本级用字 5 个：园鲜雪春桃",
       "path": "readings[0]"
     },
     {
@@ -3717,66 +4627,45 @@
       "path": "readings[0]"
     },
     {
-      "char": "虽",
+      "char": "行",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 suī 的词语和例句超出本级用字 3 个：紧轻园",
-      "path": "readings[0]"
+      "message": "读音 háng 的词语和例句超出本级用字 5 个：银旁店排室",
+      "path": "readings[1]"
     },
     {
-      "char": "衣",
+      "char": "被",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yī 的词语和例句超出本级用字 3 个：毛架暖",
-      "path": "readings[0]"
-    },
-    {
-      "char": "裤",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 kù 的词语和例句超出本级用字 3 个：短仔内",
+      "message": "读音 bèi 的词语和例句超出本级用字 5 个：告迫薄晚冷",
       "path": "readings[0]"
     },
     {
       "char": "西",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xī 的词语和例句超出本级用字 6 个：北南方阳从落",
+      "message": "读音 xī 的词语和例句超出本级用字 4 个：北南阳落",
       "path": "readings[0]"
     },
     {
-      "char": "要",
+      "char": "观",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yào 的词语和例句超出本级用字 3 个：紧重需",
-      "path": "readings[0]"
+      "message": "读音 guàn 的词语和例句超出本级用字 4 个：楼台座顶",
+      "path": "readings[1]"
     },
     {
-      "char": "视",
+      "char": "角",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shì 的词语和例句超出本级用字 4 个：力重轻每",
-      "path": "readings[0]"
-    },
-    {
-      "char": "觉",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jué 的词语和例句超出本级用字 4 个：感发已经",
+      "message": "读音 jiǎo 的词语和例句超出本级用字 4 个：落纸画另",
       "path": "readings[0]"
     },
     {
       "char": "角",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiǎo 的词语和例句超出本级用字 3 个：度落另",
-      "path": "readings[0]"
-    },
-    {
-      "char": "角",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jué 的词语和例句超出本级用字 3 个：逐配部",
+      "message": "读音 jué 的词语和例句超出本级用字 4 个：逐配演轻",
       "path": "readings[1]"
     },
     {
@@ -3787,17 +4676,52 @@
       "path": "readings[1]"
     },
     {
-      "char": "让",
+      "char": "计",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ràng 的词语和例句超出本级用字 6 个：转退算把原则",
+      "message": "读音 jì 的词语和例句超出本级用字 3 个：估预旅",
       "path": "readings[0]"
     },
     {
-      "char": "词",
+      "char": "议",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 cí 的词语和例句超出本级用字 3 个：典汇首",
+      "message": "读音 yì 的词语和例句超出本级用字 3 个：午闻网",
+      "path": "readings[0]"
+    },
+    {
+      "char": "记",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jì 的词语和例句超出本级用字 4 个：忘笔课字",
+      "path": "readings[0]"
+    },
+    {
+      "char": "论",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lùn 的词语和例句超出本级用字 3 个：讨错误",
+      "path": "readings[0]"
+    },
+    {
+      "char": "设",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 shè 的词语和例句超出本级用字 4 个：施园善健",
+      "path": "readings[0]"
+    },
+    {
+      "char": "证",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhèng 的词语和例句超出本级用字 3 个：签绩努",
+      "path": "readings[0]"
+    },
+    {
+      "char": "话",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 huà 的词语和例句超出本级用字 4 个：笑课随妈",
       "path": "readings[0]"
     },
     {
@@ -3808,122 +4732,122 @@
       "path": "readings[0]"
     },
     {
-      "char": "语",
+      "char": "贝",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yǔ 的词语和例句超出本级用字 3 个：言英重",
+      "message": "读音 bèi 的词语和例句超出本级用字 3 个：壳蒂尔",
       "path": "readings[0]"
     },
     {
-      "char": "读",
+      "char": "走",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dú 的词语和例句超出本级用字 6 个：阅朗音每增长",
+      "message": "读音 zǒu 的词语和例句超出本级用字 4 个：校吃早饭",
       "path": "readings[0]"
     },
     {
-      "char": "谢",
+      "char": "越",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiè 的词语和例句超出本级用字 4 个：感绝向帮",
-      "path": "readings[0]"
-    },
-    {
-      "char": "贵",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 guì 的词语和例句超出本级用字 4 个：重宝昂族",
-      "path": "readings[0]"
-    },
-    {
-      "char": "超",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 chāo 的词语和例句超出本级用字 3 个：过级数",
-      "path": "readings[0]"
-    },
-    {
-      "char": "跑",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 pǎo 的词语和例句超出本级用字 3 个：奔员练",
+      "message": "读音 yuè 的词语和例句超出本级用字 7 个：超穿断绩河树林",
       "path": "readings[0]"
     },
     {
       "char": "车",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 chē 的词语和例句超出本级用字 3 个：汽站送",
+      "message": "读音 chē 的词语和例句超出本级用字 5 个：汽站爸送校",
+      "path": "readings[0]"
+    },
+    {
+      "char": "转",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhuàn 的词语和例句超出本级用字 6 个：悠晕轻钥匙街",
+      "path": "readings[1]"
+    },
+    {
+      "char": "边",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 biān 的词语和例句超出本级用字 3 个：旁雪校",
       "path": "readings[0]"
     },
     {
       "char": "运",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yùn 的词语和例句超出本级用字 3 个：祝又奖",
+      "message": "读音 yùn 的词语和例句超出本级用字 4 个：祝考试奖",
       "path": "readings[0]"
     },
     {
       "char": "还",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huán 的词语和例句超出本级用字 6 个：归图馆把借笔",
+      "message": "读音 huán 的词语和例句超出本级用字 5 个：归钱馆借笔",
       "path": "readings[1]"
     },
     {
-      "char": "远",
+      "char": "适",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yuǎn 的词语和例句超出本级用字 3 个：村育练",
+      "message": "读音 shì 的词语和例句超出本级用字 3 个：舒双鞋",
       "path": "readings[0]"
     },
     {
-      "char": "送",
+      "char": "选",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 sòng 的词语和例句超出本级用字 3 个：发尽城",
-      "path": "readings[0]"
-    },
-    {
-      "char": "遍",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 biàn 的词语和例句超出本级用字 4 个：普布叶整",
-      "path": "readings[0]"
-    },
-    {
-      "char": "道",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 dào 的词语和例句超出本级用字 3 个：路理歉",
+      "message": "读音 xuǎn 的词语和例句超出本级用字 3 个：择跑适",
       "path": "readings[0]"
     },
     {
       "char": "都",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dū 的词语和例句超出本级用字 5 个：首座繁华心",
+      "message": "读音 dū 的词语和例句超出本级用字 4 个：首座繁华",
       "path": "readings[1]"
+    },
+    {
+      "char": "酸",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 suān 的词语和例句超出本级用字 5 个：辛甜苦辣尝",
+      "path": "readings[0]"
+    },
+    {
+      "char": "采",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cǎi 的词语和例句超出本级用字 4 个：访购措施",
+      "path": "readings[0]"
     },
     {
       "char": "里",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lǐ 的词语和例句超出本级用字 3 个：屋暖离",
+      "message": "读音 lǐ 的词语和例句超出本级用字 4 个：哪屋暖校",
       "path": "readings[0]"
     },
     {
-      "char": "钟",
+      "char": "重",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhōng 的词语和例句超出本级用字 4 个：表头闹等",
+      "message": "读音 zhòng 的词语和例句超出本级用字 5 个：沉保护环境",
       "path": "readings[0]"
     },
     {
-      "char": "钱",
+      "char": "重",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 qián 的词语和例句超出本级用字 3 个：金花价",
+      "message": "读音 chóng 的词语和例句超出本级用字 4 个：复课读遍",
+      "path": "readings[1]"
+    },
+    {
+      "char": "铁",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tiě 的词语和例句超出本级用字 3 个：站坐校",
       "path": "readings[0]"
     },
     {
@@ -3937,119 +4861,133 @@
       "char": "长",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zhǎng 的词语和例句超出本级用字 4 个：成树阳光",
+      "message": "读音 zhǎng 的词语和例句超出本级用字 4 个：弟树阳光",
       "path": "readings[1]"
     },
     {
       "char": "问",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wèn 的词语和例句超出本级用字 3 个：访答站",
+      "message": "读音 wèn 的词语和例句超出本级用字 6 个：请访师答站哪",
       "path": "readings[0]"
     },
     {
       "char": "间",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 jiàn 的词语和例句超出本级用字 7 个：隔接隙消棵树远",
+      "message": "读音 jiān 的词语和例句超出本级用字 3 个：房宝贵",
+      "path": "readings[0]"
+    },
+    {
+      "char": "间",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiàn 的词语和例句超出本级用字 7 个：隔隙消息棵树远",
       "path": "readings[1]"
     },
     {
-      "char": "阴",
+      "char": "除",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yīn 的词语和例句超出本级用字 6 个：历性暗深又灯",
+      "message": "读音 chú 的词语和例句超出本级用字 4 个：扫迟末净",
       "path": "readings[0]"
     },
     {
-      "char": "阿",
+      "char": "难",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ā 的词语和例句超出本级用字 4 个：尔及拉伯",
-      "path": "readings[0]"
-    },
-    {
-      "char": "阿",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 ē 的词语和例句超出本级用字 5 个：执官性格值",
+      "message": "读音 nàn 的词语和例句超出本级用字 4 个：遇困灾故",
       "path": "readings[1]"
     },
     {
-      "char": "雨",
+      "char": "集",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yǔ 的词语和例句超出本级用字 4 个：伞别忘带",
+      "message": "读音 jí 的词语和例句超出本级用字 3 个：注邮票",
       "path": "readings[0]"
     },
     {
-      "char": "雪",
+      "char": "需",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xuě 的词语和例句超出本级用字 3 个：花冬堆",
+      "message": "读音 xū 的词语和例句超出本级用字 6 个：急汉语区药品",
+      "path": "readings[0]"
+    },
+    {
+      "char": "青",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 qīng 的词语和例句超出本级用字 3 个：春睐留",
       "path": "readings[0]"
     },
     {
       "char": "非",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 fēi 的词语和例句超出本级用字 4 个：但除否则",
+      "message": "读音 fēi 的词语和例句超出本级用字 4 个：除雨否则",
       "path": "readings[0]"
     },
     {
-      "char": "题",
+      "char": "面",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 tí 的词语和例句超出本级用字 4 个：目标完难",
+      "message": "读音 miàn 的词语和例句超出本级用字 3 个：桌早吃",
       "path": "readings[0]"
     },
     {
-      "char": "颜",
+      "char": "音",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yán 的词语和例句超出本级用字 3 个：料容美",
+      "message": "读音 yīn 的词语和例句超出本级用字 6 个：乐语喜欢消息",
       "path": "readings[0]"
     },
     {
-      "char": "飞",
+      "char": "须",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 fēi 的词语和例句超出本级用字 3 个：行放鸟",
+      "message": "读音 xū 的词语和例句超出本级用字 8 个：无终馆请读考试复",
       "path": "readings[0]"
     },
     {
-      "char": "饿",
+      "char": "领",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 è 的词语和例句超出本级用字 3 个：饥死严",
+      "message": "读音 lǐng 的词语和例句超出本级用字 4 个：域修台裹",
+      "path": "readings[0]"
+    },
+    {
+      "char": "马",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 mǎ 的词语和例句超出本级用字 4 个：黑骑请室",
+      "path": "readings[0]"
+    },
+    {
+      "char": "验",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yàn 的词语和例句超出本级用字 3 个：丰富村",
       "path": "readings[0]"
     },
     {
       "char": "高",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 gāo 的词语和例句超出本级用字 4 个：度山长座",
+      "message": "读音 gāo 的词语和例句超出本级用字 3 个：兴度座",
       "path": "readings[0]"
     },
     {
       "char": "鱼",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yú 的词语和例句超出本级用字 5 个：钓鲨鲤鳄河",
+      "message": "读音 yú 的词语和例句超出本级用字 4 个：钓鲨鲤鳄",
       "path": "readings[0]"
     },
     {
-      "char": "鸟",
+      "char": "龙",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 niǎo 的词语和例句超出本级用字 3 个：巢类树",
-      "path": "readings[0]"
-    },
-    {
-      "char": "黑",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 hēi 的词语和例句超出本级用字 3 个：板入统",
+      "message": "读音 lóng 的词语和例句超出本级用字 4 个：恐沙浪费",
       "path": "readings[0]"
     }
   ]

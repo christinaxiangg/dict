@@ -7,7 +7,7 @@ test.describe('单字页', () => {
     const fontSize = await page.locator('.char-hero__glyph').evaluate((el) => parseFloat(getComputedStyle(el).fontSize))
     expect(fontSize).toBeGreaterThanOrEqual(96)
     await expect(page.locator('.char-hero__pinyin')).toHaveText('xíng')
-    await expect(page.locator('.char-hero__tags')).toContainText('3 级')
+    await expect(page.locator('.char-hero__tags')).toContainText('1 级')
     await expect(page.locator('.char-hero__tags')).toContainText('部首 彳')
     await expect(page.locator('.char-hero__tags')).toContainText('6 画')
     await expect(page.locator('.char-hero__reviewed')).toContainText('内容已审核')

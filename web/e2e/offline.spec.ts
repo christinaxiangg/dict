@@ -99,7 +99,7 @@ test.describe('离线与 PWA 缓存', () => {
     const levelCards = page.locator('.level-card')
     await expect(levelCards).toHaveCount(7)
     await expect(levelCards.first()).toContainText('1 级')
-    await expect(levelCards.first()).toContainText('共 246 字')
+    await expect(levelCards.first()).toContainText('共 300 字')
 
     // 拼音搜索只依赖索引，断网也能查
     await page.getByRole('combobox', { name: '搜索汉字或拼音' }).fill('hao3')

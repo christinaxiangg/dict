@@ -2,6 +2,17 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的基本格式，版本号遵循语义化版本。日期格式为 `YYYY-MM-DD`。
 
+## [0.4.0] - 2026-12-19
+
+按学习顺序重排分级，并增加基本字覆盖检查。
+
+### 新增
+
+- `scripts/relevel.py`：综合基础字频层级、HSK 级别、真实语料字频与笔画数，将 3500 字重排为 1–6 级各 300 字（共 1800 字），其余 1700 字为 ext；原 HSK 级别保留在 `hskBand`。
+- `scripts/check_basics.py`：检查核心常用字、最常用 500 字及语料高频字是否遗漏或落在 ext。
+- `data/source/learning-levels.json` 与 `level-decisions.md` 记录新的分级规则与各级别字数。
+- 前端分级说明更新为“每级 300 字、学完六级认识 1800 字”。
+
 ## [0.3.5] - 2026-12-19
 
 加强停止脚本：同时处理 Python 静态服务与 Vite 开发服务，并检查 5173–5175 端口。
