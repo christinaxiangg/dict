@@ -76,26 +76,41 @@ def phonetic_similar(char: str, phonetic: str) -> bool:
     )
 
 
-def load_phonetics() -> dict[str, str]:
-    """从 makemeahanzi 分解数据读取形声字声旁，并过滤掉读音无关的误标。"""
+IDS_OPERATORS = set("⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻？")
+
+
+def infer_phonetic(char: str, decomposition: str, valid_chars: set[str]) -> str:
+    """上游未标声旁时，从分解部件中找现代读音完全相同的一级字作为声旁。"""
+    for part in decomposition:
+        if part in IDS_OPERATORS or part == char or part not in valid_chars:
+            continue
+        if any(strip_tone(a) == strip_tone(b) for a in _py_variants(char) for b in _py_variants(part)):
+            return part
+    return ""
+
+
+def load_phonetics(valid_chars: set[str] | None = None) -> dict[str, str]:
+    """从 makemeahanzi 分解数据读取声旁，并过滤掉读音无关的误标。"""
     path = RAW_DIR / "upstream" / "makemeahanzi_dictionary.txt"
     result: dict[str, str] = {}
     if not path.exists():
         return result
+    valid_chars = valid_chars or set()
     with path.open(encoding="utf-8") as f:
         for line in f:
             try:
                 item = json.loads(line)
             except json.JSONDecodeError:
                 continue
+            char = item["character"]
             etymology = item.get("etymology") or {}
             phonetic = str(etymology.get("phonetic") or "")
-            if (
-                etymology.get("type") == "pictophonetic"
-                and phonetic
-                and phonetic_similar(item["character"], phonetic)
-            ):
-                result[item["character"]] = phonetic
+            if etymology.get("type") == "pictophonetic" and phonetic and phonetic_similar(char, phonetic):
+                result[char] = phonetic
+                continue
+            inferred = infer_phonetic(char, str(item.get("decomposition", "")), valid_chars)
+            if inferred:
+                result[char] = inferred
     return result
 
 
@@ -263,7 +278,7 @@ def main() -> None:
     catalog = load_catalog()
     catalog_by_char = {c["char"]: c for c in catalog["chars"]}
     entries = load_char_files()
-    phonetics = load_phonetics()
+    phonetics = load_phonetics(set(catalog_by_char))
     published: dict[str, dict[str, Any]] = {}
     for ch, e in entries.items():
         if e.get("status") == "published" and not is_placeholder(e):

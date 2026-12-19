@@ -57,6 +57,12 @@ test.describe('单字页', () => {
     await page.goto(`/#/char/${encodeURIComponent('燃')}`)
     await expect(page.locator('.char-hero__tags')).toContainText('声旁 然')
 
+    // 上游未标注时，从分解部件中推断读音一致的声旁
+    await page.goto(`/#/char/${encodeURIComponent('机')}`)
+    await expect(page.locator('.char-hero__tags')).toContainText('声旁 几')
+    await page.getByRole('link', { name: '声旁 几，查看这个字' }).click()
+    await expect(page).toHaveURL(/#\/char\/(%E5%87%A0|几)/)
+
     // makemeahanzi 把“赛”的声旁误标为“宀”，读音无关，应过滤掉
     await page.goto(`/#/char/${encodeURIComponent('赛')}`)
     await expect(page.locator('.char-hero__tags')).not.toContainText('声旁')
