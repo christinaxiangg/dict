@@ -37,7 +37,9 @@ from common import (
     load_json,
     write_if_changed,
 )
-from pinyin_util import annotate
+from pypinyin import Style, pinyin as pypinyin
+
+from pinyin_util import annotate, clean, strip_tone
 from validate import is_placeholder, run_validation
 
 INDEX_VERSION = 1
@@ -48,8 +50,34 @@ def hex_of(ch: str) -> str:
     return f"{ord(ch):04x}"
 
 
+def _py_variants(ch: str) -> list[str]:
+    return [clean(x) for row in pypinyin(ch, style=Style.TONE, heteronym=True) for x in row]
+
+
+def _py_part_variants(ch: str, style: Style) -> list[str]:
+    return [clean(row[0]) for row in pypinyin(ch, style=style, heteronym=True) if row]
+
+
+def phonetic_similar(char: str, phonetic: str) -> bool:
+    """只展示现代读音仍有明显关联的声旁，避免把无关部件误标为声旁。"""
+    if len(char) != 1 or len(phonetic) != 1:
+        return False
+    char_pys, ph_pys = _py_variants(char), _py_variants(phonetic)
+    if not char_pys or not ph_pys:
+        return False
+    if any(strip_tone(a) == strip_tone(b) for a in char_pys for b in ph_pys):
+        return True
+    if any(a and b and a == b for a in _py_part_variants(char, Style.INITIALS) for b in _py_part_variants(phonetic, Style.INITIALS)):
+        return True
+    return any(
+        a and b and strip_tone(a) == strip_tone(b)
+        for a in _py_part_variants(char, Style.FINALS)
+        for b in _py_part_variants(phonetic, Style.FINALS)
+    )
+
+
 def load_phonetics() -> dict[str, str]:
-    """从 makemeahanzi 分解数据读取形声字声旁（上游文件缺失时返回空表）。"""
+    """从 makemeahanzi 分解数据读取形声字声旁，并过滤掉读音无关的误标。"""
     path = RAW_DIR / "upstream" / "makemeahanzi_dictionary.txt"
     result: dict[str, str] = {}
     if not path.exists():
@@ -61,8 +89,13 @@ def load_phonetics() -> dict[str, str]:
             except json.JSONDecodeError:
                 continue
             etymology = item.get("etymology") or {}
-            if etymology.get("type") == "pictophonetic" and etymology.get("phonetic"):
-                result[item["character"]] = str(etymology["phonetic"])
+            phonetic = str(etymology.get("phonetic") or "")
+            if (
+                etymology.get("type") == "pictophonetic"
+                and phonetic
+                and phonetic_similar(item["character"], phonetic)
+            ):
+                result[item["character"]] = phonetic
     return result
 
 

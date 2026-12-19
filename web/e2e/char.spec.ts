@@ -56,6 +56,10 @@ test.describe('单字页', () => {
 
     await page.goto(`/#/char/${encodeURIComponent('燃')}`)
     await expect(page.locator('.char-hero__tags')).toContainText('声旁 然')
+
+    // makemeahanzi 把“赛”的声旁误标为“宀”，读音无关，应过滤掉
+    await page.goto(`/#/char/${encodeURIComponent('赛')}`)
+    await expect(page.locator('.char-hero__tags')).not.toContainText('声旁')
   })
 
   test('主菜单在单字页可用：跳转板块、键盘关闭、打开设置', async ({ page }) => {
