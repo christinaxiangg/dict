@@ -51,7 +51,7 @@ test.describe('无障碍自动检查（axe-core）', () => {
     await expectNoCriticalAxe(page, '单字页 行')
 
     await page.goto(`/#/char/${encodeURIComponent('丁')}`)
-    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
+    await expect(page.locator('.char-hero__reviewed')).toContainText('内容自动生成，未经人工审核')
     await expectNoCriticalAxe(page, '单字页 丁（自动生成）')
   })
 

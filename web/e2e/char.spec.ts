@@ -140,8 +140,7 @@ test.describe('单字页', () => {
     await pop.getByRole('button', { name: '查看详情' }).click()
     await expect(page).toHaveURL(/#\/char\/(%E9%93%B6|银)/)
     await expect(page.locator('.char-hero__glyph')).toHaveText('银')
-    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
-    await expect(page.locator('.notice-card')).toContainText('未经人工审核')
+    await expect(page.locator('.char-hero__reviewed')).toContainText('内容自动生成，未经人工审核')
   })
 
   test('正文汉字可用键盘回车/空格打开小卡片', async ({ page }) => {
@@ -322,11 +321,10 @@ test.describe('单字页', () => {
     expect(await page.evaluate(() => window.localStorage.getItem('hz-favorites'))).toBe('[]')
   })
 
-  test('自动生成条目显示提示，未收录汉字给出提示', async ({ page }) => {
+  test('自动生成条目显示状态，未收录汉字给出提示', async ({ page }) => {
     await page.goto(`/#/char/${encodeURIComponent('丁')}`)
     await expect(page.locator('.char-hero__glyph')).toHaveText('丁')
-    await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
-    await expect(page.locator('.notice-card')).toContainText('未经人工审核')
+    await expect(page.locator('.char-hero__reviewed')).toContainText('内容自动生成，未经人工审核')
     await expect(page.locator('.char-hero__tags')).toContainText('2 级')
     await expect(page.locator('#reading-panel')).toBeVisible()
     await expect(page.locator('.stroke-card')).toHaveCount(1)
