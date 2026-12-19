@@ -1498,6 +1498,58 @@ button:disabled {
   white-space: nowrap;
 }
 
+/* 单字页主菜单 */
+.char-menu {
+  position: relative;
+  flex: none;
+}
+
+.char-menu__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+}
+
+.char-menu__panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 60;
+  min-width: 168px;
+  padding: 6px;
+  display: grid;
+  gap: 2px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-md, 0 12px 32px rgba(0, 0, 0, 0.16));
+}
+
+.char-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.char-menu__item:hover,
+.char-menu__item:focus-visible {
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+}
+
 .char-page {
   max-width: 860px;
   margin: 0 auto;
@@ -2709,6 +2761,14 @@ button:disabled {
   .topbar-fav {
     width: 44px;
     padding: 0;
+  }
+  .char-menu__label {
+    display: none;
+  }
+  .char-menu__trigger {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
   }
 }
 

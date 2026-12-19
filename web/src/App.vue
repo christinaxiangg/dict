@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { useCatalogStore } from './stores/catalog'
+import { useUiStore } from './stores/ui'
 import AppHeader from './components/AppHeader.vue'
 import BottomNav from './components/BottomNav.vue'
 import SettingsDialog from './components/SettingsDialog.vue'
@@ -10,7 +11,7 @@ import ToastHost from './components/ToastHost.vue'
 
 const route = useRoute()
 const catalog = useCatalogStore()
-const settingsOpen = ref(false)
+const ui = useUiStore()
 const offline = ref(false)
 
 const isCharPage = computed(() => route.name === 'char')
@@ -39,14 +40,14 @@ onBeforeUnmount(() => {
   <div v-if="offline" class="offline-bar" role="status">
     当前离线：打开过的字仍可查看，词语和例句朗读暂不可用。
   </div>
-  <AppHeader v-if="showChrome" :settings-open="settingsOpen" @open-settings="settingsOpen = true" />
+  <AppHeader v-if="showChrome" :settings-open="ui.settingsOpen" @open-settings="ui.openSettings()" />
   <main id="main" tabindex="-1">
     <router-view v-slot="{ Component }">
       <component :is="Component" :key="isCharPage ? String(route.params.char) : undefined" />
     </router-view>
   </main>
   <BottomNav v-if="showChrome" />
-  <SettingsDialog :open="settingsOpen" @close="settingsOpen = false" />
+  <SettingsDialog :open="ui.settingsOpen" @close="ui.closeSettings()" />
   <HanziPopover />
   <ToastHost />
 </template>

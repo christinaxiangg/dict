@@ -21,6 +21,15 @@ export const useUiStore = defineStore('ui', () => {
   const toasts = ref<ToastItem[]>([])
   const toastTimers = new Map<number, number>()
 
+  // 设置弹窗由 AppHeader 与单字页菜单共用
+  const settingsOpen = ref(false)
+  function openSettings(): void {
+    settingsOpen.value = true
+  }
+  function closeSettings(): void {
+    settingsOpen.value = false
+  }
+
   function dismissToast(id: number): void {
     toasts.value = toasts.value.filter((t) => t.id !== id)
     const timer = toastTimers.get(id)
@@ -92,5 +101,17 @@ export const useUiStore = defineStore('ui', () => {
     })
   }
 
-  return { toasts, showToast, dismissToast, popover, triggerEl, openPopover, switchPopoverChar, closePopover }
+  return {
+    toasts,
+    showToast,
+    dismissToast,
+    settingsOpen,
+    openSettings,
+    closeSettings,
+    popover,
+    triggerEl,
+    openPopover,
+    switchPopoverChar,
+    closePopover,
+  }
 })

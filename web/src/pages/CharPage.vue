@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useCatalogStore } from '../stores/catalog'
 import { useSavedStore } from '../stores/saved'
@@ -64,6 +64,64 @@ const audioKey = computed(() => {
 const readingTabCount = computed(() => entry.value?.readings.length ?? 0)
 
 const fromRadical = computed(() => route.query.from === 'radical')
+
+// 单字页主菜单（首页 / 分级 / 部首 / 收藏 / 设置）
+const menuOpen = ref(false)
+const menuRef = ref<HTMLElement | null>(null)
+const menuPanelRef = ref<HTMLElement | null>(null)
+const menuButtonRef = ref<HTMLElement | null>(null)
+const menuLinks = computed(() => [
+  { to: '/', label: '首页', icon: 'home', ariaLabel: '首页' },
+  { to: '/level/1', label: '分级', icon: 'levels', ariaLabel: '分级' },
+  { to: '/radical', label: '部首', icon: 'radical', ariaLabel: '部首' },
+  {
+    to: '/saved',
+    label: saved.favorites.length ? `收藏（${saved.favorites.length}）` : '收藏',
+    icon: 'heart',
+    ariaLabel: saved.favorites.length ? `收藏，${saved.favorites.length} 个` : '收藏',
+  },
+])
+
+function closeMenu(restoreFocus = false): void {
+  if (!menuOpen.value) return
+  menuOpen.value = false
+  if (restoreFocus) {
+    nextTick(() => {
+      try {
+        menuButtonRef.value?.focus({ preventScroll: true })
+      } catch {
+        /* 忽略 */
+      }
+    })
+  }
+}
+
+function toggleMenu(): void {
+  if (menuOpen.value) {
+    closeMenu(true)
+    return
+  }
+  menuOpen.value = true
+  nextTick(() => {
+    menuPanelRef.value?.querySelector<HTMLElement>('[role="menuitem"]')?.focus({ preventScroll: true })
+  })
+}
+
+function onMenuKeydown(ev: KeyboardEvent): void {
+  if (ev.key === 'Escape') {
+    ev.preventDefault()
+    ev.stopPropagation()
+    closeMenu(true)
+  }
+}
+
+function onDocumentPointerDown(ev: PointerEvent): void {
+  if (menuOpen.value && menuRef.value && !menuRef.value.contains(ev.target as Node)) closeMenu()
+}
+
+onMounted(() => {
+  document.addEventListener('pointerdown', onDocumentPointerDown)
+})
 
 const browseList = computed<IndexChar[]>(() => {
   if (!catalog.loaded || !item.value) return []
@@ -167,6 +225,7 @@ function initReadingFromRoute(): void {
 
 async function loadEntry(): Promise<void> {
   const seq = ++loadSeq
+  closeMenu()
   entry.value = null
   entryError.value = ''
   entryErrorDetail.value = ''
@@ -286,6 +345,7 @@ const issueHref = computed(
 
 onBeforeUnmount(() => {
   loadSeq++
+  document.removeEventListener('pointerdown', onDocumentPointerDown)
   stopAudio()
   stopSpeaking()
 })
@@ -324,6 +384,51 @@ onBeforeUnmount(() => {
           <AppIcon :name="isFav ? 'heart-filled' : 'heart'" :size="18" />
           <span class="topbar-fav__text">{{ isFav ? '已收藏' : '收藏' }}</span>
         </button>
+        <div ref="menuRef" class="char-menu">
+          <button
+            ref="menuButtonRef"
+            type="button"
+            class="btn btn-sm btn-ghost char-menu__trigger"
+            :aria-expanded="menuOpen"
+            aria-haspopup="menu"
+            aria-label="打开主菜单"
+            @click="toggleMenu"
+          >
+            <AppIcon name="menu" :size="20" />
+            <span class="char-menu__label">菜单</span>
+          </button>
+          <div
+            v-if="menuOpen"
+            ref="menuPanelRef"
+            class="char-menu__panel"
+            role="menu"
+            aria-label="主菜单"
+            @keydown="onMenuKeydown"
+          >
+            <router-link
+              v-for="link in menuLinks"
+              :key="link.to"
+              :to="link.to"
+              role="menuitem"
+              class="char-menu__item"
+              :aria-label="link.ariaLabel"
+              @click="closeMenu()"
+            >
+              <AppIcon :name="link.icon" :size="18" />
+              <span>{{ link.label }}</span>
+            </router-link>
+            <button
+              type="button"
+              role="menuitem"
+              class="char-menu__item"
+              aria-label="打开设置"
+              @click="ui.openSettings(); closeMenu()"
+            >
+              <AppIcon name="settings" :size="18" />
+              <span>设置</span>
+            </button>
+          </div>
+        </div>
       </div>
     </header>
 

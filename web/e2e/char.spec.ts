@@ -45,6 +45,35 @@ test.describe('单字页', () => {
     await expect(page.locator('.pager')).toContainText('下一个')
   })
 
+  test('主菜单在单字页可用：跳转板块、键盘关闭、打开设置', async ({ page }) => {
+    await page.goto(`/#/char/${encodeURIComponent('好')}`)
+    const trigger = page.getByRole('button', { name: '打开主菜单' })
+    await expect(trigger).toBeVisible()
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    await trigger.click()
+    const menu = page.getByRole('menu', { name: '主菜单' })
+    await expect(menu).toBeVisible()
+    await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+    for (const name of ['首页', '分级', '部首', '收藏', '打开设置']) {
+      await expect(menu.getByRole('menuitem', { name })).toBeVisible()
+    }
+
+    // Esc 关闭并把焦点还给菜单按钮
+    await page.keyboard.press('Escape')
+    await expect(menu).toBeHidden()
+    await expect(trigger).toBeFocused()
+
+    await trigger.click()
+    await menu.getByRole('menuitem', { name: '分级' }).click()
+    await expect(page).toHaveURL(/#\/level\/1/)
+
+    // 设置也能从单字页菜单打开
+    await page.goto(`/#/char/${encodeURIComponent('好')}`)
+    await page.getByRole('button', { name: '打开主菜单' }).click()
+    await page.getByRole('menuitem', { name: '打开设置' }).click()
+    await expect(page.getByRole('dialog', { name: '设置' })).toBeVisible()
+  })
+
   test('点击正文里的汉字打开小卡片，可切换同部首字、Esc 关闭并归还焦点', async ({ page }) => {
     await page.goto(`/#/char/${encodeURIComponent('行')}`)
     await expect(page.locator('.char-hero__glyph')).toHaveText('行')
