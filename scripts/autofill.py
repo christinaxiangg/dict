@@ -20,12 +20,13 @@ import argparse
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 from typing import Any
 
+import jieba
 import yaml
 from opencc import OpenCC
 from pypinyin import pinyin as py_pinyin
@@ -62,8 +63,13 @@ PUNCT_OK = set("，。！？、；：")
 BAD_PATTERN = re.compile(r"[A-Za-z0-9０-９]")
 BANNED_MEANING = (
     "同本义", "本义", "象形", "指事", "会意", "形声", "假借", "转注", "——", "参见", "详见",
-    "古书", "古同", "姓。", "一说", "方言", "旧时",
+    "古书", "古同", "姓。", "一说", "方言", "旧时", "甲骨", "金文", "小篆", "字形", "字亦作",
+    "亦作", "相传", "参阅", "《", "死亡", "打架", "政治", "爆炸", "佛教", "道教", "宗教",
+    "杀人", "杀害", "自杀", "赌博", "殴打",
 )
+# 开源词典中偏文言/冷僻的解释与词语，自动选词时降权
+ARCHAIC_STRONG = ("《", "参阅", "相传", "本义", "古", "唐", "宋", "汉", "旧", "州名", "人名", "姓氏")
+ARCHAIC_MILD = ("犹", "谓", "引申", "即", "指", "专")
 # 目录中少量拼音来自上游字库的明显错字，按常见读音纠正。
 READING_OVERRIDES = {
     "们": ["men"],
@@ -92,6 +98,7 @@ class WordCandidate:
     explanation: str = ""
     level_order: int = 7
     pos: str = ""
+    count: int = 1
 
     @property
     def key(self) -> str:
@@ -124,8 +131,10 @@ class Generator:
         self.overrides = self._load_overrides()
         self.word_index: dict[str, list[WordCandidate]] = defaultdict(list)
         self.sentence_index: dict[str, list[SentenceCandidate]] = defaultdict(list)
+        self.corpus_counts: dict[str, Counter[str]] = defaultdict(Counter)
         self._index_words()
         self._index_sentences()
+        self._build_corpus_words()
         self.used_sentences: set[str] = set()
 
     # ---------- 数据加载 ----------
@@ -234,6 +243,38 @@ class Generator:
         return text
 
     # ---------- 建立索引 ----------
+    def _count_corpus_words(self, text: str) -> None:
+        """从真实语料中统计常用词，用于替换词典里的冷僻词例。"""
+        for token in jieba.cut(text):
+            if not (2 <= len(token) <= 4 and all(c in self.level1 for c in token)):
+                continue
+            chars = set(token) & self.scope
+            if not chars:
+                continue
+            py = self._annotate_default(token)
+            if len(py) != len(token) or any(v is None for v in py):
+                continue
+            values = [clean(str(v)) for v in py]
+            for ch in chars:
+                idx = list(token).index(ch)
+                if is_valid_syllable(values[idx]):
+                    self.corpus_counts[ch][token] += 1
+
+    def _build_corpus_words(self) -> None:
+        for ch, counts in self.corpus_counts.items():
+            for text, count in counts.most_common():
+                py = self._annotate_default(text)
+                if len(py) != len(text) or any(v is None for v in py):
+                    continue
+                self.word_index[ch].append(
+                    WordCandidate(
+                        text=text,
+                        py=[clean(str(v)) for v in py],
+                        source="corpus",
+                        count=count,
+                    )
+                )
+
     def _index_words(self) -> None:
         for w in self.hsk_words:
             text = str(w.get("hanzi", "")).strip()
@@ -303,6 +344,7 @@ class Generator:
             text = str(w.get("example_zh", "")).strip()
             if not self._safe_text(text) or not self._sentence_ok(text):
                 continue
+            self._count_corpus_words(text)
             word = str(w.get("hanzi", "")).strip()
             if not (2 <= len(word) <= 4 and word in text):
                 continue
@@ -325,6 +367,7 @@ class Generator:
             text = str(item.get("hanzi", "")).strip()
             if not self._safe_text(text) or not self._sentence_ok(text):
                 continue
+            self._count_corpus_words(text)
             py = self._syllables_numbered(str(item.get("pinyinNumbered", "")))
             if len(py) != len(self._hanzi(text)):
                 continue
@@ -376,6 +419,7 @@ class Generator:
                 text = converter.convert(parts[2]).strip()
                 if not self._safe_text(text) or not self._sentence_ok(text):
                     continue
+                self._count_corpus_words(text)
                 annotated = self._annotate_default(text)
                 score = 15 + len(self._hanzi(text))
                 for c in set(self._hanzi(text)) & self.scope:
@@ -517,11 +561,23 @@ class Generator:
                 score += max(0, 8 - w.level_order)
                 if w.pos and any(k in w.pos for k in ("名", "动", "形")):
                     score += 4
+            elif w.source == "corpus":
+                # 真实语料中统计到的现代常用词，优先于词典冷僻词
+                score += 32 + min(w.count, 12)
             else:
                 score += 15
+                exp = w.explanation
+                for marker in ARCHAIC_STRONG:
+                    if marker in exp:
+                        score -= 12
+                for marker in ARCHAIC_MILD:
+                    if marker in exp:
+                        score -= 4
+                if len(exp) > 25:
+                    score -= 5
             score += max(0, 5 - len(w.text))
-            # 优先词语本身有例句
-            if any(w.text in s.words for s in self.sentence_index.get(char, [])):
+            # 优先词语本身出现在例句中
+            if any(w.text in s.words or w.text in s.text for s in self.sentence_index.get(char, [])):
                 score += 6
             # 避免过多超级别用字
             over = 0
@@ -580,6 +636,10 @@ class Generator:
             seen.add(s)
             clauses.append(s)
 
+        # 先取所选词语的解释，通常比单字条目的字源说明更现代
+        for w in words:
+            for part in re.split(r"[。；;]+", w.explanation):
+                add(part, 10)
         detail = self.detail.get(char, {})
         for p in detail.get("pronunciations", []):
             pry = clean(str(p.get("pinyin", "")))
@@ -587,10 +647,7 @@ class Generator:
                 continue
             for exp in p.get("explanations", []):
                 for part in re.split(r"[。；;]+", str(exp.get("content", ""))):
-                    add(part, 10)
-        for w in words:
-            for part in re.split(r"[。；;]+", w.explanation):
-                add(part, 5)
+                    add(part, 5)
         for raw in (self.overrides.get(char, {}).get("meanings", []) or []):
             add(str(raw), 30)
         return clauses[:3]

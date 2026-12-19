@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:14:52+00:00",
+  "generatedAt": "2026-12-19T14:13:10+00:00",
   "scope": {
     "chars": null,
     "levels": null,
@@ -22,13 +22,13 @@
     "issues": {
       "block_build": 0,
       "block_publish": 0,
-      "warning": 775
+      "warning": 574
     },
     "byRule": {
-      "warning:circular_two_hop": 256,
-      "warning:duplicate_content": 268,
+      "warning:circular_two_hop": 247,
+      "warning:duplicate_content": 89,
       "warning:strokes_mismatch": 4,
-      "warning:superlevel": 247
+      "warning:superlevel": 234
     },
     "blockingBuild": false,
     "passed": true
@@ -112,13 +112,6 @@
       "path": "meanings"
     },
     {
-      "char": "乐",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“乐”的释义含“愉”，“愉”的释义含“乐”",
-      "path": "meanings"
-    },
-    {
       "char": "书",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -175,13 +168,6 @@
       "path": "meanings"
     },
     {
-      "char": "仓",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“仓”的释义含“匆”，“匆”的释义含“仓”",
-      "path": "meanings"
-    },
-    {
       "char": "付",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -200,6 +186,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“以”的释义含“或”，“或”的释义含“以”",
+      "path": "meanings"
+    },
+    {
+      "char": "价",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“价”的释义含“贾”，“贾”的释义含“价”",
       "path": "meanings"
     },
     {
@@ -280,13 +273,6 @@
       "path": "meanings"
     },
     {
-      "char": "共",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“共”的释义含“拱”，“拱”的释义含“共”",
-      "path": "meanings"
-    },
-    {
       "char": "关",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -298,6 +284,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“兴”的释义含“喜”，“喜”的释义含“兴”",
+      "path": "meanings"
+    },
+    {
+      "char": "兵",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“兵”的释义含“卒”，“卒”的释义含“兵”",
       "path": "meanings"
     },
     {
@@ -322,13 +315,6 @@
       "path": "meanings"
     },
     {
-      "char": "刃",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“刃”的释义含“剑”，“剑”的释义含“刃”",
-      "path": "meanings"
-    },
-    {
       "char": "分",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -336,10 +322,10 @@
       "path": "meanings"
     },
     {
-      "char": "分",
+      "char": "削",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“分”的释义含“把”，“把”的释义含“分”",
+      "message": "二跳循环释义：“削”的释义含“峭”，“峭”的释义含“削”",
       "path": "meanings"
     },
     {
@@ -361,6 +347,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“勺”的释义含“舀”，“舀”的释义含“勺”",
+      "path": "meanings"
+    },
+    {
+      "char": "包",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“包”的释义含“裹”，“裹”的释义含“包”",
       "path": "meanings"
     },
     {
@@ -388,6 +381,13 @@
       "char": "匿",
       "rule": "circular_two_hop",
       "severity": "warning",
+      "message": "二跳循环释义：“匿”的释义含“藏”，“藏”的释义含“匿”",
+      "path": "meanings"
+    },
+    {
+      "char": "匿",
+      "rule": "circular_two_hop",
+      "severity": "warning",
       "message": "二跳循环释义：“匿”的释义含“隐”，“隐”的释义含“匿”",
       "path": "meanings"
     },
@@ -403,6 +403,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“卜”的释义含“占”，“占”的释义含“卜”",
+      "path": "meanings"
+    },
+    {
+      "char": "卜",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“卜”的释义含“卦”，“卦”的释义含“卜”",
       "path": "meanings"
     },
     {
@@ -434,6 +441,13 @@
       "path": "meanings"
     },
     {
+      "char": "取",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“取”的释义含“娶”，“娶”的释义含“取”",
+      "path": "meanings"
+    },
+    {
       "char": "变",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -445,13 +459,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“叫”的释义含“呼”，“呼”的释义含“叫”",
-      "path": "meanings"
-    },
-    {
-      "char": "叫",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“叫”的释义含“喊”，“喊”的释义含“叫”",
       "path": "meanings"
     },
     {
@@ -483,10 +490,17 @@
       "path": "meanings"
     },
     {
-      "char": "喊",
+      "char": "咸",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“喊”的释义含“嚷”，“嚷”的释义含“喊”",
+      "message": "二跳循环释义：“咸”的释义含“感”，“感”的释义含“咸”",
+      "path": "meanings"
+    },
+    {
+      "char": "嗅",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“嗅”的释义含“鼻”，“鼻”的释义含“嗅”",
       "path": "meanings"
     },
     {
@@ -567,10 +581,24 @@
       "path": "meanings"
     },
     {
+      "char": "天",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“天”的释义含“夜”，“夜”的释义含“天”",
+      "path": "meanings"
+    },
+    {
       "char": "头",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“头”的释义含“端”，“端”的释义含“头”",
+      "path": "meanings"
+    },
+    {
+      "char": "奇",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“奇”的释义含“诡”，“诡”的释义含“奇”",
       "path": "meanings"
     },
     {
@@ -665,13 +693,6 @@
       "path": "meanings"
     },
     {
-      "char": "州",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“州”的释义含“洲”，“洲”的释义含“州”",
-      "path": "meanings"
-    },
-    {
       "char": "巢",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -683,13 +704,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“巨”的释义含“距”，“距”的释义含“巨”",
-      "path": "meanings"
-    },
-    {
-      "char": "巩",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“巩”的释义含“恐”，“恐”的释义含“巩”",
       "path": "meanings"
     },
     {
@@ -728,13 +742,6 @@
       "path": "meanings"
     },
     {
-      "char": "康",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“康”的释义含“糠”，“糠”的释义含“康”",
-      "path": "meanings"
-    },
-    {
       "char": "建",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -753,13 +760,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“异”的释义含“怪”，“怪”的释义含“异”",
-      "path": "meanings"
-    },
-    {
-      "char": "弗",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“弗”的释义含“拂”，“拂”的释义含“弗”",
       "path": "meanings"
     },
     {
@@ -791,10 +791,10 @@
       "path": "meanings"
     },
     {
-      "char": "忌",
+      "char": "彩",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“忌”的释义含“嫉”，“嫉”的释义含“忌”",
+      "message": "二跳循环释义：“彩”的释义含“颜”，“颜”的释义含“彩”",
       "path": "meanings"
     },
     {
@@ -861,20 +861,6 @@
       "path": "meanings"
     },
     {
-      "char": "扎",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“扎”的释义含“捆”，“捆”的释义含“扎”",
-      "path": "meanings"
-    },
-    {
-      "char": "扒",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“扒”的释义含“挖”，“挖”的释义含“扒”",
-      "path": "meanings"
-    },
-    {
       "char": "投",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -910,24 +896,10 @@
       "path": "meanings"
     },
     {
-      "char": "拯",
+      "char": "揩",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“拯”的释义含“援”，“援”的释义含“拯”",
-      "path": "meanings"
-    },
-    {
-      "char": "挫",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“挫”的释义含“摧”，“摧”的释义含“挫”",
-      "path": "meanings"
-    },
-    {
-      "char": "掀",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“掀”的释义含“撩”，“撩”的释义含“掀”",
+      "message": "二跳循环释义：“揩”的释义含“擦”，“擦”的释义含“揩”",
       "path": "meanings"
     },
     {
@@ -938,17 +910,17 @@
       "path": "meanings"
     },
     {
+      "char": "收",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“收”的释义含“受”，“受”的释义含“收”",
+      "path": "meanings"
+    },
+    {
       "char": "文",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“文”的释义含“记”，“记”的释义含“文”",
-      "path": "meanings"
-    },
-    {
-      "char": "无",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“无”的释义含“甲”，“甲”的释义含“无”",
       "path": "meanings"
     },
     {
@@ -1043,17 +1015,17 @@
       "path": "meanings"
     },
     {
-      "char": "梁",
+      "char": "楷",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“梁”的释义含“粱”，“粱”的释义含“梁”",
+      "message": "二跳循环释义：“楷”的释义含“模”，“模”的释义含“楷”",
       "path": "meanings"
     },
     {
-      "char": "止",
+      "char": "欺",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“止”的释义含“趾”，“趾”的释义含“止”",
+      "message": "二跳循环释义：“欺”的释义含“蒙”，“蒙”的释义含“欺”",
       "path": "meanings"
     },
     {
@@ -1085,6 +1057,13 @@
       "path": "meanings"
     },
     {
+      "char": "池",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“池”的释义含“塘”，“塘”的释义含“池”",
+      "path": "meanings"
+    },
+    {
       "char": "法",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -1103,13 +1082,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“洒”的释义含“散”，“散”的释义含“洒”",
-      "path": "meanings"
-    },
-    {
-      "char": "洞",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“洞”的释义含“窟”，“窟”的释义含“洞”",
       "path": "meanings"
     },
     {
@@ -1134,24 +1106,17 @@
       "path": "meanings"
     },
     {
-      "char": "烘",
+      "char": "灼",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“烘”的释义含“渲”，“渲”的释义含“烘”",
-      "path": "meanings"
-    },
-    {
-      "char": "煮",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“煮”的释义含“熬”，“熬”的释义含“煮”",
+      "message": "二跳循环释义：“灼”的释义含“熏”，“熏”的释义含“灼”",
       "path": "meanings"
     },
     {
       "char": "爪",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“爪”的释义含“抓”，“抓”的释义含“爪”",
+      "message": "二跳循环释义：“爪”的释义含“掌”，“掌”的释义含“爪”",
       "path": "meanings"
     },
     {
@@ -1169,6 +1134,13 @@
       "path": "meanings"
     },
     {
+      "char": "牢",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“牢”的释义含“监”，“监”的释义含“牢”",
+      "path": "meanings"
+    },
+    {
       "char": "环",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -1176,17 +1148,10 @@
       "path": "meanings"
     },
     {
-      "char": "现",
+      "char": "瓣",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“现”的释义含“露”，“露”的释义含“现”",
-      "path": "meanings"
-    },
-    {
-      "char": "珠",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“珠”的释义含“蚌”，“蚌”的释义含“珠”",
+      "message": "二跳循环释义：“瓣”的释义含“瓤”，“瓤”的释义含“瓣”",
       "path": "meanings"
     },
     {
@@ -1194,13 +1159,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“生”的释义含“种”，“种”的释义含“生”",
-      "path": "meanings"
-    },
-    {
-      "char": "用",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“用”的释义含“桶”，“桶”的释义含“用”",
       "path": "meanings"
     },
     {
@@ -1218,10 +1176,10 @@
       "path": "meanings"
     },
     {
-      "char": "痕",
+      "char": "畜",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“痕”的释义含“蛛”，“蛛”的释义含“痕”",
+      "message": "二跳循环释义：“畜”的释义含“蓄”，“蓄”的释义含“畜”",
       "path": "meanings"
     },
     {
@@ -1253,17 +1211,10 @@
       "path": "meanings"
     },
     {
-      "char": "皇",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“皇”的释义含“煌”，“煌”的释义含“皇”",
-      "path": "meanings"
-    },
-    {
       "char": "皿",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“皿”的释义含“盘”，“盘”的释义含“皿”",
+      "message": "二跳循环释义：“皿”的释义含“盛”，“盛”的释义含“皿”",
       "path": "meanings"
     },
     {
@@ -1281,10 +1232,10 @@
       "path": "meanings"
     },
     {
-      "char": "目",
+      "char": "眨",
       "rule": "circular_two_hop",
       "severity": "warning",
-      "message": "二跳循环释义：“目”的释义含“瞳”，“瞳”的释义含“目”",
+      "message": "二跳循环释义：“眨”的释义含“瞬”，“瞬”的释义含“眨”",
       "path": "meanings"
     },
     {
@@ -1334,6 +1285,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“穴”的释义含“坑”，“坑”的释义含“穴”",
+      "path": "meanings"
+    },
+    {
+      "char": "穷",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“穷”的释义含“窘”，“窘”的释义含“穷”",
       "path": "meanings"
     },
     {
@@ -1407,27 +1365,6 @@
       "path": "meanings"
     },
     {
-      "char": "胃",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“胃”的释义含“谓”，“谓”的释义含“胃”",
-      "path": "meanings"
-    },
-    {
-      "char": "脖",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“脖”的释义含“颈”，“颈”的释义含“脖”",
-      "path": "meanings"
-    },
-    {
-      "char": "臣",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“臣”的释义含“竖”，“竖”的释义含“臣”",
-      "path": "meanings"
-    },
-    {
       "char": "自",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -1491,13 +1428,6 @@
       "path": "meanings"
     },
     {
-      "char": "荆",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“荆”的释义含“楚”，“楚”的释义含“荆”",
-      "path": "meanings"
-    },
-    {
       "char": "荷",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -1544,13 +1474,6 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“衣”的释义含“穿”，“穿”的释义含“衣”",
-      "path": "meanings"
-    },
-    {
-      "char": "表",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“表”的释义含“柱”，“柱”的释义含“表”",
       "path": "meanings"
     },
     {
@@ -1613,6 +1536,13 @@
       "char": "象",
       "rule": "circular_two_hop",
       "severity": "warning",
+      "message": "二跳循环释义：“象”的释义含“像”，“像”的释义含“象”",
+      "path": "meanings"
+    },
+    {
+      "char": "象",
+      "rule": "circular_two_hop",
+      "severity": "warning",
       "message": "二跳循环释义：“象”的释义含“貌”，“貌”的释义含“象”",
       "path": "meanings"
     },
@@ -1652,6 +1582,13 @@
       "path": "meanings"
     },
     {
+      "char": "跛",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“跛”的释义含“瘸”，“瘸”的释义含“跛”",
+      "path": "meanings"
+    },
+    {
       "char": "车",
       "rule": "circular_two_hop",
       "severity": "warning",
@@ -1659,10 +1596,24 @@
       "path": "meanings"
     },
     {
+      "char": "辉",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“辉”的释义含“耀”，“耀”的释义含“辉”",
+      "path": "meanings"
+    },
+    {
       "char": "达",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“达”的释义含“通”，“通”的释义含“达”",
+      "path": "meanings"
+    },
+    {
+      "char": "迁",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“迁”的释义含“徙”，“徙”的释义含“迁”",
       "path": "meanings"
     },
     {
@@ -1687,31 +1638,10 @@
       "path": "meanings"
     },
     {
-      "char": "邑",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“邑”的释义含“城”，“城”的释义含“邑”",
-      "path": "meanings"
-    },
-    {
-      "char": "钝",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“钝”的释义含“笨”，“笨”的释义含“钝”",
-      "path": "meanings"
-    },
-    {
       "char": "铭",
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“铭”的释义含“鼎”，“鼎”的释义含“铭”",
-      "path": "meanings"
-    },
-    {
-      "char": "锋",
-      "rule": "circular_two_hop",
-      "severity": "warning",
-      "message": "二跳循环释义：“锋”的释义含“犀”，“犀”的释义含“锋”",
       "path": "meanings"
     },
     {
@@ -1740,6 +1670,13 @@
       "rule": "circular_two_hop",
       "severity": "warning",
       "message": "二跳循环释义：“间”的释义含“空”，“空”的释义含“间”",
+      "path": "meanings"
+    },
+    {
+      "char": "闷",
+      "rule": "circular_two_hop",
+      "severity": "warning",
+      "message": "二跳循环释义：“闷”的释义含“愤”，“愤”的释义含“闷”",
       "path": "meanings"
     },
     {
@@ -1837,13 +1774,6 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：我被她撩得心痒难搔。（搔、撩、痒）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：第一个吃螃蟹的人一定也吃过蜘蛛。（蛛、螃、蟹）",
       "path": "sentences"
     },
@@ -1851,63 +1781,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：上班的时候要穿皮鞋。（皮、鞋）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：下雨了，我们站在屋檐下等一会儿。（屋、檐）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：不承认错误，只是掩耳盗铃。（掩、铃）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：今天吃饭我掏腰包，你们别客气。（掏、腰）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：今天天空蔚蓝，没有一朵云。（蓝、蔚）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：今天的阳光特别灿烂。（灿、烂）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：今年下了第一场瑞雪，大家都很快乐。（场、瑞）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他丢了钱包，样子很狼狈。（狈、狼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他从水中挣扎着游到了岸边。（扎、挣）",
       "path": "sentences"
     },
     {
@@ -1928,119 +1802,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：他们结婚以后生活很甜蜜。（甜、蜜）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他俯首看着地上的蚂蚁。（俯、蚁）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他做事很潇洒，从不担心太多。（洒、潇）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他做事朝三暮四，大家都不放心。（暮、朝）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他决定去旅行，过潇洒的生活。（洒、潇）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他凌晨四点就起来工作了。（凌、晨）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他勉强答应了下来。（勉、强）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他吃得太多，变得很肥胖。（肥、胖）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他因为敲诈别人被抓了。（敲、诈）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他因为犯错，被罚膝盖着地跪在地上。（膝、跪）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他因为肝脏不好去医院看病。（肝、脏）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他因恐吓威胁他人而被提起公诉。（吓、胁）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：他在医院工作。（医、院）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他坐车坐久了，开始呕吐。（吐、呕）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他太懒惰，房间从来不收拾。（惰、懒）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他家饲养了几十只羊。（羊、饲）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他对吃的很挑剔，什么都不满意。（剔、挑）",
       "path": "sentences"
     },
     {
@@ -2054,105 +1816,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：他对这个问题的看法太肤浅了。（浅、肤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他年纪大了，有时候很糊涂。（涂、糊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他性格倔强，从不轻易认错。（倔、强）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他性格大大咧咧，总是丢三落四。（咧、落）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他悔恨自己当初没有努力。（恨、悔）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他想拉拢几个同事支持自己的计划。（拉、拢）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他想起自己说过的话，感到很羞愧。（愧、羞）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他感冒了，一直流鼻涕。（涕、鼻）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他把自己的一生奉献给了教育。（奉、献）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他把青春留在了山区。（春、青）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他折腾了半天，电脑还是不能用。（折、腾）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他拿房子抵押，借了一笔钱。（抵、押）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他挺直脊梁，站在大家前面。（梁、脊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：他是一个口齿伶俐的男孩。（伶、俐）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他是这一行的泰斗，人人尊敬。（斗、泰）",
       "path": "sentences"
     },
     {
@@ -2187,133 +1851,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：他的嘴巴很小，笑起来很可爱。（嘴、巴）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他穿着一条牛仔裤去上学。（仔、裤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他肚子疼得直呻吟。（吟、肚）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他胳膊上有一道明显的伤疤。（疤、膊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他脸上坑坑洼洼的真难看。（坑、洼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他虽然个子小，却很会摔跤。（摔、跤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他虽然很有名，但说话一直很谦逊。（谦、逊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他虽然残疾，但是一直乐观地生活。（残、疾）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他说话的语气让我觉得很别扭。（别、扭）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他跑步时摔倒了，膝盖上流了血。（盖、膝）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他跟随老师学习了三年。（跟、随）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他跪下来乞求对方的原谅。（乞、跪）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他这么大了，想法还很幼稚。（幼、稚）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他通常采用扼吭夺食的处理办法。（吭、扼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：他饿坏了，狼吞虎咽地吃饭。（吞、咽）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：伤口的疼痛让他睡不好。（疼、痛）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：你的电话号码是多少？（号、码）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：你这个扫帚星，真是害人不浅。（帚、扫）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：光等机会就像守株待兔，不会成功。（兔、株）",
+      "message": "例句跨字重复：他经常忙得席不暇暖、墨突不黔。（暇、黔）",
       "path": "sentences"
     },
     {
@@ -2321,13 +1859,6 @@
       "rule": "duplicate_content",
       "severity": "warning",
       "message": "例句跨字重复：公园里有很多人。（人、公）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：写文章不能抄袭别人的内容。（抄、袭）",
       "path": "sentences"
     },
     {
@@ -2348,112 +1879,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：前面的树遮挡了阳光，这里很凉快。（挡、遮）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：医生检查出他身体里有肿瘤。（瘤、肿）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：医生说他的肿瘤是良性的。（瘤、肿）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：医生说，严重的呕吐可能会导致脱水。（吐、呕）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：千秋人物谈燕赵，万劫河山吊吴越。（吴、燕）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：古人常用星星来占卜。（卜、占）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：吃太多糖对身体有坏处。（坏、处）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：同学们帮助我学习汉语。（助、帮）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：听到这个好消息，大家心情很愉悦。（悦、愉）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：听着这首音乐，她完全陶醉了。（醉、陶）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：吾何能阿其所好为。（吾、阿）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：周末我们去公园吃烧烤。（烤、烧）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：周末我们去洗桑拿，很舒服。（拿、桑）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：周末没有事情做，很无聊。（无、聊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：回家以后，他换上了拖鞋。（拖、鞋）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：在下一站换乘地铁。（乘、换）",
       "path": "sentences"
     },
     {
@@ -2474,84 +1900,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：外面的声音干扰了他的学习。（干、扰）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：外面的掌声此起彼伏，非常热闹。（伏、彼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：多出去看看，别做井底之蛙。（井、蛙）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：多年过去，他还是依旧那么爱笑。（依、旧）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：夜空中的星星不停地闪烁。（烁、闪）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：大家一边吃饭一边吐槽新电影。（吐、槽）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：大家都在吹捧他的新书。（吹、捧）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：大家都看我，我感到狼狈。（狈、狼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：天上乌云越来越多，可能要下雨。（乌、云）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：天冷了，出门要穿羽绒服。（绒、羽）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：天花板上有一只蜻蜓。（蜓、蜻）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：太阳太耀眼了，我睁不开眼睛。（睁、耀）",
       "path": "sentences"
     },
     {
@@ -2565,189 +1914,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：奶奶太娇惯孩子，什么都替他做。（娇、惯）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：她喜欢佩戴简单的首饰。（佩、戴）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：她憔悴得黄干黑瘦了。（悴、瘦）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：她手上戴着一枚钻石戒指。（枚、钻）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：她请人占卜未来。（卜、占）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：妈妈做的饺子馅儿非常好吃。（饺、馅）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：妹妹从小学习舞蹈。（舞、蹈）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：学外语要循序渐进，不能着急。（循、渐）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：学校的新宿舍下个月就要竣工了。（竣、舍）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：孩子们在草地上快乐地奔跑着。（奔、跑）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：孩子在房间里小声哭泣。（哭、泣）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：客人来了，别怠慢人家。（怠、慢）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：家是我心里最温暖的港湾。（港、湾）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：家里人每天都供奉祖先。（供、奉）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：对方的话明显是在挑衅。（挑、衅）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：小孩子饿了，感到非常饥饿。（饥、饿）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：小鸟很快就飞回了鸟巢。（巢、鸟）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：山上的树木长得很好。（木、树）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：山上的琉璃塔金璧辉煌，十分耀眼。（琉、璧）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：山脚下有一个安静的村庄。（庄、村）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：工人们正在山上挖掘石头。（挖、掘）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：广场上飘着一面面彩色的旗帜。（帜、旗）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：广场中间的喷泉晚上会亮灯。（喷、泉）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我买了一张去上海的卧铺票。（卧、铺）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我买了两千克苹果。（克、千）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我们下午在街上转悠了半天。（悠、转）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我们不能随便砍伐山上的树。（伐、砍）",
       "path": "sentences"
     },
     {
@@ -2762,13 +1929,6 @@
       "rule": "duplicate_content",
       "severity": "warning",
       "message": "例句跨字重复：我们在海边买了两只螃蟹。（螃、蟹）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我们的城市很大。（城、市）",
       "path": "sentences"
     },
     {
@@ -2796,28 +1956,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：我军包围了要塞并俘获了守军。（俘、塞）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：我的房间里为什么有蟋蟀？（蟀、蟋）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我的肩膀有点儿疼，想去医院看看。（肩、膀）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：我的铅笔不见了。（笔、铅）",
       "path": "sentences"
     },
     {
@@ -2831,7 +1970,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：我粗略地算了一下，大概要两天。（略、粗）",
+      "message": "例句跨字重复：我被她撩得心痒难搔。（搔、撩）",
       "path": "sentences"
     },
     {
@@ -2845,42 +1984,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：房间乱得一塌糊涂，快收拾一下。（涂、糊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：手机的使用现在很普遍。（普、遍）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：排队排了一个小时，他开始不耐烦了。（烦、耐）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：旧金山在壹玖零陆年发生一场地震。（壹、玖）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：早饭我吃了两个馒头。（头、馒）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：晚会的节目精彩纷呈，观众掌声不断。（呈、纷）",
       "path": "sentences"
     },
     {
@@ -2894,119 +1998,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：树上有一个很大的鸟巢。（巢、鸟）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：池塘里有几条小鱼。（塘、池）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：汤太烫，先冷却一下再喝。（却、烫）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：河里有很多鲤鱼，游得很快。（鱼、鲤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：河里的鳄鱼一动不动地等着。（鱼、鳄）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：海上有很多小岛屿，风景很美。（屿、岛）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：海上的波浪汹涌，船走得很慢。（汹、涌）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：清晨的山上笼罩着一层雾。（笼、罩）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：清晨的草地沐浴在阳光里。（沐、浴）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：火车开前要检票。（检、票）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：烟味很重，把我呛得直咳嗽。（呛、嗽）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：父母把希望寄托在孩子身上。（寄、托）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：爷爷年纪大了，反应有些痴呆。（呆、痴）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：爷爷走路要用拐杖。（拐、杖）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：爸爸在办公室工作。（办、室）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：爸爸工作了一天，需要按摩放松一下。（按、摩）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：牙膏用完了，要买新的。（牙、膏）",
       "path": "sentences"
     },
     {
@@ -3020,77 +2012,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：球场上响起了呐喊声。（呐、喊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：球迷们在看台上大声呐喊。（呐、喊）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：电梯坏了，我们走楼梯。（梯、楼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：第一次见面，他显得有点儿拘束。（拘、束）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：等结果的那几天他非常煎熬。（煎、熬）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：经理陪同客人参观了工厂。（参、陪）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：老人常常怀旧，说起年轻时的故事。（怀、旧）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：老师在黑板上写字。（板、黑）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：肥料掺了金坷垃，小麦亩产一千八。（坷、掺）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：花园里的牡丹开得又大又红。（丹、牡）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：虽然他很倔强，但是大家都喜欢他。（倔、强）",
       "path": "sentences"
     },
     {
@@ -3125,34 +2047,6 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：被子太薄了，晚上很冷。（薄、被）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：要做到可丁可卯的程度并不难。（丁、卯）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：请不要践踏草地。（践、踏）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：请把扫帚放在门后面。（帚、扫）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：超级酷毙宇宙世界霹雳无敌棒。（雳、霹）",
       "path": "sentences"
     },
@@ -3167,63 +2061,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：路上有水，他差点儿摔跤。（摔、跤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：路上车太多，交通堵塞了。（堵、塞）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：轻寒轻暖夹衣天，乍雨乍晴寒食路。（乍、夹）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：过年的时候，孩子们喜欢放爆竹。（爆、竹）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：过节的时候我们常吃汤圆。（圆、汤）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个博物馆里有很多古代的陶瓷。（瓷、陶）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "例句跨字重复：这个国家在中国的西北。（北、西）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个地区有很多美丽的湖泊。（泊、湖）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个地区煤炭资源很丰富。（炭、煤）",
       "path": "sentences"
     },
     {
@@ -3237,133 +2075,7 @@
       "char": null,
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "例句跨字重复：这个房间又小又阴暗，白天也得开灯。（暗、阴）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个故事太荒诞了，我一点儿也不信。（荒、诞）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个菜里放了很多辣椒。（椒、辣）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这个面包上有很多芝麻。（芝、麻）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这些花几天不浇水就枯萎了。（浇、萎）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这件事一定有人在背后搞鬼。（搞、鬼）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这场大火的罪魁祸首是一个烟头。（祸、魁）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这座古老的宫殿有一千多年历史。（宫、殿）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这支球队今年很有希望夺冠。（冠、夺）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这本书涵盖了历史的各个方面。（涵、盖）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这条小路很狭窄，只能走一个人。（狭、窄）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这种米颗粒又大又白。（粒、颗）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这篇文章只是堆砌了很多漂亮的词。（堆、砌）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这艘潜艇可以在水下待很久。（艇、艘）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：这里的道路纵横交错，很容易迷路。（横、纵）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：那个坏人最后被枪毙了。（枪、毙）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：那位教授是这个领域里的泰斗。（斗、泰）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：那天的交通非常混乱，我迟到了。（乱、混）",
-      "path": "sentences"
-    },
-    {
-      "char": null,
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "例句跨字重复：鱼在岸上不停地挣扎。（扎、挣）",
+      "message": "例句跨字重复：这座山又高又陡峭，很难爬。（峭、陡）",
       "path": "sentences"
     },
     {
@@ -3385,20 +2097,20 @@
       "rule": "duplicate_content",
       "severity": "warning",
       "message": "同一词语出现在不同读音：问卷",
-      "path": "readings[1].words[2]"
+      "path": "readings[1].words[3]"
     },
     {
       "char": "呀",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：呀口",
+      "message": "同一词语出现在不同读音：啊呀",
       "path": "readings[1].words[0]"
     },
     {
       "char": "呀",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：呀张",
+      "message": "同一词语出现在不同读音：妈呀",
       "path": "readings[1].words[1]"
     },
     {
@@ -3412,22 +2124,8 @@
       "char": "哇",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：余哇",
-      "path": "readings[1].words[0]"
-    },
-    {
-      "char": "哇",
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "同一词语出现在不同读音：咬哇",
-      "path": "readings[1].words[1]"
-    },
-    {
-      "char": "哇",
-      "rule": "duplicate_content",
-      "severity": "warning",
       "message": "同一词语出现在不同读音：哇咬",
-      "path": "readings[1].words[2]"
+      "path": "readings[1].words[0]"
     },
     {
       "char": "啊",
@@ -3521,6 +2219,13 @@
       "path": "readings[1].words[0]"
     },
     {
+      "char": "坊",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：作坊",
+      "path": "readings[1].words[1]"
+    },
+    {
       "char": "夫",
       "rule": "duplicate_content",
       "severity": "warning",
@@ -3556,13 +2261,6 @@
       "path": "readings[1].words[0]"
     },
     {
-      "char": "散",
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "同一词语出现在不同读音：分散",
-      "path": "readings[1].words[1]"
-    },
-    {
       "char": "晃",
       "rule": "duplicate_content",
       "severity": "warning",
@@ -3573,15 +2271,15 @@
       "char": "片",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：影片",
+      "message": "同一词语出现在不同读音：照片",
       "path": "readings[1].words[1]"
     },
     {
-      "char": "片",
+      "char": "琢",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：照片",
-      "path": "readings[1].words[2]"
+      "message": "同一词语出现在不同读音：琢磨",
+      "path": "readings[1].words[0]"
     },
     {
       "char": "瘩",
@@ -3594,8 +2292,15 @@
       "char": "瘩",
       "rule": "duplicate_content",
       "severity": "warning",
-      "message": "同一词语出现在不同读音：榆木疙瘩",
+      "message": "同一词语出现在不同读音：鸡皮疙瘩",
       "path": "readings[1].words[1]"
+    },
+    {
+      "char": "瘩",
+      "rule": "duplicate_content",
+      "severity": "warning",
+      "message": "同一词语出现在不同读音：榆木疙瘩",
+      "path": "readings[1].words[2]"
     },
     {
       "char": "磨",
@@ -3661,32 +2366,11 @@
       "path": "readings[1].words[0]"
     },
     {
-      "char": "舍",
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "同一词语出现在不同读音：舍得",
-      "path": "readings[1].words[1]"
-    },
-    {
       "char": "血",
       "rule": "duplicate_content",
       "severity": "warning",
       "message": "同一词语出现在不同读音：流血",
-      "path": "readings[1].words[1]"
-    },
-    {
-      "char": "踏",
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "同一词语出现在不同读音：踏实",
-      "path": "readings[1].words[2]"
-    },
-    {
-      "char": "载",
-      "rule": "duplicate_content",
-      "severity": "warning",
-      "message": "同一词语出现在不同读音：卸载",
-      "path": "readings[1].words[3]"
+      "path": "readings[1].words[0]"
     },
     {
       "char": "量",
@@ -3700,7 +2384,7 @@
       "rule": "duplicate_content",
       "severity": "warning",
       "message": "同一词语出现在不同读音：碰钉子",
-      "path": "readings[1].words[0]"
+      "path": "readings[1].words[1]"
     },
     {
       "char": "碗",
@@ -3735,6 +2419,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 qī 的词语和例句超出本级用字 3 个：彩每海",
+      "path": "readings[0]"
+    },
+    {
+      "char": "丈",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 zhàng 的词语和例句超出本级用字 3 个：落北京",
       "path": "readings[0]"
     },
     {
@@ -3927,6 +2618,13 @@
       "path": "readings[1]"
     },
     {
+      "char": "凌",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 líng 的词语和例句超出本级用字 3 个：晨盛厉",
+      "path": "readings[0]"
+    },
+    {
       "char": "分",
       "rule": "superlevel",
       "severity": "warning",
@@ -3944,14 +2642,14 @@
       "char": "别",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 biè 的词语和例句超出本级用字 3 个：扭闹项",
+      "message": "读音 biè 的词语和例句超出本级用字 4 个：扭项闹脾",
       "path": "readings[1]"
     },
     {
       "char": "刻",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 kè 的词语和例句超出本级用字 4 个：深醒母亲",
+      "message": "读音 kè 的词语和例句超出本级用字 3 个：醒母亲",
       "path": "readings[0]"
     },
     {
@@ -4008,13 +2706,6 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 jiào 的词语和例句超出本级用字 5 个：声醒为种绿",
-      "path": "readings[0]"
-    },
-    {
-      "char": "右",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 yòu 的词语和例句超出本级用字 4 个：座铭顾盼",
       "path": "readings[0]"
     },
     {
@@ -4112,7 +2803,7 @@
       "char": "嘴",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zuǐ 的词语和例句超出本级用字 4 个：巴咧唇插",
+      "message": "读音 zuǐ 的词语和例句超出本级用字 3 个：巴咧唇",
       "path": "readings[0]"
     },
     {
@@ -4130,13 +2821,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "因",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 yīn 的词语和例句超出本级用字 3 个：原素基",
-      "path": "readings[0]"
-    },
-    {
       "char": "国",
       "rule": "superlevel",
       "severity": "warning",
@@ -4151,10 +2835,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "坏",
+      "char": "场",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 huài 的词语和例句超出本级用字 5 个：处破损毁糖",
+      "message": "读音 cháng 的词语和例句超出本级用字 3 个：登瑞阵",
       "path": "readings[0]"
     },
     {
@@ -4190,6 +2874,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 tou 的词语和例句超出本级用字 5 个：馒木石屋暖",
+      "path": "readings[1]"
+    },
+    {
+      "char": "奇",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jī 的词语和例句超出本级用字 3 个：函操赢",
       "path": "readings[1]"
     },
     {
@@ -4252,7 +2943,7 @@
       "char": "完",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wán 的词语和例句超出本级用字 6 个：成全掉居图设",
+      "message": "读音 wán 的词语和例句超出本级用字 5 个：成掉居图设",
       "path": "readings[0]"
     },
     {
@@ -4277,17 +2968,17 @@
       "path": "readings[0]"
     },
     {
-      "char": "封",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 fēng 的词语和例句超出本级用字 3 个：闭密址",
-      "path": "readings[0]"
-    },
-    {
       "char": "少",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 shào 的词语和例句超出本级用字 3 个：跑快就",
+      "path": "readings[1]"
+    },
+    {
+      "char": "尾",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 yǐ 的词语和例句超出本级用字 4 个：辫罗萝玛",
       "path": "readings[1]"
     },
     {
@@ -4298,25 +2989,11 @@
       "path": "readings[0]"
     },
     {
-      "char": "左",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zuǒ 的词语和例句超出本级用字 3 个：顾盼约",
-      "path": "readings[0]"
-    },
-    {
       "char": "差",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 cī 的词语和例句超出本级用字 3 个：齐迢递",
       "path": "readings[3]"
-    },
-    {
-      "char": "己",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jǐ 的词语和例句超出本级用字 3 个：由各抒",
-      "path": "readings[0]"
     },
     {
       "char": "师",
@@ -4354,6 +3031,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "强",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 jiàng 的词语和例句超出本级用字 3 个：倔拗舌",
+      "path": "readings[2]"
+    },
+    {
       "char": "影",
       "rule": "superlevel",
       "severity": "warning",
@@ -4378,7 +3062,7 @@
       "char": "忘",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 wàng 的词语和例句超出本级用字 4 个：难遗录把",
+      "message": "读音 wàng 的词语和例句超出本级用字 3 个：难带伞",
       "path": "readings[0]"
     },
     {
@@ -4406,7 +3090,7 @@
       "char": "惯",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 guàn 的词语和例句超出本级用字 4 个：娇例性替",
+      "message": "读音 guàn 的词语和例句超出本级用字 3 个：娇例按",
       "path": "readings[0]"
     },
     {
@@ -4414,13 +3098,6 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 xiǎng 的词语和例句超出本级用字 5 个：思念法北京",
-      "path": "readings[0]"
-    },
-    {
-      "char": "慢",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 màn 的词语和例句超出本级用字 4 个：缓傲怠性",
       "path": "readings[0]"
     },
     {
@@ -4441,29 +3118,15 @@
       "char": "把",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bǎ 的词语和例句超出本级用字 3 个：握柄份",
-      "path": "readings[0]"
-    },
-    {
-      "char": "把",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 bà 的词语和例句超出本级用字 3 个：握掉转",
+      "message": "读音 bà 的词语和例句超出本级用字 4 个：刀握掉转",
       "path": "readings[1]"
     },
     {
       "char": "折",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shé 的词语和例句超出本级用字 3 个：桂枝杨",
+      "message": "读音 shé 的词语和例句超出本级用字 4 个：损桂枝杨",
       "path": "readings[2]"
-    },
-    {
-      "char": "拉",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 lā 的词语和例句超出本级用字 3 个：拢链罐",
-      "path": "readings[0]"
     },
     {
       "char": "授",
@@ -4478,13 +3141,6 @@
       "severity": "warning",
       "message": "读音 dī 的词语和例句超出本级用字 7 个：防溜秃卢偷潜危",
       "path": "readings[1]"
-    },
-    {
-      "char": "擦",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 cā 的词语和例句超出本级用字 3 个：摩石泡",
-      "path": "readings[0]"
     },
     {
       "char": "教",
@@ -4515,13 +3171,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "旧",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jiù 的词语和例句超出本级用字 4 个：依怀破陈",
-      "path": "readings[0]"
-    },
-    {
       "char": "明",
       "rule": "superlevel",
       "severity": "warning",
@@ -4543,20 +3192,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "晴",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 qíng 的词语和例句超出本级用字 3 个：朗乍园",
-      "path": "readings[0]"
-    },
-    {
-      "char": "最",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zuì 的词语和例句超出本级用字 3 个：终决定",
-      "path": "readings[0]"
-    },
-    {
       "char": "月",
       "rule": "superlevel",
       "severity": "warning",
@@ -4568,13 +3203,6 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 fú 的词语和例句超出本级用字 5 个：舒从务安排",
-      "path": "readings[0]"
-    },
-    {
-      "char": "朝",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zhāo 的词语和例句超出本级用字 3 个：暮蓬勃",
       "path": "readings[0]"
     },
     {
@@ -4623,7 +3251,7 @@
       "char": "树",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 shù 的词语和例句超出本级用字 3 个：林木立",
+      "message": "读音 shù 的词语和例句超出本级用字 4 个：林棵粗抱",
       "path": "readings[0]"
     },
     {
@@ -4634,13 +3262,6 @@
       "path": "readings[1]"
     },
     {
-      "char": "根",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 gēn 的词语和例句超出本级用字 3 个：扎基缺",
-      "path": "readings[0]"
-    },
-    {
       "char": "椅",
       "rule": "superlevel",
       "severity": "warning",
@@ -4648,10 +3269,24 @@
       "path": "readings[0]"
     },
     {
+      "char": "楼",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 lóu 的词语和例句超出本级用字 3 个：梯灯心",
+      "path": "readings[0]"
+    },
+    {
       "char": "概",
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 gài 的词语和例句超出本级用字 3 个：念括率",
+      "path": "readings[0]"
+    },
+    {
+      "char": "次",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 cì 的词语和例句超出本级用字 3 个：发赛取",
       "path": "readings[0]"
     },
     {
@@ -4690,6 +3325,13 @@
       "path": "readings[1]"
     },
     {
+      "char": "汤",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 tāng 的词语和例句超出本级用字 3 个：圆姆宵",
+      "path": "readings[0]"
+    },
+    {
       "char": "沙",
       "rule": "superlevel",
       "severity": "warning",
@@ -4704,13 +3346,6 @@
       "path": "readings[1]"
     },
     {
-      "char": "河",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 hé 的词语和例句超出本级用字 3 个：流畔连",
-      "path": "readings[0]"
-    },
-    {
       "char": "泉",
       "rule": "superlevel",
       "severity": "warning",
@@ -4718,10 +3353,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "洗",
+      "char": "浇",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xǐ 的词语和例句超出本级用字 3 个：澡漱用",
+      "message": "读音 jiāo 的词语和例句超出本级用字 4 个：灌灭枯萎",
       "path": "readings[0]"
     },
     {
@@ -4743,13 +3378,6 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 huǒ 的词语和例句超出本级用字 8 个：花着慢地走夏阳像",
-      "path": "readings[0]"
-    },
-    {
-      "char": "灯",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 dēng 的词语和例句超出本级用字 3 个：台光笼",
       "path": "readings[0]"
     },
     {
@@ -4788,13 +3416,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "牙",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 yá 的词语和例句超出本级用字 3 个：膏齿蛀",
-      "path": "readings[0]"
-    },
-    {
       "char": "牛",
       "rule": "superlevel",
       "severity": "warning",
@@ -4830,13 +3451,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "甜",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 tián 的词语和例句超出本级用字 6 个：品美蜜酸苦辣",
-      "path": "readings[0]"
-    },
-    {
       "char": "生",
       "rule": "superlevel",
       "severity": "warning",
@@ -4851,13 +3465,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "瘦",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 shòu 的词语和例句超出本级用字 5 个：肥幅模憔悴",
-      "path": "readings[0]"
-    },
-    {
       "char": "百",
       "rule": "superlevel",
       "severity": "warning",
@@ -4868,7 +3475,7 @@
       "char": "盖",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 gài 的词语和例句超出本级用字 4 个：覆掩涵膝",
+      "message": "读音 gài 的词语和例句超出本级用字 3 个：覆掩涵",
       "path": "readings[0]"
     },
     {
@@ -4889,7 +3496,7 @@
       "char": "着",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 zháo 的词语和例句超出本级用字 4 个：急凉迷厨",
+      "message": "读音 zháo 的词语和例句超出本级用字 3 个：急凉厨",
       "path": "readings[0]"
     },
     {
@@ -4898,13 +3505,6 @@
       "severity": "warning",
       "message": "读音 zhāo 的词语和例句超出本级用字 3 个：数厉害",
       "path": "readings[2]"
-    },
-    {
-      "char": "睛",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jīng 的词语和例句超出本级用字 3 个：龙目转",
-      "path": "readings[0]"
     },
     {
       "char": "睡",
@@ -4928,6 +3528,13 @@
       "path": "readings[0]"
     },
     {
+      "char": "础",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 chǔ 的词语和例句超出本级用字 5 个：设施薄弱构",
+      "path": "readings[0]"
+    },
+    {
       "char": "种",
       "rule": "superlevel",
       "severity": "warning",
@@ -4947,6 +3554,13 @@
       "severity": "warning",
       "message": "读音 zhú 的词语和例句超出本级用字 3 个：爆竿胸",
       "path": "readings[0]"
+    },
+    {
+      "char": "答",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dā 的词语和例句超出本级用字 3 个：滴羞敲",
+      "path": "readings[1]"
     },
     {
       "char": "粗",
@@ -5005,10 +3619,10 @@
       "path": "readings[1]"
     },
     {
-      "char": "羊",
+      "char": "罕",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yáng 的词语和例句超出本级用字 6 个：亡补牢改及饲",
+      "message": "读音 hǎn 的词语和例句超出本级用字 3 个：稀伯穆",
       "path": "readings[0]"
     },
     {
@@ -5026,17 +3640,24 @@
       "path": "readings[0]"
     },
     {
-      "char": "肚",
+      "char": "肉",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 dǔ 的词语和例句超出本级用字 4 个：牢骚呻吟",
-      "path": "readings[1]"
+      "message": "读音 ròu 的词语和例句超出本级用字 3 个：肌猪餐",
+      "path": "readings[0]"
+    },
+    {
+      "char": "胖",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 pàng 的词语和例句超出本级用字 3 个：肥导致",
+      "path": "readings[0]"
     },
     {
       "char": "胳",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 gē 的词语和例句超出本级用字 4 个：肢臂遗骨",
+      "message": "读音 gē 的词语和例句超出本级用字 4 个：肘臂肢骨",
       "path": "readings[0]"
     },
     {
@@ -5047,13 +3668,6 @@
       "path": "readings[0]"
     },
     {
-      "char": "脏",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 zàng 的词语和例句超出本级用字 3 个：内肝乱",
-      "path": "readings[1]"
-    },
-    {
       "char": "脑",
       "rule": "superlevel",
       "severity": "warning",
@@ -5061,24 +3675,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "脚",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jiǎo 的词语和例句超出本级用字 4 个：印绊石冻",
-      "path": "readings[0]"
-    },
-    {
-      "char": "脸",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 liǎn 的词语和例句超出本级用字 4 个：颊愁眉苦",
-      "path": "readings[0]"
-    },
-    {
       "char": "膊",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bó 的词语和例句超出本级用字 3 个：碰显疤",
+      "message": "读音 bó 的词语和例句超出本级用字 4 个：肘赤碰阵",
       "path": "readings[0]"
     },
     {
@@ -5113,14 +3713,14 @@
       "char": "蓝",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 lán 的词语和例句超出本级用字 4 个：蔚领未云",
+      "message": "读音 lán 的词语和例句超出本级用字 3 个：蔚未云",
       "path": "readings[0]"
     },
     {
-      "char": "虎",
+      "char": "虽",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 hǔ 的词语和例句超出本级用字 3 个：狼吞咽",
+      "message": "读音 suī 的词语和例句超出本级用字 3 个：紧轻园",
       "path": "readings[0]"
     },
     {
@@ -5128,6 +3728,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 yī 的词语和例句超出本级用字 3 个：毛架暖",
+      "path": "readings[0]"
+    },
+    {
+      "char": "裤",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 kù 的词语和例句超出本级用字 3 个：短仔内",
       "path": "readings[0]"
     },
     {
@@ -5176,14 +3783,14 @@
       "char": "解",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 xiè 的词语和例句超出本级用字 3 个：池浑创",
+      "message": "读音 xiè 的词语和例句超出本级用字 5 个：池狐荐仇创",
       "path": "readings[1]"
     },
     {
       "char": "让",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ràng 的词语和例句超出本级用字 5 个：转退避算把",
+      "message": "读音 ràng 的词语和例句超出本级用字 6 个：转退算把原则",
       "path": "readings[0]"
     },
     {
@@ -5191,6 +3798,13 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 cí 的词语和例句超出本级用字 3 个：典汇首",
+      "path": "readings[0]"
+    },
+    {
+      "char": "诞",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 dàn 的词语和例句超出本级用字 3 个：荒辰圣",
       "path": "readings[0]"
     },
     {
@@ -5229,31 +3843,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "越",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 yuè 的词语和例句超出本级用字 3 个：优断林",
-      "path": "readings[0]"
-    },
-    {
       "char": "跑",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 pǎo 的词语和例句超出本级用字 5 个：奔逃草员练",
-      "path": "readings[0]"
-    },
-    {
-      "char": "跟",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 gēn 的词语和例句超出本级用字 3 个：踪随直",
-      "path": "readings[0]"
-    },
-    {
-      "char": "踢",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 tī 的词语和例句超出本级用字 4 个：挑淋空如",
+      "message": "读音 pǎo 的词语和例句超出本级用字 3 个：奔员练",
       "path": "readings[0]"
     },
     {
@@ -5261,13 +3854,6 @@
       "rule": "superlevel",
       "severity": "warning",
       "message": "读音 chē 的词语和例句超出本级用字 3 个：汽站送",
-      "path": "readings[0]"
-    },
-    {
-      "char": "辆",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 liàng 的词语和例句超出本级用字 3 个：兼舆架",
       "path": "readings[0]"
     },
     {
@@ -5295,14 +3881,14 @@
       "char": "送",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 sòng 的词语和例句超出本级用字 4 个：发赠尽城",
+      "message": "读音 sòng 的词语和例句超出本级用字 3 个：发尽城",
       "path": "readings[0]"
     },
     {
       "char": "遍",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 biàn 的词语和例句超出本级用字 4 个：普布叶使",
+      "message": "读音 biàn 的词语和例句超出本级用字 4 个：普布叶整",
       "path": "readings[0]"
     },
     {
@@ -5341,10 +3927,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "铃",
+      "char": "铅",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 líng 的词语和例句超出本级用字 3 个：掩盗杠",
+      "message": "读音 qiān 的词语和例句超出本级用字 3 个：芯削届",
       "path": "readings[0]"
     },
     {
@@ -5379,7 +3965,14 @@
       "char": "阿",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 ē 的词语和例句超出本级用字 5 个：吾何性格值",
+      "message": "读音 ā 的词语和例句超出本级用字 4 个：尔及拉伯",
+      "path": "readings[0]"
+    },
+    {
+      "char": "阿",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 ē 的词语和例句超出本级用字 5 个：执官性格值",
       "path": "readings[1]"
     },
     {
@@ -5414,7 +4007,7 @@
       "char": "颜",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 yán 的词语和例句超出本级用字 3 个：容墙挂",
+      "message": "读音 yán 的词语和例句超出本级用字 3 个：料容美",
       "path": "readings[0]"
     },
     {
@@ -5425,17 +4018,10 @@
       "path": "readings[0]"
     },
     {
-      "char": "饱",
+      "char": "饿",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 bǎo 的词语和例句超出本级用字 4 个：沧桑福粒",
-      "path": "readings[0]"
-    },
-    {
-      "char": "饺",
-      "rule": "superlevel",
-      "severity": "warning",
-      "message": "读音 jiǎo 的词语和例句超出本级用字 3 个：蒸饵馅",
+      "message": "读音 è 的词语和例句超出本级用字 3 个：饥死严",
       "path": "readings[0]"
     },
     {
@@ -5456,7 +4042,14 @@
       "char": "鸟",
       "rule": "superlevel",
       "severity": "warning",
-      "message": "读音 niǎo 的词语和例句超出本级用字 3 个：巢石树",
+      "message": "读音 niǎo 的词语和例句超出本级用字 3 个：巢类树",
+      "path": "readings[0]"
+    },
+    {
+      "char": "黑",
+      "rule": "superlevel",
+      "severity": "warning",
+      "message": "读音 hēi 的词语和例句超出本级用字 3 个：板入统",
       "path": "readings[0]"
     }
   ]

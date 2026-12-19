@@ -187,6 +187,11 @@
       "representative": "报",
       "file": "audio/bao4.mp3"
     },
+    "bei": {
+      "pinyin": "bei",
+      "representative": "臂",
+      "file": "audio/bei.mp3"
+    },
     "bei1": {
       "pinyin": "bēi",
       "representative": "杯",
@@ -5779,7 +5784,6 @@
     }
   },
   "skippedRareSyllables": [
-    "bei",
     "beng3",
     "cha3",
     "chuai4",

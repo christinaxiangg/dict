@@ -31,7 +31,7 @@
 ## 技术栈
 
 - 前端：Vite + Vue 3 + TypeScript、Vue Router（hash 模式，`#/`）、Pinia、`hanzi-writer`（自托管笔顺数据）、`vite-plugin-pwa`（Workbox）、`@axe-core/playwright`、Vitest、Playwright。
-- 数据脚本：Python 3（`pypinyin`、`jsonschema`、`PyYAML`、`Pillow`、`edge-tts`）。
+- 数据脚本：Python 3（`pypinyin`、`jsonschema`、`PyYAML`、`Pillow`、`edge-tts`、`opencc`、`jieba`）。
 
 ## 目录结构
 
