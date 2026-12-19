@@ -45,6 +45,19 @@ test.describe('单字页', () => {
     await expect(page.locator('.pager')).toContainText('下一个')
   })
 
+  test('形声字在部首后显示声旁，并可点击进入声旁字', async ({ page }) => {
+    await page.goto(`/#/char/${encodeURIComponent('佑')}`)
+    await expect(page.locator('.char-hero__tags')).toContainText('声旁 右')
+    const phoneticLink = page.getByRole('link', { name: '声旁 右，查看这个字' })
+    await expect(phoneticLink).toBeVisible()
+    await phoneticLink.click()
+    await expect(page).toHaveURL(/#\/char\/(%E5%8F%B3|右)/)
+    await expect(page.locator('.char-hero__glyph')).toHaveText('右')
+
+    await page.goto(`/#/char/${encodeURIComponent('燃')}`)
+    await expect(page.locator('.char-hero__tags')).toContainText('声旁 然')
+  })
+
   test('主菜单在单字页可用：跳转板块、键盘关闭、打开设置', async ({ page }) => {
     await page.goto(`/#/char/${encodeURIComponent('好')}`)
     const trigger = page.getByRole('button', { name: '打开主菜单' })

@@ -35,7 +35,7 @@
 | [saymei/zhongdex](https://github.com/saymei/zhongdex) `sentences.jsonl` | 补充分级例句 | **CC BY-SA 4.0**；署名：Zhongdex (saymei/zhongdex), CC BY-SA 4.0 |
 | [Tatoeba](https://tatoeba.org/) `cmn_sentences.tsv` | 补充真实例句 | **CC BY 2.0 FR**；署名：Tatoeba and its contributors |
 | OpenCC（`opencc-python-reimplemented`） | 繁体例句转简体 | Apache-2.0 / OpenCC 项目条款 |
-| [skishore/makemeahanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` | 汉字部件分解数据，用于分级算法中的“部件价值”统计 | LGPL 3.0（见仓库 `LGPL` 文件）；数据派生自 Unihan 与 CJKlib |
+| [skishore/makemeahanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` | 汉字部件分解与形声字声旁数据，用于分级算法和单字页“声旁”展示 | LGPL 3.0（见仓库 `LGPL` 文件）；数据派生自 Unihan 与 CJKlib |
 
 语料文件不随前端产物分发；仅最终整理后的短句写入 `data/chars/*.json`。
 
