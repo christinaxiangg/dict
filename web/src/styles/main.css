@@ -1184,7 +1184,7 @@ button:disabled {
 /* ---------- 汉字注音正文 ---------- */
 .ruby-line {
   margin: 0;
-  line-height: 2.35;
+  line-height: 2.6;
   letter-spacing: 0.01em;
   word-break: break-word;
 }
@@ -1202,11 +1202,11 @@ button:disabled {
 
 .hz rt {
   font-family: var(--font-pinyin);
-  font-size: 0.48em;
-  font-weight: 600;
-  color: var(--muted);
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--ink-soft);
   letter-spacing: 0;
-  line-height: 1.2;
+  line-height: 1.25;
   text-align: center;
 }
 

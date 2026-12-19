@@ -96,6 +96,8 @@ npm run build
 npm run preview
 ```
 
+Windows 一键启动/停止：桌面快捷方式 **Hanzi Dictionary** 会运行 `start-dict.ps1`，自动启动本地静态服务器（`127.0.0.1:5173`）并打开默认浏览器；若服务已在运行则只打开浏览器。桌面快捷方式 **Stop Hanzi Dictionary** 运行 `stop-dict.ps1` 停止后台服务。若 `web/dist` 不存在，启动脚本会先自动执行 `npm run build`。
+
 `vite.config.ts` 使用相对 `base: './'`，`web/dist` 可部署在任意静态主机的任意子路径下。
 
 ## 数据生产与发布流程
