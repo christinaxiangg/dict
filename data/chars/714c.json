@@ -9,33 +9,23 @@
       "audio": "huang2",
       "meanings": [
         {
-          "t": "形容建筑物等装饰华丽，光彩夺目。",
-          "py": [
-            "xíng",
-            "róng",
-            "jiàn",
-            "zhù",
-            "wù",
-            "děng",
-            "zhuāng",
-            "shì",
-            "huá",
-            "lì",
-            null,
-            "guāng",
-            "cǎi",
-            "duó",
-            "mù",
-            null
-          ]
-        },
-        {
           "t": "焦灼不安。",
           "py": [
             "jiāo",
             "zhuó",
             "bù",
             "ān",
+            null
+          ]
+        },
+        {
+          "t": "从火，皇声。",
+          "py": [
+            "cóng",
+            "huǒ",
+            null,
+            "huáng",
+            "shēng",
             null
           ]
         }

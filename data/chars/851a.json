@@ -9,30 +9,20 @@
       "audio": "wei4",
       "meanings": [
         {
-          "t": "形容颜色像云彩一样的绚丽华美。",
-          "py": [
-            "xíng",
-            "róng",
-            "yán",
-            "sè",
-            "xiàng",
-            "yún",
-            "cǎi",
-            "yī",
-            "yàng",
-            "de",
-            "xuàn",
-            "lì",
-            "huá",
-            "měi",
-            null
-          ]
-        },
-        {
           "t": "盛貌。",
           "py": [
             "shèng",
             "mào",
+            null
+          ]
+        },
+        {
+          "t": "平展繁盛。",
+          "py": [
+            "píng",
+            "zhǎn",
+            "fán",
+            "shèng",
             null
           ]
         }

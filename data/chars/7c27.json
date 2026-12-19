@@ -9,26 +9,6 @@
       "audio": "huang2",
       "meanings": [
         {
-          "t": "比喻在静境中感受到的自然音响。",
-          "py": [
-            "bǐ",
-            "yù",
-            "zài",
-            "jìng",
-            "jìng",
-            "zhōng",
-            "gǎn",
-            "shòu",
-            "dào",
-            "de",
-            "zì",
-            "rán",
-            "yīn",
-            "xiǎng",
-            null
-          ]
-        },
-        {
           "t": "从竹，黄声。",
           "py": [
             "cóng",
@@ -36,6 +16,17 @@
             null,
             "huáng",
             "shēng",
+            null
+          ]
+        },
+        {
+          "t": "动听的语言。",
+          "py": [
+            "dòng",
+            "tīng",
+            "de",
+            "yǔ",
+            "yán",
             null
           ]
         }

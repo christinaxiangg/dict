@@ -129,7 +129,7 @@ Windows 一键启动/停止：桌面快捷方式 **Hanzi Dictionary** 会运行 
 - **阻止发布该字**：词语/例句不含本字、读音与本组不一致、释义含本字或超过 25 字、例句超过 15 字、拼音与文本长度或标点不对齐、非法音节、汉字超出 3500 字表、敏感词命中、音频文件缺失、部首非法等。
 - **警告（人工决定）**：超级别用字超过 2 个、二跳循环释义、重复内容、笔画数与基础数据不一致等。
 
-当前基线（`reports/validation.json`）：阻止构建 0、阻止发布 0、警告 926（`superlevel` 586、`circular_two_hop` 247、`duplicate_content` 89、`strokes_mismatch` 4）。`superlevel` 警告增加是因为新的学习顺序分级把更多常用字和简单部件字提前，而例句仍可能用到后续级别的字；警告不阻止构建。
+当前基线（`reports/validation.json`）：阻止构建 0、阻止发布 0、警告 706（`superlevel` 364、`circular_two_hop` 248、`duplicate_content` 90、`strokes_mismatch` 4）。`superlevel` 警告增加是因为新的学习顺序分级把更多常用字和简单部件字提前，而例句仍可能用到后续级别的字；警告不阻止构建。
 
 ## 数据产物
 

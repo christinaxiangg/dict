@@ -9,31 +9,21 @@
       "audio": "xiao1",
       "meanings": [
         {
-          "t": "形容山或建筑物很高，都进了云端。",
-          "py": [
-            "xíng",
-            "róng",
-            "shān",
-            "huò",
-            "jiàn",
-            "zhù",
-            "wù",
-            "hěn",
-            "gāo",
-            null,
-            "dōu",
-            "jìn",
-            "le",
-            "yún",
-            "duān",
-            null
-          ]
-        },
-        {
           "t": "倚天。",
           "py": [
             "yǐ",
             "tiān",
+            null
+          ]
+        },
+        {
+          "t": "半空，空中。",
+          "py": [
+            "bàn",
+            "kōng",
+            null,
+            "kōng",
+            "zhōng",
             null
           ]
         }

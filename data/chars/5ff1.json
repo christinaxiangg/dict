@@ -9,32 +9,24 @@
       "audio": "chen2",
       "meanings": [
         {
-          "t": "形容心里充满着热烈诚挚的感情。",
-          "py": [
-            "xíng",
-            "róng",
-            "xīn",
-            "lǐ",
-            "chōng",
-            "mǎn",
-            "zhe",
-            "rè",
-            "liè",
-            "chéng",
-            "zhì",
-            "de",
-            "gǎn",
-            "qíng",
-            null
-          ]
-        },
-        {
           "t": "赤诚的心。",
           "py": [
             "chì",
             "chéng",
             "de",
             "xīn",
+            null
+          ]
+        },
+        {
+          "t": "真诚而有信用。",
+          "py": [
+            "zhēn",
+            "chéng",
+            "ér",
+            "yǒu",
+            "xìn",
+            "yòng",
             null
           ]
         }

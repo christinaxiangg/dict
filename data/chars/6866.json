@@ -9,56 +9,26 @@
       "audio": "hua4",
       "meanings": [
         {
-          "t": "落叶乔木，树皮白色，剥离呈纸状，叶子近卵形，耐寒性强。",
+          "t": "从木，华声。",
+          "py": [
+            "cóng",
+            "mù",
+            null,
+            "huá",
+            "shēng",
+            null
+          ]
+        },
+        {
+          "t": "落叶乔木或灌木。",
           "py": [
             "luò",
             "yè",
             "qiáo",
             "mù",
-            null,
-            "shù",
-            "pí",
-            "bái",
-            "sè",
-            null,
-            "bō",
-            "lí",
-            "chéng",
-            "zhǐ",
-            "zhuàng",
-            null,
-            "yè",
-            "zi",
-            "jìn",
-            "luǎn",
-            "xíng",
-            null,
-            "nài",
-            "hán",
-            "xìng",
-            "qiáng",
-            null
-          ]
-        },
-        {
-          "t": "木材致密，可用来制胶合板、造纸等。",
-          "py": [
+            "huò",
+            "guàn",
             "mù",
-            "cái",
-            "zhì",
-            "mì",
-            null,
-            "kě",
-            "yòng",
-            "lái",
-            "zhì",
-            "jiāo",
-            "hé",
-            "bǎn",
-            null,
-            "zào",
-            "zhǐ",
-            "děng",
             null
           ]
         }

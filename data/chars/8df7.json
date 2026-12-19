@@ -9,31 +9,21 @@
       "audio": "qiao1",
       "meanings": [
         {
-          "t": "形容短时间内便能见到事情的结果。",
-          "py": [
-            "xíng",
-            "róng",
-            "duǎn",
-            "shí",
-            "jiān",
-            "nèi",
-            "biàn",
-            "néng",
-            "jiàn",
-            "dào",
-            "shì",
-            "qíng",
-            "de",
-            "jié",
-            "guǒ",
-            null
-          ]
-        },
-        {
           "t": "克扣。",
           "py": [
             "kè",
             "kòu",
+            null
+          ]
+        },
+        {
+          "t": "从足，尧声。",
+          "py": [
+            "cóng",
+            "zú",
+            null,
+            "yáo",
+            "shēng",
             null
           ]
         }

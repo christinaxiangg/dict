@@ -9,26 +9,6 @@
       "audio": "shuan1",
       "meanings": [
         {
-          "t": "枪上可以推送子弹进枪膛的机件。",
-          "py": [
-            "qiāng",
-            "shàng",
-            "kě",
-            "yǐ",
-            "tuī",
-            "sòng",
-            "zǐ",
-            "dàn",
-            "jìn",
-            "qiāng",
-            "táng",
-            "de",
-            "jī",
-            "jiàn",
-            null
-          ]
-        },
-        {
           "t": "从木，全声。",
           "py": [
             "cóng",
@@ -36,6 +16,14 @@
             null,
             "quán",
             "shēng",
+            null
+          ]
+        },
+        {
+          "t": "插子。",
+          "py": [
+            "chā",
+            "zi",
             null
           ]
         }

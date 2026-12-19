@@ -9,36 +9,23 @@
       "audio": "juan1",
       "meanings": [
         {
-          "t": "常绿或落叶灌木，叶子椭圆形，花多为红色。",
-          "py": [
-            "cháng",
-            "lǜ",
-            "huò",
-            "luò",
-            "yè",
-            "guàn",
-            "mù",
-            null,
-            "yè",
-            "zi",
-            "tuǒ",
-            "yuán",
-            "xíng",
-            null,
-            "huā",
-            "duō",
-            "wèi",
-            "hóng",
-            "sè",
-            null
-          ]
-        },
-        {
           "t": "供观赏。",
           "py": [
             "gōng",
             "guān",
             "shǎng",
+            null
+          ]
+        },
+        {
+          "t": "这种植物的花。",
+          "py": [
+            "zhè",
+            "zhòng",
+            "zhí",
+            "wù",
+            "de",
+            "huā",
             null
           ]
         }

@@ -65,7 +65,7 @@ BANNED_MEANING = (
     "同本义", "本义", "象形", "指事", "会意", "形声", "假借", "转注", "——", "参见", "详见",
     "古书", "古同", "姓。", "一说", "方言", "旧时", "甲骨", "金文", "小篆", "字形", "字亦作",
     "亦作", "相传", "参阅", "《", "死亡", "打架", "政治", "爆炸", "佛教", "道教", "宗教",
-    "杀人", "杀害", "自杀", "赌博", "殴打",
+    "杀人", "杀害", "自杀", "赌博", "殴打", "暴力",
 )
 # 开源词典中偏文言/冷僻的解释与词语，自动选词时降权
 ARCHAIC_STRONG = ("《", "参阅", "相传", "本义", "古", "唐", "宋", "汉", "旧", "州名", "人名", "姓氏")
@@ -620,7 +620,7 @@ class Generator:
         clauses: list[str] = []
         seen: set[str] = set()
 
-        def add(raw: str, base_score: int = 0) -> None:
+        def add(raw: str, max_len: int = 25) -> None:
             s = self._clean_content(raw)
             if not s or s in seen:
                 return
@@ -631,15 +631,15 @@ class Generator:
             if any(not is_hanzi(c) and c not in "，。；、：！？" for c in s):
                 return
             h = self._hanzi(s)
-            if not (2 <= len(h) <= 25) or not all(c in self.level1 for c in h):
+            if not (2 <= len(h) <= max_len) or not all(c in self.level1 for c in h):
                 return
             seen.add(s)
             clauses.append(s)
 
-        # 先取所选词语的解释，通常比单字条目的字源说明更现代
+        # 先取所选词语的解释；过长的解释通常只适用于复合词，不适合作为单字释义
         for w in words:
             for part in re.split(r"[。；;]+", w.explanation):
-                add(part, 10)
+                add(part, max_len=12)
         detail = self.detail.get(char, {})
         for p in detail.get("pronunciations", []):
             pry = clean(str(p.get("pinyin", "")))
@@ -647,9 +647,9 @@ class Generator:
                 continue
             for exp in p.get("explanations", []):
                 for part in re.split(r"[。；;]+", str(exp.get("content", ""))):
-                    add(part, 5)
+                    add(part)
         for raw in (self.overrides.get(char, {}).get("meanings", []) or []):
-            add(str(raw), 30)
+            add(str(raw))
         return clauses[:3]
 
     @staticmethod
