@@ -6,6 +6,7 @@
   2. HSK 2025 认读字表级别：1–6 优先，7–9/大纲外靠后（保留为 hskBand 元数据）
   3. 真实语料字频：Tatoeba + Zhongdex + HSK 例句
   4. 笔画数：同分时笔画少者优先
+  5. 部件价值：作为其它一级字构成部件的字数（makemeahanzi 分解数据，含部首变体归一）
 
 用法：
   python scripts/relevel.py [--dry-run]
@@ -38,6 +39,13 @@ from common import (  # noqa: E402
 )
 
 UPSTREAM = RAW_DIR / "upstream"
+# 部首/部件变体统一到常用字，便于统计“作为其它字部件”的价值
+COMPONENT_VARIANTS = {
+    "爫": "爪", "扌": "手", "氵": "水", "亻": "人", "讠": "言", "钅": "金",
+    "纟": "糸", "衤": "衣", "礻": "示", "忄": "心", "犭": "犬", "艹": "艸",
+    "辶": "辵", "阝": "阜", "刂": "刀", "宀": "宀", "冫": "冫", "冖": "冖",
+}
+IDS_OPERATORS = set("⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻？")
 PER_LEVEL = 300
 LEVELS = ["1", "2", "3", "4", "5", "6"]
 TOTAL_LEVEL_CHARS = PER_LEVEL * len(LEVELS)
@@ -51,6 +59,29 @@ def load_base() -> dict[str, dict]:
             obj = json.loads(line)
             out[obj["char"]] = obj
     return out
+
+
+def load_components(chars: set[str]) -> dict[str, int]:
+    """统计每个字作为其它一级字构成部件的次数（递归部件）。"""
+    counts: dict[str, set[str]] = defaultdict(set)
+    path = UPSTREAM / "makemeahanzi_dictionary.txt"
+    if not path.exists():
+        return {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        try:
+            item = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        char = item.get("character", "")
+        if char not in chars:
+            continue
+        for part in str(item.get("decomposition", "")):
+            if part in IDS_OPERATORS or not ("\u4e00" <= part <= "\u9fff"):
+                continue
+            part = COMPONENT_VARIANTS.get(part, part)
+            if part in chars and part != char:
+                counts[part].add(char)
+    return {char: len(owners) for char, owners in counts.items()}
 
 
 def corpus_frequency(chars: set[str]) -> dict[str, int]:
@@ -87,20 +118,28 @@ def band_rank(entry: dict) -> int:
     return int(band) if band in {"1", "2", "3", "4", "5", "6"} else 7
 
 
-def score(entry: dict, base: dict, freq: dict[str, int]) -> float:
-    tier = int(base[entry["char"]].get("frequency", 3))
-    return (
+def score(entry: dict, base: dict, freq: dict[str, int], components: dict[str, int]) -> float:
+    char = entry["char"]
+    tier = int(base[char].get("frequency", 3))
+    strokes = int(entry.get("strokes", 12))
+    value = (
         (4 - tier) * 10000
         + (8 - band_rank(entry)) * 500
-        + math.log1p(freq.get(entry["char"], 0)) * 100
-        + max(0, 30 - int(entry.get("strokes", 12))) * 2
+        + math.log1p(freq.get(char, 0)) * 100
+        + max(0, 30 - strokes) * 20
     )
+    # 低笔画常用字适合尽早学习
+    if strokes <= 7 and tier <= 1:
+        value += (8 - strokes) * 220
+    # 作为其它字的构成部件有长期收益，统一按部件覆盖字数加分
+    value += math.log1p(components.get(char, 0)) * 1500
+    return value
 
 
-def assign_levels(catalog: dict, base: dict, freq: dict[str, int]) -> dict[str, str]:
+def assign_levels(catalog: dict, base: dict, freq: dict[str, int], components: dict[str, int]) -> dict[str, str]:
     ranked = sorted(
         catalog["chars"],
-        key=lambda c: (-score(c, base, freq), c["char"]),
+        key=lambda c: (-score(c, base, freq, components), c["char"]),
     )
     out: dict[str, str] = {}
     for index, entry in enumerate(ranked[:TOTAL_LEVEL_CHARS]):
@@ -162,7 +201,8 @@ def main() -> None:
         raise SystemExit(f"基础字库缺少：{''.join(missing[:20])}")
 
     freq = corpus_frequency(all_chars)
-    levels = assign_levels(catalog, base, freq)
+    components = load_components(all_chars)
+    levels = assign_levels(catalog, base, freq, components)
 
     catalog_changed = False
     for entry in catalog["chars"]:

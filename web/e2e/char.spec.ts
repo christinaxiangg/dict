@@ -87,7 +87,7 @@ test.describe('单字页', () => {
     await expect(pop).toBeVisible()
     await expect(pop.locator('.hz-popover__glyph')).toHaveText('银')
     await expect(pop.locator('.hz-popover__py')).toHaveText('yín')
-    await expect(pop.locator('.hz-popover__meta')).toContainText('3 级')
+    await expect(pop.locator('.hz-popover__meta')).toContainText('4 级')
     await expect(pop.locator('.hz-popover__meta')).toContainText('部首 钅')
     const closeBtn = pop.getByRole('button', { name: '关闭汉字小卡片' })
     await expect(closeBtn).toBeFocused()
@@ -304,7 +304,7 @@ test.describe('单字页', () => {
     await expect(page.locator('.char-hero__glyph')).toHaveText('丁')
     await expect(page.locator('.notice-card')).toContainText('本字内容由程序自动生成')
     await expect(page.locator('.notice-card')).toContainText('未经人工审核')
-    await expect(page.locator('.char-hero__tags')).toContainText('扩展')
+    await expect(page.locator('.char-hero__tags')).toContainText('2 级')
     await expect(page.locator('#reading-panel')).toBeVisible()
     await expect(page.locator('.stroke-card')).toHaveCount(1)
 
